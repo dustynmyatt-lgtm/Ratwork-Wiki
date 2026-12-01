@@ -1,2 +1,85 @@
-# Ratwork-Wiki
-Player guide for the Ratwork Space Engineers mod suite
+# Ratwork Wiki
+
+The player and server-admin guide for **Ratwork Logistics** and the Ratwork laser turrets for Space Engineers. Written by me, Dust-Rat. Short pages, answer first.
+
+**New here?** Start with [Quick start](docs/Quick-Start.md). Five minutes, promise.
+
+## Common questions
+
+| I want to... | Go here |
+|---|---|
+| Get Ratwork running | [Quick start](docs/Quick-Start.md) |
+| Find a tab on the Hub | [Control Hub tabs](docs/Control-Hub.md) |
+| Open the wristpad / holo HUD or change the R key | [Wristpad and holo HUD](docs/Wristpad-and-Holo-HUD.md) |
+| Make my cargo sort itself | [Cargo sorting](docs/Cargo-Sorting.md) |
+| Keep an item in one box | [Pins and filters](docs/Pins-and-Filters.md) |
+| Auto-build parts | [Autocraft](docs/Autocraft.md) |
+| Set up an airlock | [Airlocks](docs/Airlocks.md) |
+| Make a ship fly itself | [Autopilot basics](docs/Autopilot.md) |
+| Fix something that isn't working | [Troubleshooting](docs/Troubleshooting.md) |
+| Run it on a server | [Server admin](docs/Server-Admin.md) |
+
+## All pages
+
+**Getting started**
+- [Quick start](docs/Quick-Start.md)
+- [Blocks and what they do](docs/Blocks.md)
+
+**Hub and screens**
+- [Control Hub tabs](docs/Control-Hub.md)
+- [Touch screens and LCDs](docs/Screens-and-LCDs.md)
+- [Wristpad and holo HUD](docs/Wristpad-and-Holo-HUD.md)
+
+**Cargo and sorting**
+- [Cargo sorting](docs/Cargo-Sorting.md)
+- [Pins and filters](docs/Pins-and-Filters.md)
+
+**Production**
+- [Refineries](docs/Refineries.md)
+- [Autocraft](docs/Autocraft.md)
+- [Food and store trading](docs/Food-and-Store.md)
+
+**Power, lights and sound**
+- [Power](docs/Power.md)
+- [Lighting](docs/Lighting.md)
+- [Alarms, sound and music](docs/Alarms-Sound-Music.md)
+
+**Airlocks and life support**
+- [Airlocks](docs/Airlocks.md)
+- [Air, pressure, purge and radiation](docs/Air-and-Pressure.md)
+
+**Flight and autopilot**
+- [Autopilot basics](docs/Autopilot.md)
+- [Routes, ports, home and LOOP](docs/Routes-and-Ports.md)
+- [Cruise control and glide](docs/Cruise.md)
+- [Fleet status and maps](docs/Fleet-and-Map.md)
+
+**Docking**
+- [Docking, unloading and loadouts](docs/Docking-and-Loadouts.md)
+
+**Defense and security**
+- [Defense, Threat Board and shields](docs/Defense.md)
+- [Alerts and security](docs/Alerts-and-Security.md)
+
+**Lasers**
+- [Mining Laser](docs/Mining-Laser.md)
+- [Welding Laser](docs/Welding-Laser.md)
+- [Salvage Laser](docs/Salvage-Laser.md)
+- [Combat Lasers](docs/Combat-Lasers.md)
+
+**Admin and servers**
+- [Server admin](docs/Server-Admin.md)
+- [Chat commands](docs/Commands.md)
+- [Mod compatibility](docs/Mod-Compatibility.md)
+
+**Help**
+- [FAQ](docs/FAQ.md)
+- [Troubleshooting](docs/Troubleshooting.md)
+
+## Workshop links
+
+[Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) · [Mining Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3843173404) · [Welding Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3844958053) · [Salvage Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3845593301) · [Combat Lasers](https://steamcommunity.com/sharedfiles/filedetails/?id=3846195064)
+
+Screen images in this wiki are simulated previews, not in-game screenshots. Real ones will come later.
+
+Please don't reupload or republish the mods. Linking to the Workshop pages is always fine.

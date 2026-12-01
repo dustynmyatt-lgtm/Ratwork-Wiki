@@ -1,0 +1,39 @@
+# Ratwork Mining Laser
+
+**Short version:** an ore turret, not a weapon. Place it, conveyor it to cargo, power it, pick your ores. It aims itself and mines.
+
+[Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3843173404) · No other mods needed.
+
+## Setup
+
+1. Place it (large or small grid), connect to cargo, give it power.
+2. Press **F** at the keypad on the base, or use the K menu.
+3. Pick ores and leave **Autonomous** on (it's on by default).
+
+## Settings
+
+- **Mode**: DRILL collects ore and stone. CLEAR cuts a tunnel and collects nothing.
+- **Range**: 5–250 m (default 80).
+- **Nearest / Richest** when there's more than one deposit.
+- **Target Stone** and **Filter Stone** (both off by default).
+- Ore filters and ore order. Custom ores are detected automatically.
+
+## Power
+
+Large: 0.5 MW idle, 12 MW firing. Small: 0.1 MW idle, 2.5 MW firing.
+
+## Cargo full
+
+Ore overflows into other connected cargo. It only stops with CARGO FULL when there's no room anywhere.
+
+## Server limits
+
+`/mininglaser limit` shows caps. Admins: `/mininglaser limit <n>` (per player), `/mininglaser limit grid <n>`. 0 = unlimited.
+
+## See also
+
+- [Welding Laser](Welding-Laser.md)
+- [Salvage Laser](Salvage-Laser.md)
+- [Server admin](Server-Admin.md)
+
+[← Back to Home](../README.md)

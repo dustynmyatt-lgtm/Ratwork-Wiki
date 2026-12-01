@@ -1,0 +1,45 @@
+# Autocraft: stock targets and batches
+
+**Short version:** set how many of an item you want in stock. Free assemblers build the rest. Your own queue is never touched.
+
+![Autocraft item page](images/autocraft-item.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+## Targets
+
+- Set a target per item on PROD > CRAFT or an Autocraft LCD.
+- Batches only go to free assemblers (empty queue, not [Manual]).
+- Modded items show up because the list comes from your assemblers' blueprints.
+
+## Batch size and dials
+
+- Per item: **AUTO / ALL / NEVER / MAX N**.
+- **STOCK %** scales every target. **BATCH %** scales batch sizes. Both default to 100%.
+
+![Autocraft settings dials](images/autocraft-settings.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+## Auto-disassembly
+
+Set a **MAX** next to a target. Anything above it gets taken apart in one idle assembler. Never below the max. Off unless you set one.
+
+## Other handy bits
+
+- **BUILD FIRST** focuses one part.
+- **Auto Ammo** keeps a reserve per weapon.
+- Projections: the Build LCD's **AUTO** follows the projector shortfall.
+- Running Nanobot Build and Repair or the Welding Laser? They can tell autocraft what's missing.
+
+## When it stalls
+
+Rows show **STALLED** or **BLOCKED** with the reason, like "<part> needs <ingot>". It retries later on its own.
+
+## See also
+
+- [Refineries](Refineries.md)
+- [Welding Laser](Welding-Laser.md)
+- [Troubleshooting](Troubleshooting.md)
+
+[← Back to Home](../README.md)

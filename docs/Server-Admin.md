@@ -1,0 +1,46 @@
+# Server admin notes
+
+**Short version:** use the Workshop version (dedicated servers won't load local mods), restart the server after an update, and use HOME > ADMIN for world settings.
+
+## Install on a server
+
+- Add Ratwork Logistics and Touch Screen API from the Workshop.
+- After an update, **restart the server**. If players build with a newer client version than the server has loaded, weird things happen. Restart fixes it.
+- Works with in-game scripts disabled. No Programmable Blocks.
+- Cores are a Programmable Block subtype, so a PB block limit may count them.
+
+## HOME > ADMIN
+
+Only admins see it. Server-wide, same values from any Hub.
+
+![ADMIN server settings](images/hub-admin-settings.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+- **SETTINGS**: world config as toggles and steppers.
+- **PLAYERS**: who's online. Kick, or ban/unban on dedicated. You can't hit yourself or someone at your rank or higher.
+
+## HOME > PERF
+
+Everyone can see it: server sim / UPS and what Ratwork itself is costing. `/ratwork perf` works too.
+
+![PERF page](images/hub-perf.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+## Handy admin switches
+
+- `/ratwork wristpad required on|off`: whether players need the wristpad item.
+- `/ratwork lcdpopup on|off`: vanilla text popup on non-Ratwork LCDs.
+- Core limit per player: if someone hits it, the message names the fix.
+- Laser block limits: see each laser page.
+
+See `/ratwork help` for the full admin list.
+
+## See also
+
+- [Chat commands](Commands.md)
+- [Mod compatibility](Mod-Compatibility.md)
+- [Troubleshooting](Troubleshooting.md)
+
+[← Back to Home](../README.md)

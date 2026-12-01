@@ -1,0 +1,19 @@
+# Chat commands
+
+**Short version:** type `/ratwork help` in game. That's the real, current list. Admin commands only show for admins.
+
+- `/ratwork help`, `/ratwork help 2`, `/ratwork help <command>` for details.
+- `/ratwork padkey <key>` / `/ratwork holokey <key>`, and `list` to see valid key names.
+- `/ratwork pointer crosshair|dot|off`
+- `/ratwork perf`
+
+Laser mods have their own: `/mininglaser help`, `/weldinglaser limit`.
+
+I'm not copying the full list here on purpose. `/ratwork help` is always up to date, this page might not be.
+
+## See also
+
+- [Server admin](Server-Admin.md)
+- [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
+
+[← Back to Home](../README.md)

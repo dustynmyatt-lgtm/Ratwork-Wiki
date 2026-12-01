@@ -1,0 +1,40 @@
+# Routes, ports, home and LOOP
+
+**Short version:** save pads in the **PORT LIBRARY**, set one as **HOME**, add stops to a route, and press **FLY ROUTE**. Save routes you like as presets.
+
+## Ports and home
+
+- Dock at a connector and save it to the port library.
+- **SET HOME** marks your home connector. **RETURN HOME** takes you there.
+- **Travel to Port** flies to any saved port and docks.
+- A plain GPS is just a fly-to. If someone's parked on the pad she holds off and tells you.
+
+## Routes
+
+- Stops can be `@PORT` (dock), `@JUMP` (use jump drives), or a GPS.
+- **FLY ROUTE** flies the whole route. The highlighted stop is only for editing.
+- Each stop can carry cargo and gas actions.
+
+## LOOP
+
+Repeats the route with a dock wait and a start timer. Pair it with loadouts and gas delivery for hands-off supply runs.
+
+## Route presets
+
+![Route presets](images/hub-route-presets.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+Save a route under a name (with its tags, cargo actions and LOOP) and load it onto any Ship Core later. There's a personal library and a server one admins manage. If a saved port isn't on this ship, it stays in the preset and gets flagged.
+
+## Jump
+
+Auto jump for far legs is on by default. She climbs out of the gravity well, jumps (chaining jumps if needed), and flies the rest. Use `@JUMP` in a GPS name to force it.
+
+## See also
+
+- [Autopilot basics](Autopilot.md)
+- [Docking and loadouts](Docking-and-Loadouts.md)
+- [Fleet and map](Fleet-and-Map.md)
+
+[← Back to Home](../README.md)
