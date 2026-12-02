@@ -43,3 +43,11 @@ Everything in `docs/images/` is a **simulated** preview from the mod's screen pr
 - Only document features that are in a Workshop upload.
 - No internal build IDs or file paths on player pages.
 - Don't duplicate the full command list; point at `/ratwork help`.
+
+## Public site
+
+The player-facing site is GitHub Pages: https://dustynmyatt-lgtm.github.io/Ratwork-Wiki/
+
+It builds from `docs/` with Just the Docs (`docs/_config.yml`). Home is `docs/index.md`. Each topic page needs YAML front matter (`title`, `parent`, `nav_order`, `layout: default`). Section landing pages (`getting-started.md` and the other group files) are nav-only; don't put new feature claims there. Keep this file at the repo root so it stays off the public site.
+
+After editing pages, push to `main` and Pages rebuilds automatically.

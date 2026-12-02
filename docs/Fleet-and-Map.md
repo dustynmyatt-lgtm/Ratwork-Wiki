@@ -1,3 +1,10 @@
+---
+title: Fleet status and maps
+layout: default
+parent: Flight and autopilot
+nav_order: 4
+---
+
 # Fleet status and maps
 
 **Short version:** your base knows about the ships homed or docked there. Their HOLDs and distress calls show up as base alerts, and the MAP shows where everyone is.
@@ -22,4 +29,4 @@ Top-down view of your fleet, home, ports and routes. Tap a ship to centre on it.
 - [Autopilot basics](Autopilot.md)
 - [Alerts and security](Alerts-and-Security.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

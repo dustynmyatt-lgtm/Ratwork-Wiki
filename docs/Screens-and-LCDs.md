@@ -1,3 +1,10 @@
+---
+title: Touch screens and LCDs
+layout: default
+parent: Hub and screens
+nav_order: 2
+---
+
 # Touch screens and LCDs
 
 **Short version:** your crosshair is the pointer. Look at a button, click. Scroll lists with the wheel or by dragging. Needs Touch Screen API.
@@ -36,4 +43,4 @@ If Touch Screen API is missing or out of date, screens go read-only. Everything 
 - [Blocks](Blocks.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

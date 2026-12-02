@@ -1,3 +1,10 @@
+---
+title: Cargo sorting
+layout: default
+parent: Cargo and sorting
+nav_order: 1
+---
+
 # Cargo sorting and containers
 
 **Short version:** turn **Sorting** on, then tell containers what they hold. Ratwork moves items to their home every few seconds. Off by default.
@@ -37,4 +44,4 @@ CARGO > INV (or an Inventory LCD) shows totals, fill bars, item lists and an "ou
 - [Docking and loadouts](Docking-and-Loadouts.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

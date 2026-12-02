@@ -1,3 +1,10 @@
+---
+title: Power
+layout: default
+parent: "Power, lights and sound"
+nav_order: 1
+---
+
 # Power: grid, batteries, Power Save
 
 **Short version:** PWR > GRID shows generation, load, batteries and fuel. Power Save turns off the extras and puts back exactly what it turned off.
@@ -14,4 +21,4 @@
 - [Lighting](Lighting.md)
 - [Air and pressure](Air-and-Pressure.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

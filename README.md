@@ -1,3 +1,5 @@
+**The public wiki is at [dustynmyatt-lgtm.github.io/Ratwork-Wiki](https://dustynmyatt-lgtm.github.io/Ratwork-Wiki/).**
+
 # Ratwork Wiki
 
 The player and server-admin guide for **Ratwork Logistics** and the Ratwork laser turrets for Space Engineers. Written by me, Dust-Rat. Short pages, answer first.

@@ -1,3 +1,10 @@
+---
+title: Quick start
+layout: default
+parent: Getting started
+nav_order: 1
+---
+
 # Quick start: Ratwork Logistics in 5 minutes
 
 **Short version:** subscribe to Ratwork Logistics and Touch Screen API, enable both, build a Core, put up a Ratwork LCD, open the Control Hub. That's it. Everything else is optional.
@@ -52,4 +59,4 @@ Craft a **Ratwork Wristpad** (2 Computers, 1 Display, 2 Small Steel Tubes). Pres
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

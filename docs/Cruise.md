@@ -1,3 +1,10 @@
+---
+title: Cruise control and glide
+layout: default
+parent: Flight and autopilot
+nav_order: 3
+---
+
 # Cruise control and glide
 
 **Short version:** hit **CRUISE** (on screen or the Nav toolbar) and the ship holds speed while you steer. S, brake, or a held strafe cancels it.
@@ -14,4 +21,4 @@
 - [Autopilot basics](Autopilot.md)
 - [Routes and ports](Routes-and-Ports.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

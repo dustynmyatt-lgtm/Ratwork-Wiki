@@ -1,3 +1,10 @@
+---
+title: Chat commands
+layout: default
+parent: Admin and servers
+nav_order: 2
+---
+
 # Chat commands
 
 **Short version:** type `/ratwork help` in game. That's the real, current list. Admin commands only show for admins.
@@ -16,4 +23,4 @@ I'm not copying the full list here on purpose. `/ratwork help` is always up to d
 - [Server admin](Server-Admin.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: Mining Laser
+layout: default
+parent: Lasers
+nav_order: 1
+---
+
 # Ratwork Mining Laser
 
 **Short version:** an ore turret, not a weapon. Place it, conveyor it to cargo, power it, pick your ores. It aims itself and mines.
@@ -36,4 +43,4 @@ Ore overflows into other connected cargo. It only stops with CARGO FULL when the
 - [Salvage Laser](Salvage-Laser.md)
 - [Server admin](Server-Admin.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

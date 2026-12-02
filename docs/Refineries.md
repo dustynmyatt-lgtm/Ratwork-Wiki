@@ -1,3 +1,10 @@
+---
+title: Refineries
+layout: default
+parent: Production
+nav_order: 1
+---
+
 # Refineries and ore priority
 
 **Short version:** set an ore priority list on the Core and Ratwork feeds and balances your refineries from it.
@@ -34,4 +41,4 @@ Optional, off by default. Instead of grinding one ore forever, each refinery get
 - [Power](Power.md)
 - [Pins and filters](Pins-and-Filters.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

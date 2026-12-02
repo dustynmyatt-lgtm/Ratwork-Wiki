@@ -1,3 +1,10 @@
+---
+title: Mod compatibility
+layout: default
+parent: Admin and servers
+nav_order: 3
+---
+
 # Mod compatibility
 
 **Short version:** Touch Screen API for touch. Everything else is optional and detected automatically.
@@ -23,4 +30,4 @@ Only one copy of Ratwork runs. A second copy stays idle.
 - [Defense](Defense.md)
 - [Server admin](Server-Admin.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

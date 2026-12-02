@@ -1,3 +1,10 @@
+---
+title: Troubleshooting
+layout: default
+parent: Help
+nav_order: 2
+---
+
 # Troubleshooting
 
 **First thing to try after any update:** a full Space Engineers restart (not just reloading the world). The scripts need to recompile.
@@ -48,4 +55,4 @@ Come find me on Discord (link on the Workshop page) with what you did and what t
 - [Server admin](Server-Admin.md)
 - [Quick start](Quick-Start.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: "Defense, Threat Board and shields"
+layout: default
+parent: Defense and security
+nav_order: 1
+---
+
 # Defense, Threat Board and shields
 
 **Short version:** DEF has the Threat Board radar, your weapons, AUTO defense, and shield controls if you run a shield mod.
@@ -20,4 +27,4 @@ Running [Ratwork Combat Lasers](Combat-Lasers.md)? They show up here too.
 - [Alerts and security](Alerts-and-Security.md)
 - [Mod compatibility](Mod-Compatibility.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

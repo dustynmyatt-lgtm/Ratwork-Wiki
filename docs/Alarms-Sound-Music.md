@@ -1,3 +1,10 @@
+---
+title: "Alarms, sound and music"
+layout: default
+parent: "Power, lights and sound"
+nav_order: 3
+---
+
 # Alarms, sound and music
 
 **Short version:** build a **Ratwork Alarm**, it links to your Core and rings alerts by severity. The MUSIC page plays music everyone on the ship hears.
@@ -20,4 +27,4 @@
 - [Alerts and security](Alerts-and-Security.md)
 - [Lighting](Lighting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

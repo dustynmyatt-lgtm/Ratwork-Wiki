@@ -1,3 +1,10 @@
+---
+title: "Docking, unloading and loadouts"
+layout: default
+parent: Docking
+nav_order: 1
+---
+
 # Docking, unloading and loadouts
 
 **Short version:** dock a ship to a station and the station unloads it. Set a loadout and it gets restocked while docked.
@@ -28,4 +35,4 @@ On stations, SYS > LOG tracks each member's deposits and withdrawals.
 - [Routes and ports](Routes-and-Ports.md)
 - [Fleet and map](Fleet-and-Map.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

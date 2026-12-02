@@ -1,3 +1,10 @@
+---
+title: "Routes, ports, home and LOOP"
+layout: default
+parent: Flight and autopilot
+nav_order: 2
+---
+
 # Routes, ports, home and LOOP
 
 **Short version:** save pads in the **PORT LIBRARY**, set one as **HOME**, add stops to a route, and press **FLY ROUTE**. Save routes you like as presets.
@@ -37,4 +44,4 @@ Auto jump for far legs is on by default. She climbs out of the gravity well, jum
 - [Docking and loadouts](Docking-and-Loadouts.md)
 - [Fleet and map](Fleet-and-Map.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

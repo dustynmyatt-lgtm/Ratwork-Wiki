@@ -1,3 +1,10 @@
+---
+title: Food and store trading
+layout: default
+parent: Production
+nav_order: 3
+---
+
 # Food and store trading
 
 **Short version:** PROD > FOOD handles food stock and auto-cooking. PROD > STORE sells your surplus and buys ore, with limits.
@@ -23,4 +30,4 @@ Off by default. The STORE page under PROD shows what it's doing.
 - [Autocraft](Autocraft.md)
 - [Power](Power.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

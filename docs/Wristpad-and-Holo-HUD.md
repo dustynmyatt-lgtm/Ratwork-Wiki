@@ -1,3 +1,10 @@
+---
+title: Wristpad and holo HUD
+layout: default
+parent: Hub and screens
+nav_order: 3
+---
+
 # Wristpad and cockpit holo HUD
 
 **Short version:** press **R** on foot for the wristpad, **R** in a seat for the holo HUD. Same Hub either way.
@@ -37,4 +44,4 @@ Admins choose whether the wristpad item is needed at all: `/ratwork wristpad req
 - [Chat commands](Commands.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

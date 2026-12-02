@@ -1,3 +1,10 @@
+---
+title: Combat Lasers
+layout: default
+parent: Lasers
+nav_order: 4
+---
+
 # Ratwork Combat Lasers
 
 **Short version:** three laser turrets, large and small grid. No ammo, just a lot of power.
@@ -23,4 +30,4 @@ Range is 1 km.
 - [Defense](Defense.md)
 - [Mod compatibility](Mod-Compatibility.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: "Air, pressure, purge and radiation"
+layout: default
+parent: Airlocks and life support
+nav_order: 2
+---
+
 # Air, pressure, purge and radiation
 
 **Short version:** PWR > LIFE SUPPORT watches pressure and radiation, and can purge or lock everything down.
@@ -13,4 +20,4 @@
 - [Airlocks](Airlocks.md)
 - [Alerts and security](Alerts-and-Security.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

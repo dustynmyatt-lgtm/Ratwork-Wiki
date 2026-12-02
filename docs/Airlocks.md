@@ -1,3 +1,10 @@
+---
+title: Airlocks
+layout: default
+parent: Airlocks and life support
+nav_order: 1
+---
+
 # Airlocks
 
 **Short version:** PWR > LIFE SUPPORT > AIRLOCKS > **SET UP AIRLOCK**, click the vent and both doors, **APPLY**. No Core needed.
@@ -29,4 +36,4 @@ Airlocks reset to a safe idle state. You won't load in to both doors locked.
 - [Air and pressure](Air-and-Pressure.md)
 - [Alerts and security](Alerts-and-Security.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

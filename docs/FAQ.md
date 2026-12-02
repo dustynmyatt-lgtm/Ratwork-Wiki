@@ -1,3 +1,10 @@
+---
+title: FAQ
+layout: default
+parent: Help
+nav_order: 1
+---
+
 # FAQ
 
 **Do I need Programmable Blocks or scripts enabled?**
@@ -32,4 +39,4 @@ Link to the Workshop page in a collection. Please don't reupload it.
 - [Troubleshooting](Troubleshooting.md)
 - [Quick start](Quick-Start.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

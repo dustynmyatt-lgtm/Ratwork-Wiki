@@ -1,3 +1,10 @@
+---
+title: Autopilot basics
+layout: default
+parent: Flight and autopilot
+nav_order: 1
+---
+
 # Autopilot basics
 
 **Short version:** build a **Ratwork Nav** on a ship with a Ship Core, plot a route on **OPS**, hit **FLY ROUTE**. She flies it and docks herself. You can ABORT or grab the stick anytime.
@@ -41,4 +48,4 @@ HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAG
 - [Fleet and map](Fleet-and-Map.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: Blocks and what they do
+layout: default
+parent: Getting started
+nav_order: 2
+---
+
 # Ratwork blocks and what they do
 
 **Short version:** you need one Core. Everything else is extra. All blocks live under the **Ratwork Logistics** tab in the G-menu.
@@ -36,4 +43,4 @@ Put **[Manual]** in the block's name (exact, case matters) or tick **Ratwork: Ma
 - [Control Hub tabs](Control-Hub.md)
 - [Touch screens and LCDs](Screens-and-LCDs.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

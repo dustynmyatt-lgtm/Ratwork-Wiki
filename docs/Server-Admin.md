@@ -1,3 +1,10 @@
+---
+title: Server admin
+layout: default
+parent: Admin and servers
+nav_order: 1
+---
+
 # Server admin notes
 
 **Short version:** use the Workshop version (dedicated servers won't load local mods), restart the server after an update, and use HOME > ADMIN for world settings.
@@ -43,4 +50,4 @@ See `/ratwork help` for the full admin list.
 - [Mod compatibility](Mod-Compatibility.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

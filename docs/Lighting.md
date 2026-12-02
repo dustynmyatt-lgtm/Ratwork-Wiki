@@ -1,3 +1,10 @@
+---
+title: Lighting
+layout: default
+parent: "Power, lights and sound"
+nav_order: 2
+---
+
 # Lighting presets and schedules
 
 **Short version:** PWR > LIGHTS. Pick a preset, give lights a role, or put them on a dusk/dawn schedule. [Manual] lights are never touched.
@@ -11,4 +18,4 @@
 - [Power](Power.md)
 - [Alerts and security](Alerts-and-Security.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: Autocraft
+layout: default
+parent: Production
+nav_order: 2
+---
+
 # Autocraft: stock targets and batches
 
 **Short version:** set how many of an item you want in stock. Free assemblers build the rest. Your own queue is never touched.
@@ -42,4 +49,4 @@ Rows show **STALLED** or **BLOCKED** with the reason, like "<part> needs <ingot>
 - [Welding Laser](Welding-Laser.md)
 - [Troubleshooting](Troubleshooting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

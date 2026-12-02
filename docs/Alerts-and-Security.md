@@ -1,3 +1,10 @@
+---
+title: Alerts and security
+layout: default
+parent: Defense and security
+nav_order: 2
+---
+
 # Alerts and security
 
 **Short version:** Ratwork raises alerts for damage, low stock, stalls, fleet trouble and intruders. Alarms ring them out, and you've got lockdown and self-destruct if things go sideways.
@@ -13,4 +20,4 @@
 - [Defense](Defense.md)
 - [Lighting](Lighting.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

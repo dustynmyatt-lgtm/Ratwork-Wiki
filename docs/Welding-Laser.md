@@ -1,3 +1,10 @@
+---
+title: Welding Laser
+layout: default
+parent: Lasers
+nav_order: 2
+---
+
 # Ratwork Welding Laser
 
 **Short version:** point it at your base and walk away. It finds what needs building or fixing within 300 m and welds it, one block at a time.
@@ -35,4 +42,4 @@ About 2 kW idle. 15 MW (large) / 4.5 MW (small) while welding.
 - [Mining Laser](Mining-Laser.md)
 - [Salvage Laser](Salvage-Laser.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

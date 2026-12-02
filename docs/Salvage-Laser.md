@@ -1,3 +1,10 @@
+---
+title: Salvage Laser
+layout: default
+parent: Lasers
+nav_order: 3
+---
+
 # Ratwork Salvage Laser
 
 **Short version:** point it at a wreck and walk away. It finds wrecks within 300 m, cuts them apart, and sends the parts to your cargo.
@@ -33,4 +40,4 @@ Rock between the turret and a block stops it. Connect it to cargo, it pauses wit
 - [Welding Laser](Welding-Laser.md)
 - [Mining Laser](Mining-Laser.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

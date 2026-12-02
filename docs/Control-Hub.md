@@ -1,3 +1,10 @@
+---
+title: Control Hub tabs
+layout: default
+parent: Hub and screens
+nav_order: 1
+---
+
 # Control Hub tabs: where everything lives
 
 **Short version:** seven groups along the top: **HOME, OPS, PROD, CARGO, PWR, DEF, SYS**. Each has its own row of sub-tabs. Anything is two taps away.
@@ -32,4 +39,4 @@ Stuff like turning off a generator or locking doors needs a second tap within a 
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
 - [Server admin](Server-Admin.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)

@@ -1,3 +1,10 @@
+---
+title: Pins and filters
+layout: default
+parent: Cargo and sorting
+nav_order: 2
+---
+
 # Keep here pins and item filters
 
 **Short version:** **Keep here** pulls an item into a box from everywhere. **Item filter** makes a box take only certain items.
@@ -25,4 +32,4 @@ Container terminal lists, the cargo LCD item detail (**KEEP HERE** / **FILTER**)
 - [Cargo sorting](Cargo-Sorting.md)
 - [Refineries](Refineries.md)
 
-[← Back to Home](../README.md)
+[← Back to Home](index.md)
