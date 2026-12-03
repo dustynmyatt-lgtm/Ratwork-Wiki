@@ -46,7 +46,7 @@ Good first steps:
 
 ## 5. Grab a wristpad
 
-Craft a **Ratwork Wristpad** (2 Computers, 1 Display, 2 Small Steel Tubes). Press **R** (your pad key) and your Core's Hub pops up on your arm. Sitting in a seat? R gives you the holo HUD instead. More on [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
+Craft a **Ratwork Wristpad** (2 Computers, 1 Display, 2 Small Steel Tubes). Press **R** (your pad key). On foot the pad always opens. If it's already on a Core, that Hub comes up on your arm. If it isn't, you get a LINK screen and pick one. Sitting in a seat? R gives you the holo HUD instead. More on [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
 
 ![Wristpad HOME](images/wristpad-home.png)
 

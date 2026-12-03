@@ -24,6 +24,8 @@ The fleet board shortens the rear slots to **LEFT** and **RIGHT**, and a second 
 - Formations survive a save and reload. If the leader is lost (destroyed, gone, or out of range), the wingman holds and sends you a private note. When the leader is back and within 25 km, it rejoins on its own.
 - **LEAVE**, **ABORT**, or grabbing the wingman's controls ends it.
 - The leader ignores its own healthy wingmen, and anything docked to them, so it doesn't try to dodge the front slots. Asteroids, other grids, and a wingman that has stopped on a hold still count, and the leader steers around those as before.
+- Your own fleet does not count as occupying a stop. Formed wingmen, ships you've docked or carried, and your own grid are ignored. A different grid still holds the stop. HOME, the FLEET board, the Fleet LCD and your alerts then read **HOLDING: stop occupied by &lt;grid&gt;**.
+- Anyone standing on, attached to (mag-boots included), or seated in any ship of the same fleet is ignored for player-in-path. A real player in the way shows **HOLDING: player in path (&lt;name&gt;)** in those same places. After about 20 seconds the line adds **STUCK**. A wingman tries to rejoin the formation. A ship on its own keeps holding and shows the stuck alert.
 
 ## Fleet jumps
 
@@ -38,11 +40,17 @@ A leader with wingmen jumps with them.
 
 **Staggered jump** is a toggle in **OPTIONS** (under FLIGHT), off by default. It's the leader's setting. Turn it on and each wingman jumps at a random 0–5 second offset, so the fleet arrives in a ragged wave instead of all at once.
 
+## Dock and launch
+
+When the carrier is parked or holding, you can dock wingmen onto it and launch them back off. **DOCK** and **LAUNCH** are on the leader's **OPS > FLEET** board and on the **Ratwork Fleet** LCD. A moving carrier isn't supported yet.
+
 ## Fleet board
 
-On the leader, **OPS > FLEET** (and a **Ratwork Fleet** LCD) only show up while ships are following you. Each wingman gets a row with its name, slot, status (following, catching up, detour, dock wait, hold with the reason, or jump ready with its charge) and how far it is from its slot. A small top-down map shows where everyone sits around you.
+On the leader, **OPS > FLEET** shows while ships are following you. The same board is the **Ratwork Fleet** app: on any LCD, open the script list and pick **Ratwork Fleet**. You get a status strip, the wingman rows, list arrows on a 1x1 screen, and a footer that reads **N wingmen · N docked**. **DOCK** and **LAUNCH** are on this board when the carrier is parked or holding.
 
-You can tap rows to select them. The board is read-only for now.
+Each wingman gets a row with its name, slot, status (following, catching up, detour, dock wait, hold with the reason, or jump ready with its charge) and how far it is from its slot. A small top-down map shows where everyone sits around you.
+
+You can tap rows to select them.
 
 See [Fleet status and maps](Fleet-and-Map.md) for a preview of the board.
 

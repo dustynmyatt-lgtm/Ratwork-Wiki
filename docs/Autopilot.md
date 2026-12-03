@@ -22,7 +22,7 @@ nav_order: 1
 
 ## OPS tabs
 
-**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings, including AUTO JUMP under Top speed), **LOG** (last 80 flight events). **FLEET** shows on the leader while wingmen are following — see [Wingman formation](Wingman.md).
+**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings, including AUTO JUMP under Top speed), **LOG** (last 80 flight events). **LINK** lists every Core you can reach. **FLEET** shows on the leader while wingmen are following. See [Wingman formation](Wingman.md) and [Control Hub tabs](Control-Hub.md).
 
 ## What she does
 
@@ -34,6 +34,10 @@ nav_order: 1
 ## HOLD
 
 HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAGE, PLAYER IN PATH, TRIP FUEL or POWER holds. Hard collision and terrain checks stay on.
+
+Your own fleet does not count as occupying a stop. Formed wingmen, ships you've docked or carried, and your own grid are ignored. A different grid still holds the ship. You'll see **HOLDING: stop occupied by &lt;grid&gt;** on HOME, the FLEET board, the Fleet LCD and as an alert, where that line used to say only FLYING.
+
+Anyone standing on, attached to (including mag-boots), or seated in any ship of the same fleet is ignored for player-in-path. A real player in the way shows **HOLDING: player in path (&lt;name&gt;)** in those same places. After about 20 seconds the status adds **STUCK**. A wingman tries to rejoin the formation. A ship on its own keeps holding and shows the stuck alert.
 
 ## Ground rules
 

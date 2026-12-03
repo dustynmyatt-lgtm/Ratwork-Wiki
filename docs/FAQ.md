@@ -31,6 +31,12 @@ It tries really hard not to, and HOLDs when unsure. I still can't guarantee it. 
 **How do I fly ships in formation?**
 On the wingman, open **ROUTE > ASSIST > FORMATION**, pick a slot, then pick a leader within 1 km. See [Wingman formation](Wingman.md).
 
+**Can I dock wingmen on my carrier?**
+Yes, when that carrier is parked or holding. **DOCK** and **LAUNCH** are on the leader's **OPS > FLEET** board and on a **Ratwork Fleet** LCD. A moving carrier isn't supported yet. See [Wingman formation](Wingman.md).
+
+**The wristpad used to say NO SIGNAL.**
+On foot it still opens. You get a LINK screen and pick a Core. See [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
+
 **A ship vanished when I joined a world.**
 If that ship had a conveyor sorter set to Drain All, an older Welding, Mining or Salvage Laser build could stop the game loading it for joining players. Update those mods and do a full game restart. The lasers themselves work the same.
 

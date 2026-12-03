@@ -19,7 +19,11 @@ nav_order: 2
 
 ## Screens remember where you were
 
-Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Wall Hub screens now match the wristpad when you scroll lists (the page art no longer paints over your rows). **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
+Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Scrolling keeps list rows below the header and tabs, and off the page art. That covers the standalone apps (Autocraft, Inventory, Power, Power Drain, Ores, Alerts, Threat, Airlock, Lighting and Fleet) and the Hub, wristpad and holo pages that use the same list. A 1x1 Autocraft is the tightest of these. **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
+
+## Ratwork Fleet LCD
+
+**Ratwork Fleet** is an app on any LCD's script list. It shows the same board as **OPS > FLEET**: a status strip, the wingman list, list arrows on a 1x1 screen, a footer of **N wingmen · N docked**, and **DOCK** / **LAUNCH** when the carrier is parked or holding. See [Fleet status and maps](Fleet-and-Map.md).
 
 ## Read only
 

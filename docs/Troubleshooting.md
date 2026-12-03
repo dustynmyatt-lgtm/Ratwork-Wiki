@@ -19,12 +19,15 @@ nav_order: 2
 
 The reason is on the screen. Usually: no power, turned off, STANDBY (another Core runs this construct), or ERROR (wrong Core type, no owner, over the Core limit).
 
-## Wristpad won't open
+## Wristpad won't open, or opens on LINK
+
+On foot the pad always comes up. If it isn't on a Core you get a LINK screen (**NO CORE**) instead of NO SIGNAL. Pick a Core from the list. A row with no button tells you why: antenna off, not broadcasting, damaged, range 0, missing on both sides, or out of range. SIGNAL NOT FOUND on that screen means the remembered Core is out of local range. The list under it is still the Cores you can pick.
+
+If it still won't open:
 
 - Do you have the item (if the server requires it)?
 - Hands busy? It stows your tool first, give it a second.
 - Suit energy above 1%?
-- SIGNAL NOT FOUND = too far. Get within 25 m or use a powered, broadcasting antenna on the Core's construct.
 - Key conflict? `/ratwork padkey list` and rebind.
 
 ## Sorting isn't moving stuff
@@ -39,7 +42,9 @@ Read the reason on the row. Usually missing ingots or no free assembler. It retr
 
 ## Autopilot HOLDs
 
-The reason is on the status line and in OPS > LOG. Fix it, press CONTINUE. Check the Nav block faces the right way (FRONT = nose, BOTTOM = belly). A wingman also holds if it can't hover, or if its leader is gone; it rejoins when the leader is back within 25 km. See [Wingman formation](Wingman.md).
+The reason is on the status line and in OPS > LOG. Fix it, press CONTINUE. Check the Nav block faces the right way (FRONT = nose, BOTTOM = belly). A wingman also holds if it can't hover, or if its leader is gone; it rejoins when the leader is back within 25 km.
+
+**HOLDING: stop occupied by &lt;grid&gt;** means another ship is on that stop. Your own formed wingmen, ships you've docked or carried, and your own grid do not count. **HOLDING: player in path (&lt;name&gt;)** means someone is actually in the way. People standing on, mag-booted to, or seated in any ship of the same fleet do not count. After about 20 seconds the line adds **STUCK**. A wingman tries to rejoin the formation. A ship on its own keeps holding and shows the stuck alert. See [Wingman formation](Wingman.md).
 
 ## A ship is missing for a joining player
 
