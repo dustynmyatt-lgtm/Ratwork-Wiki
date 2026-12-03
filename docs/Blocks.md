@@ -21,7 +21,7 @@ nav_order: 2
 | **Conveyor Cable** | Conveyor link up to 50 m per block. |
 | **Wristpad** | A crafted item, not a block. Keep it in your inventory. |
 
-Any LCD or cockpit screen can also run a Ratwork app from its Script list.
+Any LCD or cockpit screen can also run a Ratwork app from its Script list. **Ratwork Fleet** is one of them, and it shows the same board as OPS > FLEET.
 
 ## Core states
 

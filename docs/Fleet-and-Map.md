@@ -11,13 +11,15 @@ nav_order: 5
 
 ## Formation board
 
-On the leader, **OPS > FLEET** and a **Ratwork Fleet** LCD appear while ships are following you. Each row shows the wingman's name, slot, status and distance from its slot, with a top-down map of the formation. You can tap a row to select it. The board is read-only for now.
+On the leader, **OPS > FLEET** appears while ships are following you. Pick **Ratwork Fleet** on any LCD's script list for the same board: a status strip, one row per wingman, list arrows on a 1x1 screen, and a footer that reads **N wingmen · N docked**. You can tap a row to select it. When the carrier is parked or holding, **DOCK** and **LAUNCH** are on this board. A moving carrier isn't supported yet.
+
+Each row shows the wingman's name, slot, status and distance from its slot, with a top-down map of the formation. A hold is named here, on HOME, on the Fleet LCD and as an alert: **HOLDING: stop occupied by &lt;grid&gt;**, or **HOLDING: player in path (&lt;name&gt;)**. Your own fleet does not count as sitting on the stop, and people on your own ships do not count as in the path. See [Autopilot basics](Autopilot.md).
 
 ![OPS FLEET board](images/hub-ops-fleet.png)
 
-*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact. On a parked or holding carrier, the live board also has DOCK and LAUNCH.*
 
-How to join, jump and return is on [Wingman formation](Wingman.md).
+How to join, jump, dock and return is on [Wingman formation](Wingman.md).
 
 ## Fleet
 
