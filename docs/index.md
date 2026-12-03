@@ -23,6 +23,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 | Auto-build parts | [Autocraft](Autocraft.md) |
 | Set up an airlock | [Airlocks](Airlocks.md) |
 | Make a ship fly itself | [Autopilot basics](Autopilot.md) |
+| Fly ships in formation | [Wingman formation](Wingman.md) |
 | Fix something that isn't working | [Troubleshooting](Troubleshooting.md) |
 | Run it on a server | [Server admin](Server-Admin.md) |
 
@@ -59,6 +60,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 - [Autopilot basics](Autopilot.md)
 - [Routes, ports, home and LOOP](Routes-and-Ports.md)
 - [Cruise control and glide](Cruise.md)
+- [Wingman formation](Wingman.md)
 - [Fleet status and maps](Fleet-and-Map.md)
 
 **Docking**

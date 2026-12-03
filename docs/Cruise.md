@@ -20,5 +20,6 @@ nav_order: 3
 
 - [Autopilot basics](Autopilot.md)
 - [Routes and ports](Routes-and-Ports.md)
+- [Wingman formation](Wingman.md)
 
 [← Back to Home](index.md)

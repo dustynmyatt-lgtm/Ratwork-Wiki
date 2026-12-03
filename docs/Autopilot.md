@@ -22,14 +22,14 @@ nav_order: 1
 
 ## OPS tabs
 
-**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings), **LOG** (last 80 flight events).
+**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings, including AUTO JUMP under Top speed), **LOG** (last 80 flight events). **FLEET** shows on the leader while wingmen are following — see [Wingman formation](Wingman.md).
 
 ## What she does
 
 - Pad to pad, planet to planet, and back to the exact connector you meant.
 - Over planets she follows the terrain above a safety net, climbing early for hills.
 - Steers around stations, grids and asteroids. HOLDs when the way is shut.
-- Can use your jump drives for long legs.
+- Can use your jump drives for long legs. AUTO JUMP sits under Top speed in OPTIONS and is on by default. A leader with wingmen waits so the fleet can jump together.
 
 ## HOLD
 
@@ -45,6 +45,7 @@ HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAG
 
 - [Routes and ports](Routes-and-Ports.md)
 - [Cruise control](Cruise.md)
+- [Wingman formation](Wingman.md)
 - [Fleet and map](Fleet-and-Map.md)
 - [Troubleshooting](Troubleshooting.md)
 

@@ -28,6 +28,12 @@ Put `[Manual]` in its name or tick Ratwork: Manual.
 **Will autopilot crash my ship?**
 It tries really hard not to, and HOLDs when unsure. I still can't guarantee it. Ride along the first few times.
 
+**How do I fly ships in formation?**
+On the wingman, open **ROUTE > ASSIST > FORMATION**, pick a slot, then pick a leader within 1 km. See [Wingman formation](Wingman.md).
+
+**A ship vanished when I joined a world.**
+If that ship had a conveyor sorter set to Drain All, an older Welding, Mining or Salvage Laser build could stop the game loading it for joining players. Update those mods and do a full game restart. The lasers themselves work the same.
+
 **Where's the full command list?**
 `/ratwork help` in game.
 

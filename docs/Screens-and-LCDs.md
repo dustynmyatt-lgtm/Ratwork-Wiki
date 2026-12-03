@@ -13,9 +13,13 @@ nav_order: 2
 
 `/ratwork pointer crosshair` (default), `/ratwork pointer dot`, or `/ratwork pointer off`.
 
+## Lag finder
+
+`/ratwork screens on` starts a client-side lag finder. `/ratwork screens` shows a table of each screen's draw time, redraws per second, and what keeps triggering them. `/ratwork screens off` stops it. It's off by default, shuts itself off after 10 minutes, and doesn't change how anything looks or behaves. See `/ratwork help` for the full command.
+
 ## Screens remember where you were
 
-Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer.
+Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Wall Hub screens now match the wristpad when you scroll lists (the page art no longer paints over your rows). **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
 
 ## Read only
 

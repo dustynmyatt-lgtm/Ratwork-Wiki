@@ -35,6 +35,10 @@ Large: 0.5 MW idle, 12 MW salvaging. Small: 0.1 MW idle, 2.5 MW salvaging.
 
 Rock between the turret and a block stops it. Connect it to cargo, it pauses with FULL rather than dump parts on the floor.
 
+## Joining a world: missing ships
+
+If you joined someone else's world and a ship with a conveyor sorter set to **Drain All** was just gone, that was a setup bug on the laser's end: it added its terminal rows too early for joining players, and the game couldn't finish its own sorter controls. That's fixed. The laser itself works exactly the same. Do a full Space Engineers restart after updating.
+
 ## See also
 
 - [Welding Laser](Welding-Laser.md)

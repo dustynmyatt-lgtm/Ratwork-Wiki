@@ -19,8 +19,10 @@ nav_order: 3
 ## Signal
 
 - **LOCAL**: within 25 m of the Core's grid.
-- **ANT**: through a powered, broadcasting antenna on the Core's construct. Bars show how good it is.
+- **ANT**: through a powered, broadcasting antenna on the Core's construct. Bars show how good it is. Radio and laser relays count, and you can use a Core on another loaded grid this way. Ratwork does not add its own range cap by default; admins can set one with `/ratwork antennacap`.
 - Nothing? You'll see SIGNAL NOT FOUND.
+
+If you use **Steady wristpad**, the pad sits higher in your view so it's out of the way of whatever's in front of you, like the seated holo. Same size; the click area moved up with it. The normal (non-steady) pad and the seated holo are unchanged.
 
 ## Holo HUD
 

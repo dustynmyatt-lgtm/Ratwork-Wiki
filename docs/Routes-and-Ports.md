@@ -36,11 +36,16 @@ Save a route under a name (with its tags, cargo actions and LOOP) and load it on
 
 ## Jump
 
-Auto jump for far legs is on by default. She climbs out of the gravity well, jumps (chaining jumps if needed), and flies the rest. Use `@JUMP` in a GPS name to force it.
+**AUTO JUMP** sits under Top speed in OPTIONS and is on by default. She climbs out of the gravity well, jumps (chaining jumps if needed), and flies the rest. Turn it off mid-leg and she flies the rest of that leg right away. Use `@JUMP` in a GPS name to force a jump. A leader with wingmen waits so the fleet can jump together — see [Wingman formation](Wingman.md).
+
+## Return to formation
+
+A ship that has left a formation still remembers its leader and slot. Add **ADD STOP > RETURN TO FORMATION** as the last stop of a dock or refuel run and it flies back (Auto jump included if it's far) and slots into its old place.
 
 ## See also
 
 - [Autopilot basics](Autopilot.md)
+- [Wingman formation](Wingman.md)
 - [Docking and loadouts](Docking-and-Loadouts.md)
 - [Fleet and map](Fleet-and-Map.md)
 

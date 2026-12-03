@@ -39,6 +39,7 @@ Everyone can see it: server sim / UPS and what Ratwork itself is costing. `/ratw
 
 - `/ratwork wristpad required on|off`: whether players need the wristpad item.
 - `/ratwork lcdpopup on|off`: vanilla text popup on non-Ratwork LCDs.
+- `/ratwork antennacap <metres>`: optional cap on using a Core through the antenna network (radio and laser relays count). `0` means no extra Ratwork cap, and that is the default. The antenna's own broadcast range still applies. Anyone can read the current value with `/ratwork antennacap`.
 - Core limit per player: if someone hits it, the message names the fix.
 - Laser block limits: see each laser page.
 

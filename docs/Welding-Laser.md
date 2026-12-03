@@ -36,6 +36,10 @@ About 2 kW idle. 15 MW (large) / 4.5 MW (small) while welding.
 
 `/weldinglaser limit`, `/weldinglaser limit <n>`, `/weldinglaser limit grid <n>`. 0 = unlimited.
 
+## Joining a world: missing ships
+
+If you joined someone else's world and a ship with a conveyor sorter set to **Drain All** was just gone, that was a setup bug on the laser's end: it added its terminal rows too early for joining players, and the game couldn't finish its own sorter controls. That's fixed. The laser itself works exactly the same. Do a full Space Engineers restart after updating.
+
 ## See also
 
 - [Autocraft](Autocraft.md)

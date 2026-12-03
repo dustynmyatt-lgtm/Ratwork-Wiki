@@ -12,7 +12,9 @@ nav_order: 2
 - `/ratwork help`, `/ratwork help 2`, `/ratwork help <command>` for details.
 - `/ratwork padkey <key>` / `/ratwork holokey <key>`, and `list` to see valid key names.
 - `/ratwork pointer crosshair|dot|off`
+- `/ratwork screens on` / `off` — lag finder (off by default, auto-off after 10 minutes)
 - `/ratwork perf`
+- `/ratwork antennacap` — read the optional antenna control cap. Admins: `/ratwork antennacap <metres>` (`0` = no cap, the default)
 
 Laser mods have their own: `/mininglaser help`, `/weldinglaser limit`.
 

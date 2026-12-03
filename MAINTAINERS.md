@@ -2,24 +2,27 @@
 
 Player pages describe what is **on the Steam Workshop**, not test builds. When a new version is uploaded, diff its Workshop changelog against the table below and update only the pages it touches.
 
-## Baseline used for this draft (Dec 1 2026)
+## Baseline used for this draft (Dec 2 2026)
+
+Steam published-file metadata has no separate version string for these uploads. Cite the Workshop change-notes title and the upload time (America/Chicago). Do not put internal build IDs on player pages.
 
 | Mod | Workshop ID | Version / last upload this wiki matches |
 |---|---|---|
-| Ratwork Logistics | 3831904142 | 2.8.1, update of Nov 30 2026 ~4:15 PM CST (cruise ignores tiny debris) |
-| Ratwork Mining Laser | 3843173404 | Workshop description as of Dec 1 2026 |
-| Ratwork Welding Laser | 3844958053 | Workshop description as of Dec 1 2026 |
-| Ratwork Salvage Laser | 3845593301 | Workshop description as of Dec 1 2026 |
-| Ratwork Combat Lasers | 3846195064 | Workshop description as of Dec 1 2026 |
+| Ratwork Logistics | 3831904142 | Workshop update of Dec 2, 2026, 7:20 PM CT — "Wingmen, fleet jumps and a fleet board" (includes earlier-tonight wall-Hub / fleet work) |
+| Ratwork Mining Laser | 3843173404 | Workshop update of Dec 2, 2026, 7:21 PM CT (change notes published blank; same joining-player / Drain All load fix as Welding) |
+| Ratwork Welding Laser | 3844958053 | Workshop update of Dec 2, 2026, 7:21 PM CT — "Fix: joining players could lose a whole ship" |
+| Ratwork Salvage Laser | 3845593301 | Workshop update of Dec 2, 2026, 7:21 PM CT (change notes published blank; same joining-player / Drain All load fix as Welding) |
+| Ratwork Combat Lasers | 3846195064 | Workshop description as of Dec 1 2026 (not part of the Dec 2 uploads) |
 
 ## Pages and what they match
 
-All pages under `docs/` match the Logistics baseline above, except the laser pages, which match their own Workshop descriptions:
+All pages under `docs/` match the Logistics baseline above, except the laser pages, which match their own Workshop uploads:
 
 - `Mining-Laser.md` → Mining Laser
 - `Welding-Laser.md` → Welding Laser
 - `Salvage-Laser.md` → Salvage Laser
-- `Combat-Lasers.md` → Combat Lasers (Logistics hook described on `Defense.md`)
+- `Combat-Lasers.md` → Combat Lasers (unchanged; Logistics hook described on `Defense.md`)
+- `Wingman.md` → Logistics Wingman formation (Dec 2 2026 upload)
 
 ## Images
 
@@ -37,6 +40,7 @@ Everything in `docs/images/` is a **simulated** preview from the mod's screen pr
 | hub-addl-shields.png | simulated | Defense |
 | hub-admin-settings.png | simulated | Server-Admin |
 | hub-perf.png | simulated | Server-Admin |
+| hub-ops-fleet.png | simulated (from the mod's Fleet board layout; banners and internal IDs removed) | Fleet-and-Map, linked from Wingman |
 
 ## Rules for edits
 

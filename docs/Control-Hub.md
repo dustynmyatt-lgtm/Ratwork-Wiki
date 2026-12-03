@@ -16,7 +16,7 @@ nav_order: 1
 | Group | What's in it |
 |---|---|
 | **HOME** | Overview of the grid, plus SETTINGS, PERF and (admins only) ADMIN. |
-| **OPS** | Autopilot routes, ports, flight options and log on ships. Map. |
+| **OPS** | Autopilot routes, ports, flight options and log on ships. Map. **FLEET** on a leader while wingmen are following. |
 | **PROD** | Refineries, autocraft, food, store trading. Nanobot Build and Repair / Drill and Fill if you run them. |
 | **CARGO** | Inventory, docking and loadouts, dump. |
 | **PWR** | Power grid, lights, music, life support (rooms, airlocks, purge, environment). |
@@ -24,6 +24,10 @@ nav_order: 1
 | **SYS** | General stuff, comms, log, tuning. |
 
 Some tabs only show up when they make sense. No food processor, no FOOD tab. No Defense Shields mod, no SHIELDS tab. Autopilot only shows on Ship Cores.
+
+## Remote OPS
+
+You can use a Core on another loaded grid if you can reach it through your antenna network. Radio and laser relays count. Ratwork does not add its own range cap by default; the antenna's broadcast range still applies. Admins can set a cap with `/ratwork antennacap <metres>` (`0` means no cap, and that is the default).
 
 ## Same Hub everywhere
 

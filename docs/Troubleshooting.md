@@ -39,7 +39,11 @@ Read the reason on the row. Usually missing ingots or no free assembler. It retr
 
 ## Autopilot HOLDs
 
-The reason is on the status line and in OPS > LOG. Fix it, press CONTINUE. Check the Nav block faces the right way (FRONT = nose, BOTTOM = belly).
+The reason is on the status line and in OPS > LOG. Fix it, press CONTINUE. Check the Nav block faces the right way (FRONT = nose, BOTTOM = belly). A wingman also holds if it can't hover, or if its leader is gone; it rejoins when the leader is back within 25 km. See [Wingman formation](Wingman.md).
+
+## A ship is missing for a joining player
+
+If a ship with a conveyor sorter set to **Drain All** failed to load when someone joined the world, that was a laser terminal-setup bug. Update the Ratwork Welding, Mining and Salvage Lasers and do a full Space Engineers restart. The lasers themselves work the same.
 
 ## Server weirdness after an update
 
