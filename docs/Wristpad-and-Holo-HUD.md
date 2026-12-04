@@ -15,6 +15,7 @@ nav_order: 3
 - Press your pad key (**R** by default). If you're holding a tool, it stows it first. Nothing gets dropped.
 - It locks onto the Core of the grid you're looking at, or reopens to the last one.
 - Aim at an assembler, refinery, reactor or battery to open that block's screen.
+- The pad shows the same tabs as the Hub, and all of them stay visible. `/ratwork simple` no longer hides any tabs; it just tells you that.
 
 ## LINK screen
 

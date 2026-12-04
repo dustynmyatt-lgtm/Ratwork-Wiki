@@ -31,6 +31,10 @@ nav_order: 1
 
 Airlocks reset to a safe idle state. You won't load in to both doors locked.
 
+## Auto doors and elevator mods
+
+Auto doors work with the game's own doors, including on a grid you paste in. Ratwork leaves **VCZ Elevator Remastered** doors alone, so that elevator mod shouldn't take a server down. If a door does misbehave, Ratwork logs it instead of crashing the server.
+
 ## See also
 
 - [Air and pressure](Air-and-Pressure.md)

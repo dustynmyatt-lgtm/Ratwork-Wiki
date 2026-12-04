@@ -15,6 +15,7 @@ nav_order: 2
 - `/ratwork screens on` / `off` — lag finder (off by default, auto-off after 10 minutes)
 - `/ratwork perf`
 - `/ratwork antennacap` — read the optional antenna control cap. Admins: `/ratwork antennacap <metres>` (`0` = no cap, the default)
+- `/ratwork simple` — all pad tabs always show; this just tells you that
 
 Laser mods have their own: `/mininglaser help`, `/weldinglaser limit`.
 

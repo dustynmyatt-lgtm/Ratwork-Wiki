@@ -23,7 +23,7 @@ Range is 1 km.
 - **Overcharge**: about 2.5x damage, less heat, up to 1200 m, roughly 4x power. If the grid can't keep up it drops back and tries again.
 - **Beam color**: pick it in the terminal.
 - Works with Warfare 3 targeting groups, Custom Turret Controllers and Event Controllers.
-- WeaponCore ignores them. With Ratwork Logistics they hook into [Defense](Defense.md), but Logistics isn't required.
+- WeaponCore ignores them. With Ratwork Logistics they hook into [Defense](Defense.md), but Logistics isn't required. The Logistics turret line-of-sight toggle does not apply to these turrets.
 
 ## See also
 

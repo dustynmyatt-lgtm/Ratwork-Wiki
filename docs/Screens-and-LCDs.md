@@ -19,7 +19,7 @@ nav_order: 2
 
 ## Screens remember where you were
 
-Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Scrolling keeps list rows below the header and tabs, and off the page art. That covers the standalone apps (Autocraft, Inventory, Power, Power Drain, Ores, Alerts, Threat, Airlock, Lighting and Fleet) and the Hub, wristpad and holo pages that use the same list. A 1x1 Autocraft is the tightest of these. **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
+Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Scrolling keeps list rows below the header and tabs, and off the page art. The header should stay put while you scroll, on every page and screen size. That covers the standalone apps (Autocraft, Inventory, Power, Power Drain, Ores, Alerts, Threat, Airlock, Lighting and Fleet) and the Hub, wristpad and holo pages that use the same list. A 1x1 Autocraft is the tightest of these. **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
 
 ## Ratwork Fleet LCD
 

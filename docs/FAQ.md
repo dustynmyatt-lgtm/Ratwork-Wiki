@@ -37,6 +37,12 @@ Yes, when that carrier is parked or holding. **DOCK** and **LAUNCH** are on the 
 **The wristpad used to say NO SIGNAL.**
 On foot it still opens. You get a LINK screen and pick a Core. See [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
 
+**What happened to simple mode on the pad?**
+All pad tabs always show now, same as the Hub. `/ratwork simple` just tells you that. See [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
+
+**Do elevator mods crash the server?**
+**VCZ Elevator Remastered** shouldn't. Ratwork leaves those elevator doors alone. Auto doors still work on the game's own doors. After updating, do a full game restart. See [Airlocks](Airlocks.md).
+
 **A ship vanished when I joined a world.**
 If that ship had a conveyor sorter set to Drain All, an older Welding, Mining or Salvage Laser build could stop the game loading it for joining players. Update those mods and do a full game restart. The lasers themselves work the same.
 

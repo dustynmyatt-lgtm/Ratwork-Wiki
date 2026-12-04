@@ -50,6 +50,14 @@ The reason is on the status line and in OPS > LOG. Fix it, press CONTINUE. Check
 
 If a ship with a conveyor sorter set to **Drain All** failed to load when someone joined the world, that was a laser terminal-setup bug. Update the Ratwork Welding, Mining and Salvage Lasers and do a full Space Engineers restart. The lasers themselves work the same.
 
+## Auto doors or an elevator mod
+
+Auto doors should work on the game's own doors, including on a pasted-in grid. **VCZ Elevator Remastered** doors are left alone on purpose so that mod doesn't take the server down. Update Ratwork Logistics and do a full game restart (not just a world reload). See [Airlocks](Airlocks.md).
+
+## List rows scroll up into the header on a 1x1 LCD
+
+That's fixed. The header should stay put while you scroll, on every page and screen size. Update and do a full restart. See [Touch screens and LCDs](Screens-and-LCDs.md).
+
 ## Server weirdness after an update
 
 Restart the server so it loads the new Workshop version.

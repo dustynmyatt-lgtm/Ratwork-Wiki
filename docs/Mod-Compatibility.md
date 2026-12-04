@@ -18,7 +18,8 @@ nav_order: 3
 | **Nanobot Drill and Fill** | PROD > DnF page. |
 | **WeaponCore** | On/off only. |
 | **Grabby Hands** | Pad/holo keys move to ( ' ) and ( \ ). |
-| **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. |
+| **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. The Logistics turret line-of-sight toggle does not apply to Combat Lasers. |
+| **VCZ Elevator Remastered** | Ratwork leaves those elevator doors alone so they don't crash the server. Auto doors still work on the game's own doors. |
 | **AMP** | Pairs well if you want mining drones. |
 
 Modded items show up in sorting and autocraft automatically.
