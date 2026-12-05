@@ -11,7 +11,7 @@ nav_order: 1
 
 ## Install on a server
 
-- Add Ratwork Logistics and Touch Screen API from the Workshop.
+- Add [Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) from the Workshop. Touch Screen API is not required for Ratwork from 3.0.0. Add it only if another mod on the server needs it.
 - After an update, **restart the server**. If players build with a newer client version than the server has loaded, weird things happen. Restart fixes it.
 - Works with in-game scripts disabled. No Programmable Blocks.
 - Cores are a Programmable Block subtype, so a PB block limit may count them.
@@ -47,6 +47,7 @@ See `/ratwork help` for the full admin list.
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Chat commands](Commands.md)
 - [Mod compatibility](Mod-Compatibility.md)
 - [Troubleshooting](Troubleshooting.md)

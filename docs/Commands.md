@@ -11,7 +11,10 @@ nav_order: 2
 
 - `/ratwork help`, `/ratwork help 2`, `/ratwork help <command>` for details.
 - `/ratwork padkey <key>` / `/ratwork holokey <key>`, and `list` to see valid key names.
-- `/ratwork pointer crosshair|dot|off`
+- `/ratwork touch` — status. `/ratwork touch engine rat|tap` switches the touch engine (Rat Tap is the default). `/ratwork touch sounds on|off|quiet|normal|loud` sets scroll-tick and click volume (only you hear them).
+- `/ratwork cursor calibrate` — put the arrow tip on the dot and click. `up|down|left|right` nudge it; `reset` restores the default.
+- `/ratwork pad gps on|off` — hide GPS markers while the pad is up (on by default).
+- `/ratwork music shared on|off | stop` — hear the base radio, or stop what you hear. See [Alarms, sound and music](Alarms-Sound-Music.md).
 - `/ratwork screens on` / `off` — lag finder (off by default, auto-off after 10 minutes)
 - `/ratwork perf`
 - `/ratwork antennacap` — read the optional antenna control cap. Admins: `/ratwork antennacap <metres>` (`0` = no cap, the default)
@@ -23,7 +26,9 @@ I'm not copying the full list here on purpose. `/ratwork help` is always up to d
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Server admin](Server-Admin.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
+- [Touch screens and LCDs](Screens-and-LCDs.md)
 
 [← Back to Home](index.md)

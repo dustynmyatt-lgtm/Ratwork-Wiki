@@ -22,7 +22,14 @@ nav_order: 1
 
 ## OPS tabs
 
-**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings, including AUTO JUMP under Top speed), **LOG** (last 80 flight events). **LINK** lists every Core you can reach. **FLEET** shows on the leader while wingmen are following. See [Wingman formation](Wingman.md) and [Control Hub tabs](Control-Hub.md).
+**ROUTE** (stops and FLY ROUTE), **PORTS** (saved pads and home), **OPTIONS** (flight settings, including AUTO JUMP under Top speed, and **Cancel with keys only**), **LOG** (last 80 flight events). **LINK** lists every Core you can reach. **FLEET** shows on the leader while wingmen are following. See [Wingman formation](Wingman.md) and [Control Hub tabs](Control-Hub.md).
+
+## HUD, lights and the AP Log
+
+- A new **AUTOPILOT** line on your HUD: cyan while flying, amber while waiting. Hiding the HUD hides it too.
+- Tag lights **[Autopilot]** and they go green while flying and amber while waiting, then go back to how they were.
+- **Cancel with keys only** sits in OPTIONS. When it's on, looking around with the mouse won't cancel AP. Off by default.
+- **Ratwork AP Log** is an app on any LCD's script list: a scrolling flight log that follows the newest events. Name a plain LCD **[AP Log]** and it shows the same log as text, which plays nicely with HUD LCD mods.
 
 ## What she does
 
@@ -47,6 +54,7 @@ Anyone standing on, attached to (including mag-boots), or seated in any ship of 
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Routes and ports](Routes-and-Ports.md)
 - [Cruise control](Cruise.md)
 - [Wingman formation](Wingman.md)

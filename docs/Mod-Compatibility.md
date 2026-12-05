@@ -7,11 +7,11 @@ nav_order: 3
 
 # Mod compatibility
 
-**Short version:** Touch Screen API for touch. Everything else is optional and detected automatically.
+**Short version:** nothing else is required. Optional mods are detected automatically.
 
 | Mod | What Ratwork does with it |
 |---|---|
-| **Touch Screen API** | Touch on LCDs, wristpad and holo. Without it, screens are read-only. |
+| **Touch Screen API** | Optional. Ratwork uses its own Rat Tap engine by default, so this is not required. Keep it subscribed if another mod needs it, or if you want `/ratwork touch engine tap`. |
 | **Defense Shields** | DEF > SHIELDS console. |
 | **Nerd's Shield Framework** packs | DEF > ADDL SHIELDS. |
 | **Nanobot Build and Repair** | PROD > BaR page, can feed autocraft. |
@@ -28,6 +28,7 @@ Only one copy of Ratwork runs. A second copy stays idle.
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Defense](Defense.md)
 - [Server admin](Server-Admin.md)
 

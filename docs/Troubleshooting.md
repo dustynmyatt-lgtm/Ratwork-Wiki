@@ -11,13 +11,21 @@ nav_order: 2
 
 ## Screens don't respond to clicks
 
-- Is Touch Screen API subscribed and enabled?
 - Is the display set to **Read only**?
-- Try `/ratwork pointer crosshair`.
+- Did you do a full Space Engineers restart after updating to 3.0.0?
+- Type `/ratwork touch` and check the engine. The default is Rat Tap (`rat`), which needs no extra mod. If you switched to `/ratwork touch engine tap` and Touch Screen API isn't in the world, switch back with `/ratwork touch engine rat`.
 
 ## Screen says CORE OFFLINE
 
 The reason is on the screen. Usually: no power, turned off, STANDBY (another Core runs this construct), or ERROR (wrong Core type, no owner, over the Core limit).
+
+## The arrow tip doesn't sit on the click
+
+On the wristpad and holo, the tip should be the click point. If it looks off, aim at a screen and type `/ratwork cursor calibrate`. Put the tip on the yellow dot and click. `/ratwork cursor up`, `down`, `left` and `right` nudge it. `/ratwork cursor reset` restores the default. See [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
+
+## Camera stuck after loading with the pad up
+
+That's fixed in 3.0.0. After a full restart, loading a save made with the pad raised should put you back in the normal camera. You shouldn't need F6.
 
 ## Wristpad won't open, or opens on LINK
 
@@ -68,6 +76,7 @@ Come find me on Discord (link on the Workshop page) with what you did and what t
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [FAQ](FAQ.md)
 - [Server admin](Server-Admin.md)
 - [Quick start](Quick-Start.md)

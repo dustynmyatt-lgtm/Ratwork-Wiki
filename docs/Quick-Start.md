@@ -7,13 +7,15 @@ nav_order: 1
 
 # Quick start: Ratwork Logistics in 5 minutes
 
-**Short version:** subscribe to Ratwork Logistics and Touch Screen API, enable both, build a Core, put up a Ratwork LCD, open the Control Hub. That's it. Everything else is optional.
+**Short version:** subscribe to Ratwork Logistics, enable it, build a Core, put up a Ratwork LCD, open the Control Hub. That's it. Everything else is optional. You don't need Touch Screen API.
 
 ## 1. Install
 
-1. Subscribe to [Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) and [Touch Screen API](https://steamcommunity.com/sharedfiles/filedetails/?id=2668820525).
-2. Add both to your world (or server) mod list.
+1. Subscribe to [Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142).
+2. Add it to your world (or server) mod list.
 3. Load the world. If you're updating, do a full Space Engineers restart so the scripts recompile.
+
+From 3.0.0, Ratwork uses its own built-in touch engine, **Rat Tap**. Every LCD, Core, wristpad and holo works out of the box. If you still have [Touch Screen API](https://steamcommunity.com/sharedfiles/filedetails/?id=2668820525) subscribed for another mod, that's fine — it doesn't conflict. You can unsubscribe from it if nothing else needs it.
 
 No Programmable Blocks needed. It works on servers with in-game scripts turned off.
 
@@ -54,6 +56,7 @@ Craft a **Ratwork Wristpad** (2 Computers, 1 Display, 2 Small Steel Tubes). Pres
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Blocks and what they do](Blocks.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)

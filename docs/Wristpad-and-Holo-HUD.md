@@ -40,6 +40,18 @@ Sit in a cockpit, flight seat or passenger seat and press your holo key (**R**).
 
 It uses the ship's own Core, never a docked station's. **OPS > LINK** on the holo is the same Core list as on the wall Hub.
 
+## Pointer
+
+On the wristpad and the seated holo, you get an arrow the same size as the normal game cursor. The tip is the click point. Placed LCDs just use your crosshair.
+
+If the tip ever looks off on your setup, aim at a screen and type `/ratwork cursor calibrate`. Put the arrow tip on the yellow dot and click. ESC or the same command cancels. `/ratwork cursor up`, `down`, `left` and `right` nudge it in small steps. `/ratwork cursor reset` restores the built-in default. The offset is only visual — clicks still use the real aim point — and it's saved on this computer.
+
+The pad **SETTINGS** page has a Pointer sensitivity row (`-` / `+` / `RESET`). The default is 0.5 (range 0.2–2.0). If you'd already saved a setting, it's kept.
+
+## GPS markers while the pad is up
+
+GPS markers (and Unknown Signal / encounter markers) hide while the pad is raised, so you can actually read it. Your HUD comes back the way it was when you lower the pad. Toolbar and health stay. This is on by default. Toggle it with `/ratwork pad gps on|off`.
+
 ## Rebinding keys
 
 - `/ratwork padkey <key>` and `/ratwork holokey <key>`, or Hub **SETTINGS**.
@@ -52,6 +64,8 @@ Admins choose whether the wristpad item is needed at all: `/ratwork wristpad req
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
+- [Touch screens and LCDs](Screens-and-LCDs.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Chat commands](Commands.md)
 - [Troubleshooting](Troubleshooting.md)

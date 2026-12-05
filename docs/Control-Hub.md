@@ -15,7 +15,7 @@ nav_order: 1
 
 | Group | What's in it |
 |---|---|
-| **HOME** | Overview of the grid, plus SETTINGS, PERF and (admins only) ADMIN. |
+| **HOME** | Overview of the grid, plus SETTINGS, PERF and (admins only) ADMIN. The top line says which Core you're linked to ("Linked to Station Core" or "Linked to Ship Core", plus its name). Weather and uptime sit in a small corner box. Alert rows have icons; if there are too many, tap **+n more** for the full list. There's no footer on HOME. |
 | **OPS** | Autopilot routes, ports, flight options and log on ships. Map. **LINK** to reach another Core. **FLEET** on a leader while wingmen are following. |
 | **PROD** | Refineries, autocraft, food, store trading. Nanobot Build and Repair / Drill and Fill if you run them. |
 | **CARGO** | Inventory, docking and loadouts, dump. |
@@ -24,6 +24,8 @@ nav_order: 1
 | **SYS** | General stuff, comms, log, tuning. |
 
 Some tabs only show up when they make sense. No food processor, no FOOD tab. No Defense Shields mod, no SHIELDS tab. Autopilot only shows on Ship Cores.
+
+Button names say what they do. Examples: **Auto Defense: On/Off**, **Defensive Mode: On/Off**, **Auto Warning**, **Pause Auto 5 min**, **Power Save**, **HUB +2 DOCKED**. The old "Red Alert" labels are now **Threat Alarm** (lights and alarms go red when you're under attack), **RED ALERT LIGHTS** (a lights-only preset), **AUTO RED LIGHTS: DAMAGE / SELF-DESTRUCT**, and **Red theme** for the colour theme. See [Defense](Defense.md) and [Alerts and security](Alerts-and-Security.md).
 
 ## OPS > LINK
 
@@ -49,6 +51,7 @@ Stuff like turning off a generator or locking doors needs a second tap within a 
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Touch screens and LCDs](Screens-and-LCDs.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
 - [Server admin](Server-Admin.md)

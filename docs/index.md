@@ -11,6 +11,8 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
+**Just updated?** [Ratwork Logistics 3.0.0 (Rat Tap)](Whats-New.md) is on the Workshop as of December 4, 2026. Touch Screen API is no longer required. See [What's new in 3.0.0](Whats-New.md).
+
 ## Common questions
 
 | I want to... | Go here |
@@ -24,6 +26,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 | Set up an airlock | [Airlocks](Airlocks.md) |
 | Make a ship fly itself | [Autopilot basics](Autopilot.md) |
 | Fly ships in formation | [Wingman formation](Wingman.md) |
+| See what changed in 3.0.0 | [What's new in 3.0.0](Whats-New.md) |
 | Fix something that isn't working | [Troubleshooting](Troubleshooting.md) |
 | Run it on a server | [Server admin](Server-Admin.md) |
 
@@ -82,6 +85,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 - [Mod compatibility](Mod-Compatibility.md)
 
 **Help**
+- [What's new in 3.0.0](Whats-New.md)
 - [FAQ](FAQ.md)
 - [Troubleshooting](Troubleshooting.md)
 

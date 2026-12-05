@@ -9,8 +9,8 @@ nav_order: 1
 
 **Short version:** DEF has the Threat Board radar, your weapons, AUTO defense, and shield controls if you run a shield mod.
 
-- **Threat Board**: radar plus contact list. Also as its own LCD. Red Alert and Auto Warning toggles. The alert state is listed once (no doubled-up line). The radar sits in a centred square so it stays round and inside its panel on every screen size.
-- **AUTO** defense and **Defense Mode**.
+- **Threat Board**: radar plus contact list. Also as its own LCD. **Threat Alarm** (lights and alarms go red when you're under attack) and **Auto Warning** toggles. The alert state is listed once (no doubled-up line). The radar sits in a centred square so it stays round and inside its panel on every screen size.
+- **Auto Defense: On/Off** and **Defensive Mode: On/Off**.
 - **Turret line-of-sight check**: a row on the main **DEF > ARMS** view. Only on grids with a Ratwork Core. No Core, vanilla turrets. This toggle does not apply to [Ratwork Combat Lasers](Combat-Lasers.md).
 - **Auto Flares**, ammo cycling, force reload.
 - **Shields**: Defense Shields gets its own SHIELDS tab. Nerd's Shield Framework packs (O-yoroi, Midnight Shield Systems, others) get **ADDL SHIELDS**. Both show if you run both. Turning a generator off drops the field and it recharges from empty.
@@ -23,6 +23,7 @@ Running [Ratwork Combat Lasers](Combat-Lasers.md)? They show up here too.
 
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Combat Lasers](Combat-Lasers.md)
 - [Alerts and security](Alerts-and-Security.md)
 - [Mod compatibility](Mod-Compatibility.md)

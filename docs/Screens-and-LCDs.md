@@ -7,11 +7,24 @@ nav_order: 2
 
 # Touch screens and LCDs
 
-**Short version:** your crosshair is the pointer. Look at a button, click. Scroll lists with the wheel or by dragging. Needs Touch Screen API.
+**Short version:** Rat Tap is built in, so there's nothing extra to subscribe to. On a placed LCD, your crosshair is the pointer. Look at a button, click. Scroll lists with the wheel or by dragging.
+
+## Rat Tap
+
+From 3.0.0, Ratwork uses its own touch engine, called **Rat Tap**. It does the aiming and clicking itself. Every LCD, Core, wristpad and holo works out of the box.
+
+- Still have Touch Screen API subscribed? No conflict. Other mods that use it keep working like before.
+- If you really want the old way back, type `/ratwork touch engine tap`. The default is Rat Tap (`/ratwork touch engine rat`). `/ratwork touch` prints which engine is on.
+- Scroll ticks and click sounds are heard only by you. Set them with `/ratwork touch sounds on|off|quiet|normal|loud`.
+- Small labels are a bit larger, and text lines up on whole pixels, so screens read sharper.
+- A Hub nobody is touching does less work. MAP, MUSIC and PERF still update live.
+- Buttons get a hover outline so you can see what you're about to tap.
 
 ## Pointer
 
-`/ratwork pointer crosshair` (default), `/ratwork pointer dot`, or `/ratwork pointer off`.
+On a placed LCD, your normal crosshair is the pointer. Nothing extra is drawn on the screen.
+
+The wristpad and seated holo HUD use an arrow the same size as the game cursor. The tip is the click point. If it looks off, calibrate it — see [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md). The old `/ratwork pointer` modes are gone.
 
 ## Lag finder
 
@@ -19,7 +32,7 @@ nav_order: 2
 
 ## Screens remember where you were
 
-Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Scrolling keeps list rows below the header and tabs, and off the page art. The header should stay put while you scroll, on every page and screen size. That covers the standalone apps (Autocraft, Inventory, Power, Power Drain, Ores, Alerts, Threat, Airlock, Lighting and Fleet) and the Hub, wristpad and holo pages that use the same list. A 1x1 Autocraft is the tightest of these. **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
+Each Ratwork LCD keeps its tab, page, sort and scroll across saves, relogs and multiplayer. Scrolling keeps list rows below the header and tabs, and off the page art. The header should stay put while you scroll, on every page and screen size. That covers the standalone apps (Autocraft, Inventory, Power, Power Drain, Ores, Alerts, Threat, Airlock, Lighting and Fleet) and the Hub, wristpad and holo pages that use the same list, including Craft, Priority, Power and MAP. A 1x1 Autocraft is the tightest of these. **OPS > FLEET** opens on a wall Hub, and a saved LOG page comes back as LOG after a reload.
 
 ## Ratwork Fleet LCD
 
@@ -41,12 +54,9 @@ Each Ratwork display has **Screen frame** (Auto / On / Off) and **Safe margin** 
 
 By default, clicking a non-Ratwork LCD doesn't pop open the vanilla text window. Admins can switch that with `/ratwork lcdpopup on|off`.
 
-## No touch?
-
-If Touch Screen API is missing or out of date, screens go read-only. Everything still has a terminal (K menu) fallback.
-
 ## See also
 
+- [What's new in 3.0.0](Whats-New.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Blocks](Blocks.md)
 - [Troubleshooting](Troubleshooting.md)
