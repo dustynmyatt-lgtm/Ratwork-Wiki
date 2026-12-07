@@ -16,6 +16,7 @@ nav_order: 2
 ## Targets
 
 - Set a target per item on PROD > CRAFT or an Autocraft LCD.
+- Inventory targets on **CARGO > INV** are a different thing: they're display only and never drive autocraft. If you have an autocraft quota and no inventory target, the inventory card uses that amount and marks it *auto*. See [Cargo sorting](Cargo-Sorting.md).
 - Batches only go to free assemblers (empty queue, not [Manual]).
 - Modded items show up because the list comes from your assemblers' blueprints.
 
@@ -45,6 +46,8 @@ Rows show **STALLED** or **BLOCKED** with the reason, like "<part> needs <ingot>
 
 ## See also
 
+- [What's new](Whats-New.md)
+- [Cargo sorting](Cargo-Sorting.md)
 - [Refineries](Refineries.md)
 - [Welding Laser](Welding-Laser.md)
 - [Troubleshooting](Troubleshooting.md)

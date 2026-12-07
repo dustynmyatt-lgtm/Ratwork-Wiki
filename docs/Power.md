@@ -26,7 +26,7 @@ Night mode is a power mix, not a clock. It's off by default. When solar can't ca
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Refineries](Refineries.md)
 - [Lighting](Lighting.md)
 - [Air and pressure](Air-and-Pressure.md)

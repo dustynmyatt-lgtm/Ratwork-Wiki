@@ -23,7 +23,7 @@ Running [Ratwork Combat Lasers](Combat-Lasers.md)? They show up here too.
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Combat Lasers](Combat-Lasers.md)
 - [Alerts and security](Alerts-and-Security.md)
 - [Mod compatibility](Mod-Compatibility.md)

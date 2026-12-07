@@ -28,7 +28,7 @@ Only one copy of Ratwork runs. A second copy stays idle.
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Defense](Defense.md)
 - [Server admin](Server-Admin.md)
 

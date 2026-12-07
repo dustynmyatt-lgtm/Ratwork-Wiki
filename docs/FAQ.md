@@ -11,7 +11,10 @@ nav_order: 1
 No. One Core block, no PBs. Works with scripts disabled.
 
 **Do I need Touch Screen API?**
-No. From 3.0.0, Ratwork uses its own built-in touch engine, Rat Tap. Every LCD, Core, wristpad and holo works without Touch Screen API. Keep it subscribed only if another mod needs it, or if you want `/ratwork touch engine tap`. See [What's new in 3.0.0](Whats-New.md).
+No. From 3.0.0, Ratwork uses its own built-in touch engine, Rat Tap. Every LCD, Core, wristpad and holo works without Touch Screen API. Keep it subscribed only if another mod needs it, or if you want `/ratwork touch engine tap`. See [What's new](Whats-New.md).
+
+**Does SET TARGET make assemblers build that item?**
+No. Inventory targets are display only. They never drive autocraft, refining or sorting. If you want the assemblers to keep a stock, set an autocraft quota. If you have a quota and no inventory target, the inventory card uses that amount and marks it *auto*. See [Cargo sorting](Cargo-Sorting.md).
 
 **Why isn't anything happening?**
 Everything starts off. Turn on Sorting, autocraft and so on yourself. See [Quick start](Quick-Start.md).
@@ -54,7 +57,7 @@ Link to the Workshop page in a collection. Please don't reupload it.
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Troubleshooting](Troubleshooting.md)
 - [Quick start](Quick-Start.md)
 

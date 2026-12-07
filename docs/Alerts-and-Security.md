@@ -13,10 +13,11 @@ nav_order: 2
 - Intruder alerts and lockdown.
 - Owner-only self-destruct.
 - **AUTO RED LIGHTS: DAMAGE / SELF-DESTRUCT** (off by default) flips the lights while you're taking damage or a self-destruct is armed.
+- When several different alerts first appear in the very same moment, only the most severe is voiced. That's on purpose. Alert sounds in multiplayer wait half a second after the sound is set so other players hear the right one. See [Alarms, sound and music](Alarms-Sound-Music.md).
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Alarms, sound and music](Alarms-Sound-Music.md)
 - [Defense](Defense.md)
 - [Lighting](Lighting.md)

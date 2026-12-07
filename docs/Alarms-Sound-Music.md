@@ -15,6 +15,12 @@ Lighting voice, threat alarms and self-destruct warnings all play from your Ratw
 
 If you already have a sound block or a Ratwork Alarm set up, that path still takes over, so you won't hear things twice.
 
+## Alert sounds in multiplayer
+
+In multiplayer, the selected sound (and its volume and loop) are set first, and Play follows half a second later. That way other players hear the sound that was just chosen, not the previous one. Single player has no delay. This covers Ratwork Alarm blocks, the self-destruct and shield sirens, and music and voice lines on sound blocks. Screen audio on LCDs already sends the sound and the trigger together, so it didn't have this problem.
+
+When several different alerts first appear in the very same moment, only the most severe is voiced. That's on purpose, so you don't get a wall of speech.
+
 ## Ratwork Alarm
 
 - Critical = klaxon, Warning = beep, Info = chime. Info is muted by default.
@@ -36,7 +42,7 @@ My band East Texas Adrenaline is on there too, free to play while you build. htt
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Alerts and security](Alerts-and-Security.md)
 - [Lighting](Lighting.md)
 

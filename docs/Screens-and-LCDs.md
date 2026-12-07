@@ -50,13 +50,17 @@ Mount an Ores, Autocraft, Power (and so on) LCD on a refinery, assembler, reacto
 
 Each Ratwork display has **Screen frame** (Auto / On / Off) and **Safe margin** (0–15%) in its terminal. Auto already handles corner, sloped and curved LCDs. Bump the margin if text hits the edge.
 
+## First click on a new LCD
+
+The first time you press F on a Ratwork LCD that hasn't finished registering yet, the game's Public Title window used to be able to stay open. Cleanup now also arms from where you are looking, so that first click is covered. F on other blocks (doors, refills) and anything with a tool in hand are unchanged.
+
 ## Other mods' LCDs
 
 By default, clicking a non-Ratwork LCD doesn't pop open the vanilla text window. Admins can switch that with `/ratwork lcdpopup on|off`.
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Blocks](Blocks.md)
 - [Troubleshooting](Troubleshooting.md)

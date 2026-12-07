@@ -18,6 +18,14 @@ nav_order: 1
 - **LOCK / UNLOCK** and **RESERVE** a pad by ship name.
 - **DUMP ALL CARGO** is on CARGO > DUMP.
 
+## Station CARGO tab
+
+On a **Station** Core the CARGO sub-tab is **DOCK**. Loadouts only exist on ship and rover Cores, so a station no longer shows an empty LOADOUT page. There's a short note on that page telling you to link to the ship to edit its loadout. Ships and rovers still say **LOADOUT**.
+
+![Station CARGO > DOCK on a wide Hub](images/hub-cargo-dock-station.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
 ## Loadouts
 
 - **EDIT LOADOUT** sets exact amounts to keep aboard (ice, uranium, ammo, parts).
@@ -25,12 +33,21 @@ nav_order: 1
 - Per-weapon ammo targets.
 - If items can't get there, it warns "No conveyor path" and the picker shows which items can't route.
 
+## Save to Loadout
+
+**SAVE TO LOADOUT** on the Build (projector) screen asks which docked ship to save to. Pick one and the projection's full component list is merged into that ship's loadout — it raises amounts, it never lowers them. If no docked ship has a Core, you get a small note instead of the button. It works on station projectors too, and fits the 1x1 screen, the wristpad and the holo.
+
+![SAVE TO LOADOUT ship picker](images/build-save-to-loadout.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
 ## Faction ledger
 
 On stations, SYS > LOG tracks each member's deposits and withdrawals.
 
 ## See also
 
+- [What's new](Whats-New.md)
 - [Cargo sorting](Cargo-Sorting.md)
 - [Routes and ports](Routes-and-Ports.md)
 - [Fleet and map](Fleet-and-Map.md)

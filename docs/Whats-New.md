@@ -1,17 +1,66 @@
 ---
-title: "What's new in 3.0.0"
+title: "What's new"
 layout: default
 parent: Help
 nav_order: 0
 ---
 
-# What's new in 3.0.0: Rat Tap
+# What's new
 
-**Ratwork Logistics 3.0.0** went up on the Workshop on December 4, 2026, around 7:46 PM CST (America/Chicago). The headline is in the name: Ratwork now has its own built-in touch engine, called **Rat Tap**. You no longer need [Touch Screen API](https://steamcommunity.com/sharedfiles/filedetails/?id=2668820525) for Ratwork.
+**Ratwork Logistics** went up on the Workshop on December 6, 2026, around 4:01 PM CST (America/Chicago). This covers inventory targets, a station cargo-tab fix, Save to Loadout on the Build screen, and three bug fixes people ran into.
 
 This page is the short tour. Each section points at the topic page for the details.
 
-## Rat Tap
+## Inventory targets
+
+On the Inventory screen, the Hub **CARGO > INV** page or the wristpad, pick any item and press **SET TARGET**. Ores, ingots, components, ammo, tools, anything.
+
+- The number pad takes **k** (thousands) and **M** (millions), so 50k or 2M is quick to type. **CLEAR TARGET** removes it.
+- The card then shows *have / target* and a percent, with a thin bar under it. Amber under 50%, normal 50 to 99%, green at 100% and up. The bar stops at 100%, but the number keeps counting if you go over.
+- No target set but you have an autocraft quota? The card uses that amount and marks it *auto*.
+- It is **display only**. It never drives autocraft, refining or sorting, so you can set a target without changing how anything behaves.
+- Saved with the Core, carried by Core presets, and old saves just load with no targets. Fits the 1x1 screen, the wristpad and the holo.
+
+See [Cargo sorting](Cargo-Sorting.md).
+
+## Station cargo tab and Save to Loadout
+
+- On a **Station** Core the CARGO sub-tab is **DOCK** again. Loadouts only exist on ship and rover Cores, so a station showed an empty LOADOUT page. There is now a short note on that page telling you to link to the ship to edit its loadout. Ships and rovers still say **LOADOUT**.
+- **SAVE TO LOADOUT** on the Build (projector) screen now asks which docked ship to save to. Pick one and the projection's full component list is merged into that ship's loadout (it raises amounts, it never lowers them). No docked ship with a Core? You get a small note instead of the button. Works on station projectors too, and fits the 1x1, pad and holo.
+
+See [Docking, unloading and loadouts](Docking-and-Loadouts.md).
+
+## Sort interval on dedicated servers
+
+The server was already refusing to sort faster than its minimum, but the Core screen and slider still let you pick 2 seconds, so it looked like the setting was ignored. Now the server clamps whatever a client sends (slider, Hub **TUNE**, imported Core presets), and the slider and TUNE row start at the server's minimum and show the value that really runs. If the minimum is high, the slider stretches so it still has a range. Changed the minimum in the config? **`/ratwork reload`** now pushes it to players straight away.
+
+See [Cargo sorting](Cargo-Sorting.md) and [Server admin](Server-Admin.md).
+
+## Wrong alert sound in multiplayer
+
+The game syncs a sound block's selected sound slowly, but the Play command goes out instantly, so on other players' machines the block sometimes played the *previous* sound. Now the sound (and its volume and loop) are set first and Play follows half a second later in multiplayer. Single player has no delay. This covers the Alarm blocks, the self destruct and shield sirens, and the music and voice lines on sound blocks. Screen audio on LCDs sends the sound and the trigger together, so it did not have this problem.
+
+When several different alerts first appear in the very same moment, only the most severe is voiced. That's on purpose, so you don't get a wall of speech.
+
+See [Alarms, sound and music](Alarms-Sound-Music.md).
+
+## Public Title window on the first click
+
+The first time you pressed F on a Ratwork LCD that had not finished registering yet, the game's Public Title window could stay open. Cleanup now also arms from where you are looking, so that first click is covered. F on other blocks (doors, refills) and anything with a tool in hand are unchanged.
+
+See [Touch screens and LCDs](Screens-and-LCDs.md).
+
+## Heads up
+
+Fully restart the game (or the dedicated server) after updating so the scripts recompile.
+
+[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
+
+## Earlier: 3.0.0 Rat Tap (December 4, 2026)
+
+**Ratwork Logistics 3.0.0** went up on the Workshop on December 4, 2026, around 7:46 PM CST (America/Chicago). The headline is in the name: Ratwork now has its own built-in touch engine, called **Rat Tap**. You no longer need [Touch Screen API](https://steamcommunity.com/sharedfiles/filedetails/?id=2668820525) for Ratwork.
+
+### Rat Tap
 
 Ratwork aims and clicks on its own now. Every LCD, Core, wristpad and holo works out of the box, with nothing extra to subscribe to.
 
@@ -26,7 +75,7 @@ The "Touch API missing" nags are gone too.
 
 See [Touch screens and LCDs](Screens-and-LCDs.md) and [Quick start](Quick-Start.md).
 
-## Pointer
+### Pointer
 
 - On the wristpad and the seated holo HUD, the old round cursor is gone. You get an arrow the same size as the normal game cursor. The tip is the click point.
 - If the tip ever looks off on your setup, type `/ratwork cursor calibrate` while you are aiming at a screen, put the tip on the dot, and click. `/ratwork cursor up`, `down`, `left` and `right` nudge it by hand. `/ratwork cursor reset` puts the built-in default back.
@@ -37,7 +86,7 @@ See [Touch screens and LCDs](Screens-and-LCDs.md) and [Quick start](Quick-Start.
 
 See [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md).
 
-## Quiet Radio
+### Quiet Radio
 
 Nobody gets blasted with music because a faction mate hit play.
 
@@ -49,7 +98,7 @@ Nobody gets blasted with music because a faction mate hit play.
 
 See [Alarms, sound and music](Alarms-Sound-Music.md).
 
-## Lighting
+### Lighting
 
 - **SHUFFLE** picks a random preset on a timer (default every 5 seconds; you can change it). It skips Blackout and White Light.
 - **FLICKER** makes lights stutter on their own, each on its own rhythm. It can run with Shuffle.
@@ -59,7 +108,7 @@ See [Alarms, sound and music](Alarms-Sound-Music.md).
 
 See [Lighting](Lighting.md).
 
-## Sound from your screens
+### Sound from your screens
 
 Lighting voice, threat alarms and self-destruct warnings all play from your Ratwork LCDs. You don't need a sound block.
 
@@ -67,7 +116,7 @@ If you already have a sound block or a Ratwork Alarm set up, that path still tak
 
 See [Alarms, sound and music](Alarms-Sound-Music.md).
 
-## Night mode
+### Night mode
 
 When the sun goes down, night mode covers the shortfall in order: wind first, then hydrogen engines, then reactors, with batteries helping out. It steps back down when solar comes back.
 
@@ -77,7 +126,7 @@ When the sun goes down, night mode covers the shortfall in order: wind first, th
 
 See [Power](Power.md).
 
-## Autopilot
+### Autopilot
 
 - A new **AUTOPILOT** line on your HUD: cyan while flying, amber while waiting. Hiding the HUD hides it too.
 - Tag lights **[Autopilot]** and they go green while flying and amber while waiting, then go back to how they were.
@@ -86,7 +135,7 @@ See [Power](Power.md).
 
 See [Autopilot basics](Autopilot.md).
 
-## Screens and cleanup
+### Screens and cleanup
 
 - Scroll fix: Craft, Priority, Power and MAP no longer draw over the Hub, and scrolling is smooth on every scroll screen.
 - **HOME** got tidied up. The footer is gone, weather and uptime sit in a small corner box, and you get more alert rows (with icons). If there are too many, there's a **+n more** you can tap.
@@ -98,10 +147,8 @@ See [Autopilot basics](Autopilot.md).
 
 See [Control Hub tabs](Control-Hub.md) and [Defense](Defense.md).
 
-## Heads up
+### Heads up (3.0.0)
 
 You don't need Touch Screen API for Ratwork anymore. Feel free to unsubscribe from it, unless another mod you use still needs it. After updating, do a full Space Engineers restart so the scripts recompile.
-
-[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
 
 [← Back to Home](index.md)

@@ -40,6 +40,7 @@ Everyone can see it: server sim / UPS and what Ratwork itself is costing. `/ratw
 - `/ratwork wristpad required on|off`: whether players need the wristpad item.
 - `/ratwork lcdpopup on|off`: vanilla text popup on non-Ratwork LCDs.
 - `/ratwork antennacap <metres>`: optional cap on using a Core through the antenna network (radio and laser relays count). `0` means no extra Ratwork cap, and that is the default. The antenna's own broadcast range still applies. Anyone can read the current value with `/ratwork antennacap`.
+- Sort interval: the server won't sort faster than its configured minimum. The Core slider and Hub **TUNE** row start at that minimum and show the value that really runs. After you change the minimum in the config, `/ratwork reload` pushes it to players immediately.
 - Core limit per player: if someone hits it, the message names the fix.
 - Laser block limits: see each laser page.
 
@@ -47,7 +48,7 @@ See `/ratwork help` for the full admin list.
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Chat commands](Commands.md)
 - [Mod compatibility](Mod-Compatibility.md)
 - [Troubleshooting](Troubleshooting.md)

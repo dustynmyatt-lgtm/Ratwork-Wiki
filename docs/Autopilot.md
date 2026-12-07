@@ -54,7 +54,7 @@ Anyone standing on, attached to (including mag-boots), or seated in any ship of 
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Routes and ports](Routes-and-Ports.md)
 - [Cruise control](Cruise.md)
 - [Wingman formation](Wingman.md)

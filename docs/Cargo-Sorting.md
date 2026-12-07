@@ -38,10 +38,34 @@ Your own choices, Locked and pins always win.
 
 CARGO > INV (or an Inventory LCD) shows totals, fill bars, item lists and an "out in Xh Ym" forecast once it has a few minutes of history.
 
+## Inventory targets
+
+On the Inventory screen, Hub **CARGO > INV**, or the wristpad, pick any item (ores, ingots, components, ammo, tools, anything) and press **SET TARGET**. The number pad takes **k** (thousands) and **M** (millions), so 50k or 2M is quick to type. **CLEAR TARGET** removes it.
+
+![Inventory cards with targets on a wide Hub](images/hub-cargo-inv-targets.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+The card then shows *have / target* and a percent, with a thin bar under it. Amber under 50%, normal 50 to 99%, green at 100% and up. The bar stops at 100%, but the number keeps counting if you go over.
+
+![SET TARGET number pad](images/inv-set-target.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+No target set but you have an autocraft quota? The card uses that amount and marks it *auto*.
+
+Targets are **display only**. They never drive autocraft, refining or sorting, so you can set one without changing how anything behaves. They're saved with the Core and carried by Core presets. Old saves load with no targets. Fits the 1x1 screen, the wristpad and the holo.
+
+## Sort interval
+
+Sorting runs on an interval you set on the Core or on Hub **SYS > TUNE**. On a dedicated server, the slider and the TUNE row start at the server's minimum and show the value that really runs. The server clamps whatever a client sends, including imported Core presets, so you can't pick a time faster than the server will actually sort. If the minimum is high, the slider stretches so it still has a range. After changing the minimum in the server config, `/ratwork reload` pushes it to players immediately. See [Server admin](Server-Admin.md).
+
 ## See also
 
+- [What's new](Whats-New.md)
 - [Pins and filters](Pins-and-Filters.md)
 - [Docking and loadouts](Docking-and-Loadouts.md)
+- [Autocraft](Autocraft.md)
 - [Troubleshooting](Troubleshooting.md)
 
 [← Back to Home](index.md)

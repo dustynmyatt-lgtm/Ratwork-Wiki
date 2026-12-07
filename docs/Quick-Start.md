@@ -56,7 +56,7 @@ Craft a **Ratwork Wristpad** (2 Computers, 1 Display, 2 Small Steel Tubes). Pres
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Blocks and what they do](Blocks.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)

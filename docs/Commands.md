@@ -18,6 +18,7 @@ nav_order: 2
 - `/ratwork screens on` / `off` — lag finder (off by default, auto-off after 10 minutes)
 - `/ratwork perf`
 - `/ratwork antennacap` — read the optional antenna control cap. Admins: `/ratwork antennacap <metres>` (`0` = no cap, the default)
+- `/ratwork reload` — admins: re-sends the server config to players (for example after changing the minimum sort interval)
 - `/ratwork simple` — all pad tabs always show; this just tells you that
 
 Laser mods have their own: `/mininglaser help`, `/weldinglaser limit`.
@@ -26,7 +27,7 @@ I'm not copying the full list here on purpose. `/ratwork help` is always up to d
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Server admin](Server-Admin.md)
 - [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md)
 - [Touch screens and LCDs](Screens-and-LCDs.md)

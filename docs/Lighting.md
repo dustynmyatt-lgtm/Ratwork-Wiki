@@ -24,7 +24,7 @@ nav_order: 2
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Power](Power.md)
 - [Alerts and security](Alerts-and-Security.md)
 

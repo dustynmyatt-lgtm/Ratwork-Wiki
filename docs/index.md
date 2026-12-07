@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics 3.0.0 (Rat Tap)](Whats-New.md) is on the Workshop as of December 4, 2026. Touch Screen API is no longer required. See [What's new in 3.0.0](Whats-New.md).
+**Just updated?** [Ratwork Logistics](Whats-New.md) went up on the Workshop on December 6, 2026, with inventory targets, a station cargo-tab fix and a batch of bug fixes. See [What's new](Whats-New.md).
 
 ## Common questions
 
@@ -21,12 +21,13 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 | Find a tab on the Hub | [Control Hub tabs](Control-Hub.md) |
 | Open the wristpad / holo HUD or change the R key | [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md) |
 | Make my cargo sort itself | [Cargo sorting](Cargo-Sorting.md) |
+| Set an inventory target | [Cargo sorting](Cargo-Sorting.md#inventory-targets) |
 | Keep an item in one box | [Pins and filters](Pins-and-Filters.md) |
 | Auto-build parts | [Autocraft](Autocraft.md) |
 | Set up an airlock | [Airlocks](Airlocks.md) |
 | Make a ship fly itself | [Autopilot basics](Autopilot.md) |
 | Fly ships in formation | [Wingman formation](Wingman.md) |
-| See what changed in 3.0.0 | [What's new in 3.0.0](Whats-New.md) |
+| See what changed | [What's new](Whats-New.md) |
 | Fix something that isn't working | [Troubleshooting](Troubleshooting.md) |
 | Run it on a server | [Server admin](Server-Admin.md) |
 
@@ -85,7 +86,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 - [Mod compatibility](Mod-Compatibility.md)
 
 **Help**
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [FAQ](FAQ.md)
 - [Troubleshooting](Troubleshooting.md)
 

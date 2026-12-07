@@ -2,17 +2,17 @@
 
 Player pages describe what is **on the Steam Workshop**, not test builds. When a new version is uploaded, diff its Workshop changelog against the table below and update only the pages it touches.
 
-## Baseline used for this draft (Logistics: 3.0.0, Dec 4 2026)
+## Baseline used for this draft (Logistics: Dec 6 2026)
 
 Steam published-file metadata has no separate version string for these uploads. Cite the Workshop change-notes title and the upload time (America/Chicago). Do not put internal build IDs on player pages.
 
 | Mod | Workshop ID | Version / last upload this wiki matches |
 |---|---|---|
-| Ratwork Logistics | 3831904142 | Workshop update of Dec 4, 2026, about 7:46 PM CT — "3.0.0: Rat Tap" |
+| Ratwork Logistics | 3831904142 | Workshop update of Dec 6, 2026, about 4:01 PM CT — "inventory targets, a station fix, and a batch of bug fixes" |
 | Ratwork Mining Laser | 3843173404 | Workshop update of Dec 2, 2026, 7:21 PM CT (change notes published blank; same joining-player / Drain All load fix as Welding) |
 | Ratwork Welding Laser | 3844958053 | Workshop update of Dec 2, 2026, 7:21 PM CT — "Fix: joining players could lose a whole ship" |
 | Ratwork Salvage Laser | 3845593301 | Workshop update of Dec 2, 2026, 7:21 PM CT (change notes published blank; same joining-player / Drain All load fix as Welding) |
-| Ratwork Combat Lasers | 3846195064 | Workshop description as of Dec 1 2026 (not part of the Dec 2 or Dec 3 uploads) |
+| Ratwork Combat Lasers | 3846195064 | Workshop description as of Dec 1 2026 (not part of the Dec 2, Dec 3, Dec 4 or Dec 6 uploads) |
 
 ## Pages and what they match
 
@@ -24,7 +24,7 @@ All pages under `docs/` match the Logistics baseline above, except the laser pag
 - `Combat-Lasers.md` → Combat Lasers (Workshop item unchanged since Dec 1; note added that the Logistics turret LOS toggle does not apply to them)
 - `Wingman.md` → Logistics wingmen (formation from the Dec 2 upload; dock, launch, Fleet LCD and hold text through the earlier Dec 3 "Open Channel 2" upload)
 
-The Dec 4 Logistics 3.0.0 upload did not include the Mining, Welding or Salvage Laser Workshop items. Those rows stay on Dec 2. Combat Lasers were not part of that upload either; the Logistics turret LOS toggle does not apply to them. Earlier Dec 3 Logistics notes (Open Channel 2, Mind the Gap, Auto-door hotfix) are still current unless a 3.0.0 page supersedes them.
+The Dec 6 Logistics upload did not include the Mining, Welding or Salvage Laser Workshop items. Those rows stay on Dec 2. Combat Lasers were not part of that upload either; the Logistics turret LOS toggle does not apply to them. Earlier Logistics notes (Open Channel 2, Mind the Gap, Auto-door hotfix, and 3.0.0 Rat Tap) are still current unless a later page supersedes them. Existing Wingman pages were left as they are.
 
 ## Images
 
@@ -46,6 +46,10 @@ Everything in `docs/images/` is a **simulated** preview from the mod's screen pr
 | hub-ops-link.png | simulated (link list; annotation bar and version stamp removed) | Control-Hub |
 | wristpad-link.png | simulated (on-foot LINK screen with no Core; annotation bar and version stamp removed) | Wristpad-and-Holo-HUD |
 | lighting-rock-n-roll.png | simulated (one ROCK N ROLL loop; title bar removed) | Lighting |
+| hub-cargo-inv-targets.png | simulated (Inventory cards with targets on a wide Hub; annotation bar removed) | Cargo-Sorting |
+| inv-set-target.png | simulated (SET TARGET number pad on a 1x1; annotation bar removed) | Cargo-Sorting |
+| hub-cargo-dock-station.png | simulated (Station CARGO > DOCK on a wide Hub; annotation bar removed) | Docking-and-Loadouts |
+| build-save-to-loadout.png | simulated (SAVE TO LOADOUT ship picker on a 1x1; annotation bar removed) | Docking-and-Loadouts |
 
 ## Rules for edits
 

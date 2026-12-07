@@ -16,6 +16,8 @@ nav_order: 3
 - It locks onto the Core of the grid you're looking at, or reopens to the last one.
 - Aim at an assembler, refinery, reactor or battery to open that block's screen.
 - The pad shows the same tabs as the Hub, and all of them stay visible. `/ratwork simple` no longer hides any tabs; it just tells you that.
+- Inventory targets work here too: pick an item on INV and press **SET TARGET**. Same number pad, same display-only bar as on the Hub. See [Cargo sorting](Cargo-Sorting.md).
+- **SAVE TO LOADOUT** on the Build screen fits the pad and the holo, and asks which docked ship to save to. See [Docking, unloading and loadouts](Docking-and-Loadouts.md).
 
 ## LINK screen
 
@@ -64,7 +66,7 @@ Admins choose whether the wristpad item is needed at all: `/ratwork wristpad req
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [Touch screens and LCDs](Screens-and-LCDs.md)
 - [Control Hub tabs](Control-Hub.md)
 - [Chat commands](Commands.md)

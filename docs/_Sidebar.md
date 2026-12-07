@@ -53,7 +53,7 @@
 - [Mod compatibility](Mod-Compatibility.md)
 
 **Help**
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [FAQ](FAQ.md)
 - [Troubleshooting](Troubleshooting.md)
 

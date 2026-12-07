@@ -43,6 +43,7 @@ If it still won't open:
 - Sorting is off by default.
 - Is the box Locked, `[Manual]`, or missing a conveyor path?
 - "No conveyor path" means exactly that.
+- On a dedicated server, sorting won't run faster than the server's minimum. The Core slider and Hub **TUNE** row now start at that minimum and show the value that really runs. If you just changed the minimum in the config, `/ratwork reload` (or a server restart) pushes it to players. See [Cargo sorting](Cargo-Sorting.md).
 
 ## Autocraft says STALLED / BLOCKED
 
@@ -66,6 +67,14 @@ Auto doors should work on the game's own doors, including on a pasted-in grid. *
 
 That's fixed. The header should stay put while you scroll, on every page and screen size. Update and do a full restart. See [Touch screens and LCDs](Screens-and-LCDs.md).
 
+## The wrong alert sound plays in multiplayer
+
+That was a timing issue: the Play command could go out before the new sound had synced. It's fixed in the December 6 update — update and do a full restart. There's a half-second delay before Play in multiplayer only; single player has no delay. If it still happens, note the block, the alert and roughly what the ping was. See [Alarms, sound and music](Alarms-Sound-Music.md).
+
+## The Public Title window stays open when I press F on a Ratwork LCD
+
+The first click on a screen that hadn't finished registering could leave the game's Public Title window open. That's fixed in the December 6 update. F on other blocks (doors, refills) and anything with a tool in hand is unchanged. See [Touch screens and LCDs](Screens-and-LCDs.md).
+
 ## Server weirdness after an update
 
 Restart the server so it loads the new Workshop version.
@@ -76,7 +85,7 @@ Come find me on Discord (link on the Workshop page) with what you did and what t
 
 ## See also
 
-- [What's new in 3.0.0](Whats-New.md)
+- [What's new](Whats-New.md)
 - [FAQ](FAQ.md)
 - [Server admin](Server-Admin.md)
 - [Quick start](Quick-Start.md)
