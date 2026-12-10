@@ -29,7 +29,7 @@ Button names say what they do. Examples: **Auto Defense: On/Off**, **Defensive M
 
 ## CARGO > INV and DOCK
 
-On **CARGO > INV** (or an Inventory LCD, or the wristpad) you can set a display-only target on any item. See [Cargo sorting](Cargo-Sorting.md).
+On **CARGO > INV** (or an Inventory LCD, or the wristpad) you can set a display-only target on any item. The **SHOW %** and **CRAFT STATUS** switches on this tab control the percentage and the AutoCraft status colours on the rows. See [Cargo sorting](Cargo-Sorting.md).
 
 On a Station Core, **CARGO** shows **DOCK** rather than an empty LOADOUT page, with a note to link to the ship to edit its loadout. **SAVE TO LOADOUT** on the Build (projector) screen asks which docked ship to save to. See [Docking, unloading and loadouts](Docking-and-Loadouts.md).
 

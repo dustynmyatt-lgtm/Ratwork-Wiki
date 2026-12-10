@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics](Whats-New.md) went up on the Workshop on December 6, 2026, with inventory targets, a station cargo-tab fix and a batch of bug fixes. See [What's new](Whats-New.md).
+**Just updated?** [Ratwork Logistics](Whats-New.md) went up on the Workshop on December 7, 2026, with a carrier fix for docked miners on the autopilot, new SHOW % and CRAFT STATUS switches on the inventory screens, and an ore-list scroll hotfix. See [What's new](Whats-New.md).
 
 ## Common questions
 

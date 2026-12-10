@@ -46,7 +46,17 @@ On the Inventory screen, Hub **CARGO > INV**, or the wristpad, pick any item (or
 
 *Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
 
-The card then shows *have / target* and a percent, with a thin bar under it. Amber under 50%, normal 50 to 99%, green at 100% and up. The bar stops at 100%, but the number keeps counting if you go over.
+The card then shows *have / target*, with a thin bar under it. By default no percentage is printed next to it. The bar is amber under 50%, normal from 50 to 99%, and green at 100% and up. The bar stops at 100%, but the number keeps counting if you go over.
+
+Two switches sit on the Inventory LCD and on Hub **CARGO > INV**, under SORT / CONTAINERS on touch screens. Each LCD saves its own choice, and it syncs in multiplayer like the rest of the saved screen view.
+
+- **SHOW %** (off by default) prints the percentage next to *have / target*. The full percentage is always in the item's detail panel.
+- **CRAFT STATUS** (on by default) colours the amount and the bar of an item kept stocked by AutoCraft:
+  - **Green**: stocked, at or above the quota.
+  - **Orange**: being crafted, queued or in an assembler.
+  - **Red**: can't craft right now (missing material, no assembler for it, blocked or stalled).
+
+  Paused targets, and AutoCraft being off, keep the normal colours.
 
 ![SET TARGET number pad](images/inv-set-target.png)
 

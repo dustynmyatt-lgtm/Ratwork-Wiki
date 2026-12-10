@@ -38,6 +38,15 @@ nav_order: 1
 - Steers around stations, grids and asteroids. HOLDs when the way is shut.
 - Can use your jump drives for long legs. AUTO JUMP sits under Top speed in OPTIONS and is on by default. A leader with wingmen waits so the fleet can jump together.
 
+## Carriers and docked miners
+
+When a ship leaves a pad, the autopilot unlocks the connector it is parked on and backs out. On a carrier it could grab the first locked connector it found, and that could be one holding a miner. Now it only lets go of the connector docked to the **station or pad** you are leaving (your saved home or dock connector first), never one that holds a ship docked to you.
+
+- **Carrier with docked miners, not docked anywhere:** nothing gets unlocked, the miners ride along, and it moves on to the next step of the route.
+- **Carrier docked to a station and carrying miners:** only the station connector is released. The miners stay put.
+- **A normal ship docked to a station** behaves as before.
+- The same rule applies to the cargo-stop checks, rover docking and the jump check, so a carrier with miners is no longer treated as docked to another grid when you jump.
+
 ## HOLD
 
 HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAGE, PLAYER IN PATH, TRIP FUEL or POWER holds. Hard collision and terrain checks stay on.

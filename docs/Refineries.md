@@ -18,6 +18,7 @@ nav_order: 1
 - An ordered on/off list. Top goes first.
 - Each refinery can have its own order (PROD, single refinery page), or use the base list.
 - **REFINE FIRST** puts one ore first everywhere.
+- **Scrolling:** on **Hub PROD > LINE**, with a refinery open, the ore priority list at the bottom of the panel scrolls with the wheel or by dragging, on a single or wide (2-panel) Hub. It has up / down arrows for wall LCDs that don't have a wheel.
 
 ## ORE SLICE
 

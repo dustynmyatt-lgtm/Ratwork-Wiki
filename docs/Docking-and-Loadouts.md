@@ -17,6 +17,7 @@ nav_order: 1
 - **REFUEL** fills tanks and charges batteries, then puts things back.
 - **LOCK / UNLOCK** and **RESERVE** a pad by ship name.
 - **DUMP ALL CARGO** is on CARGO > DUMP.
+- **Carriers:** when the autopilot leaves a pad, it only releases the connector docked to the station or pad, never one holding a ship docked to the carrier. Miners docked to a carrier ride along. See [Autopilot](Autopilot.md).
 
 ## Station CARGO tab
 
