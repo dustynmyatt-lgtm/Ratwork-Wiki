@@ -17,7 +17,9 @@ nav_order: 1
 
 - An ordered on/off list. Top goes first.
 - Each refinery can have its own order (PROD, single refinery page), or use the base list.
-- **REFINE FIRST** puts one ore first everywhere.
+- **REFINE FIRST** puts one ore first everywhere. Tap it again (**REFINING FIRST - STOP**) to switch it off from the Hub.
+- With **REFINE FIRST**, the ore is shared out evenly across the refineries that can take it, instead of the first refinery taking the whole pile.
+- **Ore order AUTO (demand)**, off by default: refineries look at what your assemblers actually need, and the ore that would take longest to cover goes first. REFINE FIRST and ores you switched off still win. Set it in Hub **SYS > TUNE** or the Core terminal (**Ore order: auto (demand)**). While it's on, the priority page shows "Ore order AUTO (demand)" and which ore is short.
 - **Scrolling:** on **Hub PROD > LINE**, with a refinery open, the ore priority list at the bottom of the panel scrolls with the wheel or by dragging, on a single or wide (2-panel) Hub. It has up / down arrows for wall LCDs that don't have a wheel.
 
 ## ORE SLICE

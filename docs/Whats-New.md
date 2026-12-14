@@ -7,11 +7,64 @@ nav_order: 0
 
 # What's new
 
+**Ratwork Logistics** went up on the Workshop on December 14, 2026, at 4:18 PM CST (America/Chicago). Your miners can now go out and dig on their own, and there are new screen and production options plus a batch of fixes since the December 7 upload.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+## Automining
+
+Dock a ship with drills and a Ratwork Nav block at your base. Open the base Hub, go to **OPS > AUTO-MINING** and tap **AUTOMINE**. The base scans for ore around itself, with no ore detector needed, and any ore can be the target, Ice included. The miner flies out, digs, comes back to the same pad, unloads, refills, charges up and goes again.
+
+- Each miner has **START**, **ABORT** (drills off, climb out, hold right there) and **RECALL** (climb out, fly home, dock, unload and stay), plus a RUNNING / STOPPED / RECALLING / HOME badge.
+- The **DEPOSITS** view lists what the scan found, with distance, rough size and status. Tap one for a GPS marker or hit **SEND**. **SCAN NOW** starts a fresh scan.
+- It digs a grid of shafts square to the ore box, starting in the top-left corner and sweeping back and forth row by row. Each shaft is dug through its own ore, and every exit climbs straight out first.
+- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field.
+- Each miner has its own settings, exclusion range and no-mine zones, an automining log, and a **DISTRESS** MAYDAY with a red GPS marker if it gets really stuck.
+- Any GPS stop on a normal route can be a **MINE** stop too.
+
+**Asteroids and space:** automining on asteroids is new and **still a work in progress**, and it hasn't been tested in game yet. The miner digs in from an open face of the ore box and climbs back out the same way. Planets are unaffected.
+
+See [Automining](Automining.md).
+
+## Carrier homes and ports
+
+Thanks to Enstain for reporting that **SET HOME** did nothing for a miner docked to a carrier. A connector on another ship now works as a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too, and a failed SET HOME tells you the reason. If a home pad stays busy for 3 minutes, an autominer tries another saved port, and the MY PORTS list on a docked ship is tidied up.
+
+See [Routes, ports, home and LOOP](Routes-and-Ports.md).
+
+## Refineries and assemblers
+
+- Thanks to Keith for reporting that **REFINE FIRST** put all 5,000 gold ore into one refinery and left the other fifteen empty. Ore is now shared out evenly across the refineries that can take it.
+- Keith also couldn't set a target for Superconductors and other components on a grid with a Basic Assembler plus regular ones. That couldn't be reproduced, but the item list now also includes anything the game itself says one of your assemblers can build.
+- **Ore order AUTO (demand):** refineries look at what your assemblers actually need, and the ore that would take longest to cover goes first. REFINE FIRST and ores you switched off still win. Off by default, in Hub **SYS > TUNE** or the Core terminal.
+- **REFINE FIRST** can be switched off from the Hub now. The button reads **REFINING FIRST - STOP**, and **BUILDING FIRST** works the same way.
+- Assembler rows that say **NEEDS MATERIAL** now name the material and how much is short, like "needs Silicon -1.2k".
+
+See [Refineries](Refineries.md) and [Autocraft](Autocraft.md).
+
+## Screens and other fixes
+
+- Thanks to Sadevon27 for reporting that after flying away from the base and coming back, every Ratwork LCD showed only the header with no data until a game restart. Screens now notice missing or old data and ask the server for a fresh copy once you're back in range.
+- **Hover tips:** type `/ratwork tips hover`. Rest your crosshair on a row and a small popup shows the details, like every missing material on a craft row. `/ratwork tips key` shows a (!) on rows with more info while you hold CTRL. Off by default, saved on your own PC.
+- **Linked power (Pipelines):** if you use Pipelines And Powerlines, grids hooked up with a Dataline now count in POWER. Off by default.
+- A ship pasted from a blueprint made in another world showed a red "Saved nav came from another world" banner that only CLEAR would remove. The server now clears the old route, home pad and ports by itself and leaves a small note.
+- The seated holo **ROUTE** screen keeps **FLY ROUTE**, **LOOP** and **ASSIST** at the bottom, and the bottom-right text isn't cut off anymore.
+
+See [Touch screens and LCDs](Screens-and-LCDs.md), [Power](Power.md) and [Autopilot](Autopilot.md).
+
+## Heads up
+
+Fully restart the game (or the dedicated server) after updating so the scripts recompile. If a miner does something odd, send its automining log.
+
+[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
+
+## Earlier: December 7, 2026
+
 **Ratwork Logistics** went up on the Workshop on December 7, 2026, at 3:00 PM CST (America/Chicago). This covers a carrier fix for docked miners on the autopilot, two new switches on the inventory screens, and a hotfix for the ore list on the Hub.
 
 This page is the short tour. Each section points at the topic page for the details.
 
-## Carriers keep their docked miners
+### Carriers keep their docked miners
 
 When a ship leaves a pad, the autopilot unlocks the connector it is parked on and backs out. On a carrier it could grab the first locked connector it found, and that could be the one holding a miner. The miner got dropped, and the carrier could back out along the wrong direction. Now the autopilot only lets go of the connector docked to the **station or pad** you are leaving (your saved home or dock connector first), never one that holds a ship docked to you.
 
@@ -22,7 +75,7 @@ When a ship leaves a pad, the autopilot unlocks the connector it is parked on an
 
 See [Autopilot](Autopilot.md) and [Docking, unloading and loadouts](Docking-and-Loadouts.md).
 
-## Inventory screens: SHOW % and CRAFT STATUS
+### Inventory screens: SHOW % and CRAFT STATUS
 
 With a target on a lot of rows, the extra percentage made the list busy. Two new switches sit on the Inventory LCD and on the Hub **CARGO > INV** tab, under SORT / CONTAINERS on touch screens. Both are saved per screen.
 
@@ -33,19 +86,19 @@ Each LCD remembers its own choice, and it syncs in multiplayer like the rest of 
 
 See [Cargo sorting](Cargo-Sorting.md).
 
-## Hotfix: ore list scroll on the Hub
+### Hotfix: ore list scroll on the Hub
 
 On **Hub PROD > LINE**, with a refinery open, the ore priority list at the bottom of the panel would not scroll, so ores further down stayed off the screen. The same happened on a wide (2-panel) Hub. The machine list behind the panel was still taking the scroll wheel and drag. It now leaves them alone while the panel is open, and the ore list has up / down arrows for wall LCDs that don't have a wheel.
 
 See [Refineries and ore priority](Refineries.md).
 
-## Heads up
+### Heads up
 
 Fully restart the game (or the dedicated server) after updating so the scripts recompile.
 
 [Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
 
-## Earlier: December 6, 2026
+### Earlier: December 6, 2026
 
 **Ratwork Logistics** went up on the Workshop on December 6, 2026, around 4:01 PM CST (America/Chicago). This covered inventory targets, a station cargo-tab fix, Save to Loadout on the Build screen, and three bug fixes people ran into.
 
@@ -88,7 +141,7 @@ The first time you pressed F on a Ratwork LCD that had not finished registering 
 
 See [Touch screens and LCDs](Screens-and-LCDs.md).
 
-## Earlier: 3.0.0 Rat Tap (December 4, 2026)
+### Earlier: 3.0.0 Rat Tap (December 4, 2026)
 
 **Ratwork Logistics 3.0.0** went up on the Workshop on December 4, 2026, around 7:46 PM CST (America/Chicago). The headline is in the name: Ratwork now has its own built-in touch engine, called **Rat Tap**. You no longer need [Touch Screen API](https://steamcommunity.com/sharedfiles/filedetails/?id=2668820525) for Ratwork.
 

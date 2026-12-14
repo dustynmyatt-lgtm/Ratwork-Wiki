@@ -40,7 +40,7 @@ If you use **Steady wristpad**, the pad sits higher in your view so it's out of 
 
 Sit in a cockpit, flight seat or passenger seat and press your holo key (**R**). The Hub floats in front of you. The mouse drives the cursor, and you can still fly with WASD. Close it with the holo key, Tilde ( ` ), or by getting up.
 
-It uses the ship's own Core, never a docked station's. **OPS > LINK** on the holo is the same Core list as on the wall Hub.
+It uses the ship's own Core, never a docked station's. The seated holo **ROUTE** screen keeps **FLY ROUTE**, **LOOP** and **ASSIST** at the bottom, and the bottom-right text isn't cut off. **OPS > LINK** on the holo is the same Core list as on the wall Hub.
 
 ## Pointer
 

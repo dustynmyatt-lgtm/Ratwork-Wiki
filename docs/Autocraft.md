@@ -18,7 +18,7 @@ nav_order: 2
 - Set a target per item on PROD > CRAFT or an Autocraft LCD.
 - Inventory targets on **CARGO > INV** are a different thing: they're display only and never drive autocraft. If you have an autocraft quota and no inventory target, the inventory card uses that amount and marks it *auto*. See [Cargo sorting](Cargo-Sorting.md).
 - Batches only go to free assemblers (empty queue, not [Manual]).
-- Modded items show up because the list comes from your assemblers' blueprints.
+- Modded items show up because the list comes from your assemblers' blueprints. The list also includes anything the game itself says one of your assemblers can build, so a mix of Basic and regular assemblers doesn't hide items.
 
 ## Batch size and dials
 
@@ -35,14 +35,14 @@ Set a **MAX** next to a target. Anything above it gets taken apart in one idle a
 
 ## Other handy bits
 
-- **BUILD FIRST** focuses one part.
+- **BUILD FIRST** focuses one part. While it's on, the button reads **BUILDING FIRST**; tap it again to stop.
 - **Auto Ammo** keeps a reserve per weapon.
 - Projections: the Build LCD's **AUTO** follows the projector shortfall.
 - Running Nanobot Build and Repair or the Welding Laser? They can tell autocraft what's missing.
 
 ## When it stalls
 
-Rows show **STALLED** or **BLOCKED** with the reason, like "<part> needs <ingot>". It retries later on its own.
+Rows show **STALLED** or **BLOCKED** with the reason, like "<part> needs <ingot>". It retries later on its own. Rows that say **NEEDS MATERIAL** name the material and how much is short, like "needs Silicon -1.2k".
 
 ## See also
 

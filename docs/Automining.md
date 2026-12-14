@@ -1,0 +1,104 @@
+---
+title: Automining
+layout: default
+parent: Flight and autopilot
+nav_order: 6
+---
+
+# Automining: miners that dig on their own
+
+**Short version:** dock a ship with drills and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
+
+![OPS > AUTO-MINING, MINERS view on the base Hub](images/hub-ops-automining-miners.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+## Getting started
+
+1. Build a miner: a ship with drills, a Ship Core and a Ratwork **Nav** block.
+2. Dock it at your base.
+3. On the base Hub, go to **OPS > AUTO-MINING**. The docked miner is listed on the **MINERS** view.
+4. Tap **AUTOMINE** on that miner.
+
+The base scans for ore around itself, with no ore detector needed. Any ore can be the target, Ice included. The miner flies out, digs, comes back to the same pad, unloads everything, refills, charges up and goes again.
+
+## The MINERS view
+
+Each miner is a card with its name, drill count, status and a badge: **RUNNING**, **STOPPED**, **RECALLING** or **HOME**. Tap a card to open that miner's settings.
+
+| Button | What it does |
+|---|---|
+| **AUTOMINE** | Shown on a docked miner that isn't automining yet. Starts it. |
+| **START** | Starts or resumes an autominer. |
+| **ABORT** | Drills off, climb out, and hold right there. |
+| **RECALL** | Climb out, fly home, dock, unload and stay. |
+
+Above the list: **SEND ALL**, **SCAN NOW**, a sort toggle (**SORT: NAME** / **SORT: HAULED**), **SCAN RANGE** (measured from the base Core) and **SAFE RADIUS (own grids)**. The combined **MINE LOG** for all miners is at the bottom.
+
+## The DEPOSITS view
+
+![OPS > AUTO-MINING, DEPOSITS view on the base Hub](images/hub-ops-automining-deposits.png)
+
+*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+Lists what the scan found, with distance, rough size and status (for example **NEW**, **MINING**, **DEPLETED** or **EXCLUDED**).
+
+- Tap a deposit to put a **GPS** marker on it.
+- Tap a miner on **MINERS** first, then **SEND** on a deposit to send that miner there.
+- **ALLOW** shows on a deposit that is excluded because it sits inside the safe radius, if you want it mined anyway.
+- **SCAN NOW** starts a fresh scan. The sort toggle switches between **SORT: PRIORITY** and **SORT: DISTANCE**.
+
+**MINING SURVEY** shows the base, deposits, miners and no-mine zones from above. **BASE** holds the settings that apply to every miner, plus the no-mine zones.
+
+## How a miner digs
+
+- The scan draws a box around the ore and splits it into one grid of shafts, spaced by how wide the drills cut, so the cuts overlap a little and no ribs are left.
+- The grid is square to the box. The ship turns square to the box edges and keeps that heading in every shaft, so the holes line up.
+- It starts in the top-left corner of the box, inset by half the cut, and sweeps back and forth row by row.
+- The centre of the ship lines up on each shaft. Each shaft reads its own ground height and ore depth, so uneven ground is fine, and it digs down through all of its ore, stone above it included.
+- A shaft only counts as done when its ore is gone, and a half-dug shaft is always finished first.
+- Every time it leaves a shaft it climbs straight out first, then moves across.
+- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads.
+- If a miner sits still or digs without getting deeper, it writes a "no progress" line in its automining log with what it's doing. After a while it gives up on that shaft, climbs out and tries again later.
+- Other ships and bases in the way make it skip that shaft. A player standing nearby doesn't stop it. If the hull is wider than the drill cut, it warns you.
+
+## Asteroids and space (work in progress)
+
+Automining on asteroids is new and **still a work in progress**, and it hasn't been tested in game yet. With no gravity, the miner picks the "top" as an open face of the ore box: one that is clear of rock and has room to hover, with the least rock above the ore. It digs straight in from that face and climbs back out the same way. Planets are unaffected.
+
+## On the miner itself
+
+Any ship with drills has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
+
+## Miner settings
+
+Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **DUMP STONE** (off by default), **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. The **BASE** view holds defaults for new miners.
+
+## Zones
+
+- **SAFE RADIUS (own grids)**, the exclusion range, keeps miners from digging near your own or your faction's grids. The default is 175 m.
+- Add your own no-mine zones on the **BASE** view with **+ ZONE HERE** or **+ ZONE AT GPS**, and remove one with **X**.
+- To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **DEPOSITS**.
+
+## Logs and distress
+
+- Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
+- **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
+
+## Pads and carrier homes
+
+- If a home pad stays busy for 3 minutes, an autominer tries another saved port.
+- A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).
+
+## MINE stops on a route
+
+Any GPS stop on a normal route can be a **MINE** stop too, with its own pattern, depth and cargo-full setting.
+
+## See also
+
+- [What's new](Whats-New.md)
+- [Autopilot basics](Autopilot.md)
+- [Routes, ports, home and LOOP](Routes-and-Ports.md)
+- [Control Hub tabs](Control-Hub.md)
+
+[← Back to Home](index.md)

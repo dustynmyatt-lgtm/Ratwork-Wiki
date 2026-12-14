@@ -26,6 +26,18 @@ On a placed LCD, your normal crosshair is the pointer. Nothing extra is drawn on
 
 The wristpad and seated holo HUD use an arrow the same size as the game cursor. The tip is the click point. If it looks off, calibrate it — see [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md). The old `/ratwork pointer` modes are gone.
 
+## Hover tips
+
+Off by default, saved on your own PC.
+
+- `/ratwork tips hover`: rest your crosshair on a row and a small popup shows the details, like every missing material on a craft row.
+- `/ratwork tips key`: rows with more info show a (!) while you hold CTRL.
+- `/ratwork tips both` turns both on, `/ratwork tips off` turns them off. The key can be CTRL, ALT or SHIFT (`/ratwork tips key ctrl|alt|shift`).
+
+## Coming back into range
+
+If you flew away from the base and came back, Ratwork LCDs could show only the header with no data until a game restart. Screens now notice missing or old data and ask the server for a fresh copy once you're back in range.
+
 ## Lag finder
 
 `/ratwork screens on` starts a client-side lag finder. `/ratwork screens` shows a table of each screen's draw time, redraws per second, and what keeps triggering them. `/ratwork screens off` stops it. It's off by default, shuts itself off after 10 minutes, and doesn't change how anything looks or behaves. See `/ratwork help` for the full command.

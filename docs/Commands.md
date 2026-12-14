@@ -15,6 +15,7 @@ nav_order: 2
 - `/ratwork cursor calibrate` — put the arrow tip on the dot and click. `up|down|left|right` nudge it; `reset` restores the default.
 - `/ratwork pad gps on|off` — hide GPS markers while the pad is up (on by default).
 - `/ratwork music shared on|off | stop` — hear the base radio, or stop what you hear. See [Alarms, sound and music](Alarms-Sound-Music.md).
+- `/ratwork tips off|hover|key|both` — hover tips on Ratwork screens (off by default, saved on this PC). `/ratwork tips key ctrl|alt|shift` picks the key. See [Touch screens and LCDs](Screens-and-LCDs.md).
 - `/ratwork screens on` / `off` — lag finder (off by default, auto-off after 10 minutes)
 - `/ratwork perf`
 - `/ratwork antennacap` — read the optional antenna control cap. Admins: `/ratwork antennacap <metres>` (`0` = no cap, the default)

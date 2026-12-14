@@ -33,6 +33,7 @@
 - [Routes, ports, home and LOOP](Routes-and-Ports.md)
 - [Cruise control and glide](Cruise.md)
 - [Fleet status and maps](Fleet-and-Map.md)
+- [Automining](Automining.md)
 
 **Docking**
 - [Docking, unloading and loadouts](Docking-and-Loadouts.md)

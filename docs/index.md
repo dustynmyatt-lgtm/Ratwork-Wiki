@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics](Whats-New.md) went up on the Workshop on December 7, 2026, with a carrier fix for docked miners on the autopilot, new SHOW % and CRAFT STATUS switches on the inventory screens, and an ore-list scroll hotfix. See [What's new](Whats-New.md).
+**Just updated?** [Ratwork Logistics](Whats-New.md) went up on the Workshop on December 14, 2026, with automining from your base, carrier homes, and refinery, assembler and screen fixes. See [What's new](Whats-New.md).
 
 ## Common questions
 
@@ -26,6 +26,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 | Auto-build parts | [Autocraft](Autocraft.md) |
 | Set up an airlock | [Airlocks](Airlocks.md) |
 | Make a ship fly itself | [Autopilot basics](Autopilot.md) |
+| Send a miner out to dig on its own | [Automining](Automining.md) |
 | Fly ships in formation | [Wingman formation](Wingman.md) |
 | See what changed | [What's new](Whats-New.md) |
 | Fix something that isn't working | [Troubleshooting](Troubleshooting.md) |
@@ -66,6 +67,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 - [Cruise control and glide](Cruise.md)
 - [Wingman formation](Wingman.md)
 - [Fleet status and maps](Fleet-and-Map.md)
+- [Automining](Automining.md)
 
 **Docking**
 - [Docking, unloading and loadouts](Docking-and-Loadouts.md)

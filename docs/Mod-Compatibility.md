@@ -20,6 +20,7 @@ nav_order: 3
 | **Grabby Hands** | Pad/holo keys move to ( ' ) and ( \ ). |
 | **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. The Logistics turret line-of-sight toggle does not apply to Combat Lasers. |
 | **VCZ Elevator Remastered** | Ratwork leaves those elevator doors alone so they don't crash the server. Auto doors still work on the game's own doors. |
+| **Pipelines And Powerlines** | Optional **Linked power (Pipelines)** (off by default): grids linked by a Dataline count in POWER. See [Power](Power.md). |
 | **AMP** | Pairs well if you want mining drones. |
 
 Modded items show up in sorting and autocraft automatically.

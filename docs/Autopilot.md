@@ -47,6 +47,10 @@ When a ship leaves a pad, the autopilot unlocks the connector it is parked on an
 - **A normal ship docked to a station** behaves as before.
 - The same rule applies to the cargo-stop checks, rover docking and the jump check, so a carrier with miners is no longer treated as docked to another grid when you jump.
 
+A ship pasted from a blueprint made in another world used to show a red "Saved nav came from another world" banner that only CLEAR would remove. The server now clears the old route, home pad and ports by itself and leaves a small note, "Old route cleared (came from another world)".
+
+Miners that dig on their own are covered in [Automining](Automining.md). While a ship is automining, the regular autopilot is locked so the two don't fight.
+
 ## HOLD
 
 HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAGE, PLAYER IN PATH, TRIP FUEL or POWER holds. Hard collision and terrain checks stay on.

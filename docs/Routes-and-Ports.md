@@ -13,6 +13,8 @@ nav_order: 2
 
 - Dock at a connector and save it to the port library.
 - **SET HOME** marks your home connector. **RETURN HOME** takes you there.
+- A connector on another ship, such as a carrier, can be a home too, and it follows the carrier. **RETURN HOME** then waits beside the carrier while it moves and docks once it stops. **ADD PORT** accepts carrier connectors as well. If SET HOME fails, it tells you the reason.
+- If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - **Travel to Port** flies to any saved port and docks.
 - A plain GPS is just a fly-to. If someone's parked on the pad she holds off and tells you.
 
@@ -21,6 +23,7 @@ nav_order: 2
 - Stops can be `@PORT` (dock), `@JUMP` (use jump drives), or a GPS.
 - **FLY ROUTE** flies the whole route. The highlighted stop is only for editing.
 - Each stop can carry cargo and gas actions.
+- Any GPS stop can be a **MINE** stop, with its own pattern, depth and cargo-full setting. See [Automining](Automining.md).
 
 ## LOOP
 

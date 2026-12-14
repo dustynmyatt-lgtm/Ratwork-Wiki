@@ -13,3 +13,4 @@ has_toc: false
 - [Cruise control and glide](Cruise.md)
 - [Wingman formation](Wingman.md)
 - [Fleet status and maps](Fleet-and-Map.md)
+- [Automining](Automining.md)
