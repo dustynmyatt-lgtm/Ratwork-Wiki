@@ -48,7 +48,15 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - **ALLOW** shows on a deposit that is excluded because it sits inside the safe radius, if you want it mined anyway.
 - **SCAN NOW** starts a fresh scan. The sort toggle switches between **SORT: PRIORITY** and **SORT: DISTANCE**.
 
-**MINING SURVEY** shows the base, deposits, miners and no-mine zones from above. **BASE** holds the settings that apply to every miner, plus the no-mine zones.
+**MINING SURVEY** shows the base, deposits, miners and no-mine zones from above, up to 150 deposits. **BASE** holds the settings that apply to every miner, plus the no-mine zones.
+
+## Ore scan and ore picks
+
+- **Scan range:** the ore scan covers the widest range set on the base or on any miner, out to 5 km. It samples more finely than before, so far deposits aren't missed.
+- **Scan length:** the scan no longer stops after finding a few deposits. It keeps going until every miner has a few good deposits of its own top ore to pick from.
+- **A miner's ore list is exclusive.** If you set a miner to Gold > Magnesium, it only goes after Gold or Magnesium. Ore that isn't on its list is never picked, even if nothing on the list is close. Leave the list empty and the miner mines anything. Miner screens spell out the order, for example "Gold > Magnesium only".
+- **No ore in range:** if there's no ore for a miner in range, it stays docked and writes why in its automining log.
+- **Empty deposits:** if a miner reaches a deposit and finds nothing worth digging, that deposit is blacklisted and skipped from then on. After two empty trips in a row, the miner rests for 10 minutes instead of burning fuel.
 
 ## How a miner digs
 

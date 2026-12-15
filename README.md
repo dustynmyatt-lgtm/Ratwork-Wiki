@@ -6,7 +6,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](docs/Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics](docs/Whats-New.md) went up on the Workshop on December 14, 2026, with automining from your base, carrier homes, and refinery, assembler and screen fixes. See [What's new](docs/Whats-New.md).
+**Just updated?** [Ratwork Logistics](docs/Whats-New.md) went up on the Workshop on December 15, 2026, with longer range ore scans, strict miner ore lists, and a RESERVE setting for food. See [What's new](docs/Whats-New.md).
 
 ## Common questions
 

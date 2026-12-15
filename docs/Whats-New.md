@@ -7,11 +7,44 @@ nav_order: 0
 
 # What's new
 
+**Ratwork Logistics** went up on the Workshop on December 15, 2026, at 4:29 PM CST (America/Chicago). Long range ore scans reach further, a miner's ore list is now strict, and the FOOD tab has a new RESERVE setting.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+## Auto mining
+
+- **Long range scans actually reach.** The ore scan covers the widest range set on the base or on any miner, out to 5 km, and it samples more finely, so far deposits don't slip through the gaps anymore.
+- **The scan doesn't quit early.** It used to stop after finding a few deposits. Now it keeps going until every miner has a few good deposits of its own top ore to pick from.
+- **A miner's ore list is strict.** Set a miner to Gold > Magnesium and it only goes after Gold or Magnesium. It won't wander off to ice or stone. Leave the list empty if you want it to mine anything.
+- **No ore in range? It stays home.** Instead of flying to the wrong deposit, the miner stays docked and logs why.
+- **No more empty-deposit loops.** If a miner gets to a deposit and finds nothing worth digging, that deposit is skipped from then on. After two empty trips in a row, the miner rests for 10 minutes instead of burning fuel.
+- The survey radar shows up to 150 deposits, and miner screens spell out the ore order, for example "Gold > Magnesium only".
+
+See [Automining](Automining.md).
+
+## Food and farming
+
+- **New: Reserve.** Every row on the FOOD tab (Hub and wristpad) has a **RESERVE** setting next to Target, with −10 and +10. Auto food won't use an ingredient below its reserve, so you can keep a stock of veggies, fruit or mushrooms for yourself and meals only get made from the extra.
+- Reserve starts at 0, so nothing changes until you set one.
+- Raw crops get their own rows now, so you can set a target and reserve on them too.
+- Rows held back by a reserve show a **RESERVE LOW** tag, so you know why nothing is cooking.
+- **Seed overproduction fixed.** Auto food wasn't counting seeds sitting in planters, farm plots and sorters, so it kept queueing huge seed batches that blocked everything else. It counts seeds across your whole base now and makes them in small batches of 5, still first in line. Meals stay in batches of 100.
+
+See [Food and store trading](Food-and-Store.md).
+
+## Thanks
+
+Thanks to KeithFromCanada for the mining reports and Enstain for catching the seed problem.
+
+[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
+
+## Earlier: December 14, 2026
+
 **Ratwork Logistics** went up on the Workshop on December 14, 2026, at 4:18 PM CST (America/Chicago). Your miners can now go out and dig on their own, and there are new screen and production options plus a batch of fixes since the December 7 upload.
 
 This page is the short tour. Each section points at the topic page for the details.
 
-## Automining
+### Automining
 
 Dock a ship with drills and a Ratwork Nav block at your base. Open the base Hub, go to **OPS > AUTO-MINING** and tap **AUTOMINE**. The base scans for ore around itself, with no ore detector needed, and any ore can be the target, Ice included. The miner flies out, digs, comes back to the same pad, unloads, refills, charges up and goes again.
 
@@ -26,13 +59,13 @@ Dock a ship with drills and a Ratwork Nav block at your base. Open the base Hub,
 
 See [Automining](Automining.md).
 
-## Carrier homes and ports
+### Carrier homes and ports
 
 Thanks to Enstain for reporting that **SET HOME** did nothing for a miner docked to a carrier. A connector on another ship now works as a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too, and a failed SET HOME tells you the reason. If a home pad stays busy for 3 minutes, an autominer tries another saved port, and the MY PORTS list on a docked ship is tidied up.
 
 See [Routes, ports, home and LOOP](Routes-and-Ports.md).
 
-## Refineries and assemblers
+### Refineries and assemblers
 
 - Thanks to Keith for reporting that **REFINE FIRST** put all 5,000 gold ore into one refinery and left the other fifteen empty. Ore is now shared out evenly across the refineries that can take it.
 - Keith also couldn't set a target for Superconductors and other components on a grid with a Basic Assembler plus regular ones. That couldn't be reproduced, but the item list now also includes anything the game itself says one of your assemblers can build.
@@ -42,7 +75,7 @@ See [Routes, ports, home and LOOP](Routes-and-Ports.md).
 
 See [Refineries](Refineries.md) and [Autocraft](Autocraft.md).
 
-## Screens and other fixes
+### Screens and other fixes
 
 - Thanks to Sadevon27 for reporting that after flying away from the base and coming back, every Ratwork LCD showed only the header with no data until a game restart. Screens now notice missing or old data and ask the server for a fresh copy once you're back in range.
 - **Hover tips:** type `/ratwork tips hover`. Rest your crosshair on a row and a small popup shows the details, like every missing material on a craft row. `/ratwork tips key` shows a (!) on rows with more info while you hold CTRL. Off by default, saved on your own PC.
@@ -52,7 +85,7 @@ See [Refineries](Refineries.md) and [Autocraft](Autocraft.md).
 
 See [Touch screens and LCDs](Screens-and-LCDs.md), [Power](Power.md) and [Autopilot](Autopilot.md).
 
-## Heads up
+### Heads up
 
 Fully restart the game (or the dedicated server) after updating so the scripts recompile. If a miner does something odd, send its automining log.
 
