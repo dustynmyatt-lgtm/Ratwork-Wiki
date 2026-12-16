@@ -72,13 +72,31 @@ Lists what the scan found, with distance, rough size and status (for example **N
 
 ## Mining with a Mining Laser
 
-A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging.
+A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging. Laser-only ships (no drills) are recognized as miners, so the Auto Mining menu, the **AUTOMINE** button, the wristpad and the Hub all work with them.
 
-- It flies out, hovers over the deposit (over the open face on asteroids), and lets the laser do the work.
+**Getting there and hovering**
+
+- It flies to a spot straight above the mining position, then comes straight down. On asteroids it works over the open face.
+- It hovers about 20 m above the original ground level, and keeps that height even when the lasers cut a deep hole.
 - The laser only turns on once the ship is in position and holding still. It stays off for takeoff, travel, docking and everything else, and goes back to how you had it set afterward.
+
+**Aiming and cutting**
+
 - The laser goes after the same ore the miner's ore list (or the base list) picked.
-- **No clear shot?** If the hull is in the way or the laser can't reach, the ship turns, tilts or slides over a bit until it finds an angle that works. If nothing works, it skips that deposit and moves on.
-- When it's full, it shuts the laser off first, then heads home like normal.
+- Full attitude aiming: the miner yaws, pitches and rolls so the side your lasers are on faces the ore, and picks the pose that gets the most lasers on target, whether they're on the front, a side or anywhere else.
+- Tilt is limited by your thrust. A ship with plenty of lift leans in hard, and a heavy ship stays closer to level so it never drops.
+- **No clear shot?** If the hull is in the way or the laser can't reach, the ship turns, tilts or slides over a bit until it finds an angle that works. If it loses its shot because of angle or line of sight, it repositions instead of calling the deposit finished.
+- When the rest of the ore is out of laser reach, it moves on to the next shaft.
+- Rock, ice or other ore sitting on top of your target gets cut through and collected, then it goes back to the target ore.
+- The beam no longer pauses when a player is nearby, so you can ride along or stand next to it.
+- The grid safety pause ignores your own ship, anything docked or connected to it, projections and tiny debris. If something else is in the way it waits, and it resumes after a few seconds of clear space.
+
+**Leaving and coming home**
+
+- Every exit, recall included, switches the laser off and climbs straight up while leveling out. It checks clearance under the whole hull and only flies off once it's level at travel height. If it gets stuck low it keeps trying, and after 2 minutes it holds so you can take over.
+- When it's full, it shuts the laser off first and heads home to unload.
+- If a Mining Laser fills up because it can't empty into your ship's cargo, the automining log says so and tells you to check its conveyor connection.
+- A laser miner no longer reports "drills lost". If it really loses its lasers, it says "lasers lost".
 - Ships with regular drills mine exactly like before.
 
 Asteroid mining is still a work in progress; see below.
@@ -89,11 +107,13 @@ Automining on asteroids is new and **still a work in progress**, and it hasn't b
 
 ## On the miner itself
 
-Any ship with drills has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
+Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
 
 ## Miner settings
 
-Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **DUMP STONE** (off by default), **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. The **BASE** view holds defaults for new miners.
+Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. The **BASE** view holds defaults for new miners.
+
+The - and + buttons work on every Auto Mining setting, including **Laser: Filter Stone** and **LIFT MARGIN**. "Dump stone when too heavy" has been removed: auto mining never throws anything out, it just heads home when it's full.
 
 ## Zones
 
@@ -108,6 +128,7 @@ Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, bat
 
 ## Pads and carrier homes
 
+- Miners coming home no longer spin and give up at the pad. If the ship has to roll or flip to line up its connector, it finishes turning, moves back to its spot, and then docks. Regular autopilot docking is unchanged.
 - If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).
 

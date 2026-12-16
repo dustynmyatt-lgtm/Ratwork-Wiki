@@ -19,6 +19,7 @@ nav_order: 2
 | **Radiation Detector** | Reads radiation and raises an alert above the level you set. |
 | **Propaganda LCD** | Posters. Decorative, no Core needed. Live-stat posters need a Core. |
 | **Conveyor Cable** | Conveyor link up to 50 m per block. |
+| **Cable Winch** | Pulls hard enough to extend with real loads on the cable. Winches left at the old default are upgraded automatically, and any value you set yourself is kept. |
 | **Wristpad** | A crafted item, not a block. Keep it in your inventory. |
 
 Any LCD or cockpit screen can also run a Ratwork app from its Script list. **Ratwork Fleet** is one of them, and it shows the same board as OPS > FLEET.

@@ -13,6 +13,7 @@ nav_order: 2
 
 - Dock at a connector and save it to the port library.
 - **SET HOME** marks your home connector. **RETURN HOME** takes you there.
+- The Route page (**OPS > ROUTE**) has its own **RETURN HOME** button. One tap sends the ship home to dock. It's greyed out if no home is set.
 - A connector on another ship, such as a carrier, can be a home too, and it follows the carrier. **RETURN HOME** then waits beside the carrier while it moves and docks once it stops. **ADD PORT** accepts carrier connectors as well. If SET HOME fails, it tells you the reason.
 - If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - **Travel to Port** flies to any saved port and docks.

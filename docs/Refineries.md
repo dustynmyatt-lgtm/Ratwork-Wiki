@@ -24,7 +24,7 @@ nav_order: 1
 
 ## ORE SLICE
 
-Optional, off by default. Instead of grinding one ore forever, each refinery gets a short run of each ore in turn, round-robin. The priority page shows the slice queue. A custom order or REFINE FIRST skips slicing on that refinery.
+Optional, off by default. Instead of grinding one ore forever, each refinery gets a short run of each ore in turn, round-robin. The priority page shows the slice queue. A custom order skips slicing on that refinery. **REFINE FIRST** no longer turns slicing off: refineries take one slice at a time with your chosen ore first, and each refinery queues its own slices without taking more than it needs.
 
 ## Conveyors
 

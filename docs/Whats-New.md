@@ -7,11 +7,50 @@ nav_order: 0
 
 # What's new
 
+**Ratwork Logistics** was updated on the Workshop on December 16, 2026, most recently at 4:41 PM CST (America/Chicago). Laser auto mining got a big rework, autominers dock more reliably, and there are new route, loadout, refinery, rover and winch changes since the 7:01 AM upload.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+## Laser auto mining
+
+- **Hovering:** the ship flies to a spot straight above the mining position and comes straight down. It hovers about 20 m above the original ground level and keeps that height even when the lasers cut a deep hole. If the ground below can't be found, it no longer slowly backs up higher and higher.
+- **Aiming:** full attitude aiming. The miner yaws, pitches and rolls so the side your lasers are on faces the ore, and picks the pose that gets the most lasers on target. Tilt is limited by your thrust, so a heavy ship stays closer to level.
+- **No shot?** If it loses its shot because of angle or line of sight, it repositions instead of calling the deposit finished. When the rest of the ore is out of laser reach, it moves on to the next shaft.
+- **Overburden:** rock, ice or other ore sitting on top of your target gets cut through and collected, then it goes back to the target ore.
+- **No player pause:** the beam no longer pauses when a player is nearby. The grid safety pause ignores your own ship, anything docked or connected to it, projections and tiny debris, and waits a few seconds of clear space before resuming.
+- **Exits:** every exit, recall included, switches the laser off and climbs straight up while leveling out, checks clearance under the whole hull, and only flies off once it's level at travel height. If it gets stuck low it keeps trying, and after 2 minutes it holds so you can take over.
+- **Full cargo:** laser ships with full cargo head home to unload instead of getting stuck in HOLD.
+- **Laser-only ships** (no drills) are recognized as miners, so the Auto Mining menu, AUTOMINE button, wristpad and Hub all work with them.
+- **Logs:** a laser miner says "lasers lost" instead of "drills lost" if it really loses its lasers. If a Mining Laser fills up because it can't empty into your ship's cargo, the log says so and tells you to check its conveyor connection. Log state names are cleaned up, so no more mystery "STATE 24".
+- Ships with regular drills mine exactly like before. Asteroid mining is still a work in progress.
+
+See [Automining](Automining.md#mining-with-a-mining-laser).
+
+## Auto mining docking and settings
+
+- **Docking:** miners coming home no longer spin and give up at the pad. If the ship has to roll or flip to line up its connector, it finishes turning, moves back to its spot, and then docks. Regular autopilot docking is unchanged.
+- **Settings:** fixed the - and + buttons doing nothing on some Auto Mining settings, including Laser: Filter Stone and Lift Margin.
+- **Dump stone removed:** "Dump stone when too heavy" is gone. Auto mining never throws anything out; it just heads home when it's full.
+
+See [Automining](Automining.md).
+
+## Routes, production and other changes
+
+- **Routes:** new **RETURN HOME** button on the Route page. One tap sends the ship home to dock. It's greyed out if no home is set. See [Routes and ports](Routes-and-Ports.md).
+- **Refineries:** REFINE FIRST no longer turns off ore slicing. Refineries take one slice at a time with your chosen ore first, and each one queues its own slices without overgrabbing. See [Refineries](Refineries.md).
+- **Cargo Loadout:** new **LOADOUT MULTIPLIER** on Cargo | Loadout, x1 to x20, for loading components to build several of the same thing. See [Docking and loadouts](Docking-and-Loadouts.md).
+- **Rovers:** a grid with wheels and no thrusters is recognized as a rover, so the wristpad stops saying your rover looks like a ship. See [Autopilot](Autopilot.md).
+- **Cable Winch:** winches pull much harder, so they can extend with real loads on the cable. Existing winches left at the old default are upgraded automatically, and any value you set yourself is kept. See [Blocks](Blocks.md).
+
+[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142)
+
+## Earlier: December 16, 2026 (7:01 AM)
+
 **Ratwork Logistics** went up on the Workshop on December 16, 2026, at 7:01 AM CST (America/Chicago), and **Ratwork Mining Laser** followed a minute later at 7:02 AM CST. Auto mining now works with the Mining Laser, and the Mining Laser cleans up loose leftovers and follows your ore priority.
 
 This page is the short tour. Each section points at the topic page for the details.
 
-## Laser mining for auto mine
+### Laser mining for auto mine
 
 - **Auto mining works with the Mining Laser.** Put one on a miner and it skips the digging. It flies out, hovers over the deposit (the open face on asteroids), and lets the laser do the work.
 - **The laser only runs in place.** It turns on once the ship is in position and holding still. It stays off for takeoff, travel, docking and everything else, and goes back to how you had it set afterward.
@@ -24,7 +63,7 @@ Asteroid mining is still a work in progress.
 
 See [Automining](Automining.md#mining-with-a-mining-laser).
 
-## Mining Laser
+### Mining Laser
 
 - **Clean up leftovers.** While cutting, the laser looks around its cut for loose chunks of rock left hanging and removes them. Ore from them goes into the turret like normal mining, and it does one last sweep right after the beam stops. Only fully loose pieces are removed, and only right around where it's cutting. Filter Stone still works on cleaned-up bits, and CLEAR mode clears them without collecting. There's a new terminal switch, **Clean up leftovers**, on by default, and the info panel shows whether it's on and how many leftover bits it has cleared.
 - **Ore priority fix.** The laser follows your ore order. If the ore list was never rearranged, it used to ignore the order and go for the nearest or richest spot. Now the top ore always wins when it's in reach, and Nearest / Richest only decides between spots of the same ore. If a higher-priority ore comes into reach while it's mining something lower, it switches within a couple of seconds.

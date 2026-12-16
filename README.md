@@ -6,7 +6,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](docs/Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics](docs/Whats-New.md) and the [Mining Laser](docs/Mining-Laser.md) went up on the Workshop on December 16, 2026. Auto mining now works with the Mining Laser, and the Mining Laser cleans up loose leftovers and follows your ore priority. See [What's new](docs/Whats-New.md).
+**Just updated?** [Ratwork Logistics](docs/Whats-New.md) was updated on the Workshop on December 16, 2026, at 4:41 PM CT, with reworked laser auto mining, better automine docking, and new route, loadout, refinery, rover and winch changes. The [Mining Laser](docs/Mining-Laser.md) update from 7:02 AM CT that day added leftover clean-up and the ore priority fix. See [What's new](docs/Whats-New.md).
 
 ## Common questions
 

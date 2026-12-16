@@ -63,6 +63,7 @@ Anyone standing on, attached to (including mag-boots), or seated in any ship of 
 
 - She only flies while the ship is loaded, so ride along or stay in range.
 - Rover autopilot (wheeled grids) exists, but it's still being improved.
+- A grid with wheels and no thrusters is recognized as a rover, so the wristpad won't call your rover a ship.
 - No autopilot is perfect. I can't guarantee your ships!
 
 ## See also

@@ -30,6 +30,7 @@ On a **Station** Core the CARGO sub-tab is **DOCK**. Loadouts only exist on ship
 ## Loadouts
 
 - **EDIT LOADOUT** sets exact amounts to keep aboard (ice, uranium, ammo, parts).
+- **LOADOUT MULTIPLIER** on Cargo | Loadout, x1 to x20 with - and + buttons. Handy for loading components to build several of the same thing, like power poles.
 - **Loadout presets**: your own library plus a server one that admins manage. Ship Cores only.
 - Per-weapon ammo targets.
 - If items can't get there, it warns "No conveyor path" and the picker shows which items can't route.
