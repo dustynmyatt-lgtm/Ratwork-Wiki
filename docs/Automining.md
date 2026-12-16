@@ -7,7 +7,7 @@ nav_order: 6
 
 # Automining: miners that dig on their own
 
-**Short version:** dock a ship with drills and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
+**Short version:** dock a ship with drills (or a Ratwork Mining Laser) and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
 
 ![OPS > AUTO-MINING, MINERS view on the base Hub](images/hub-ops-automining-miners.png)
 
@@ -15,7 +15,7 @@ nav_order: 6
 
 ## Getting started
 
-1. Build a miner: a ship with drills, a Ship Core and a Ratwork **Nav** block.
+1. Build a miner: a ship with drills, or with a Ratwork [Mining Laser](Mining-Laser.md), plus a Ship Core and a Ratwork **Nav** block.
 2. Dock it at your base.
 3. On the base Hub, go to **OPS > AUTO-MINING**. The docked miner is listed on the **MINERS** view.
 4. Tap **AUTOMINE** on that miner.
@@ -70,6 +70,19 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - If a miner sits still or digs without getting deeper, it writes a "no progress" line in its automining log with what it's doing. After a while it gives up on that shaft, climbs out and tries again later.
 - Other ships and bases in the way make it skip that shaft. A player standing nearby doesn't stop it. If the hull is wider than the drill cut, it warns you.
 
+## Mining with a Mining Laser
+
+A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging.
+
+- It flies out, hovers over the deposit (over the open face on asteroids), and lets the laser do the work.
+- The laser only turns on once the ship is in position and holding still. It stays off for takeoff, travel, docking and everything else, and goes back to how you had it set afterward.
+- The laser goes after the same ore the miner's ore list (or the base list) picked.
+- **No clear shot?** If the hull is in the way or the laser can't reach, the ship turns, tilts or slides over a bit until it finds an angle that works. If nothing works, it skips that deposit and moves on.
+- When it's full, it shuts the laser off first, then heads home like normal.
+- Ships with regular drills mine exactly like before.
+
+Asteroid mining is still a work in progress; see below.
+
 ## Asteroids and space (work in progress)
 
 Automining on asteroids is new and **still a work in progress**, and it hasn't been tested in game yet. With no gravity, the miner picks the "top" as an open face of the ore box: one that is clear of rock and has room to hover, with the least rock above the ore. It digs straight in from that face and climbs back out the same way. Planets are unaffected.
@@ -105,6 +118,7 @@ Any GPS stop on a normal route can be a **MINE** stop too, with its own pattern,
 ## See also
 
 - [What's new](Whats-New.md)
+- [Mining Laser](Mining-Laser.md)
 - [Autopilot basics](Autopilot.md)
 - [Routes, ports, home and LOOP](Routes-and-Ports.md)
 - [Control Hub tabs](Control-Hub.md)

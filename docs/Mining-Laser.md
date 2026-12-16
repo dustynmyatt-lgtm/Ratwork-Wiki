@@ -21,9 +21,28 @@ nav_order: 1
 
 - **Mode**: DRILL collects ore and stone. CLEAR cuts a tunnel and collects nothing.
 - **Range**: 5–250 m (default 80).
-- **Nearest / Richest** when there's more than one deposit.
+- **Nearest / Richest** decides between spots of the same ore. It doesn't override the ore order.
 - **Target Stone** and **Filter Stone** (both off by default).
 - Ore filters and ore order. Custom ores are detected automatically.
+- **Clean up leftovers** (on by default): while cutting, the laser removes loose chunks of rock left hanging around its cut. See [Clean up leftovers](#clean-up-leftovers).
+
+## Ore priority
+
+The laser follows your ore order. The top ore on the list always wins when it's in reach, and **Nearest / Richest** only decides between spots of the same ore. If a higher-priority ore comes into reach while it's mining something lower, it switches within a couple of seconds. (Earlier, if the ore list had never been rearranged, the laser ignored the order and went for the nearest or richest spot.)
+
+## Clean up leftovers
+
+While cutting, the laser looks around its cut for loose chunks of rock left hanging and removes them. Ore from them goes into the turret like normal mining, and it does one last sweep right after the beam stops.
+
+- Only fully loose pieces are removed. Anything still attached is left alone.
+- It only cleans up right around where it's cutting.
+- **Filter Stone** still works on cleaned-up bits, and **CLEAR** mode clears them without collecting.
+- Turn it off with the **Clean up leftovers** switch in the terminal.
+- The info panel shows whether clean-up is on and how many leftover bits it has cleared.
+
+## Automining
+
+A miner with a Mining Laser can be sent out by Ratwork Logistics auto mining. See [Automining](Automining.md#mining-with-a-mining-laser).
 
 ## Power
 

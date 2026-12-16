@@ -7,11 +7,39 @@ nav_order: 0
 
 # What's new
 
+**Ratwork Logistics** went up on the Workshop on December 16, 2026, at 7:01 AM CST (America/Chicago), and **Ratwork Mining Laser** followed a minute later at 7:02 AM CST. Auto mining now works with the Mining Laser, and the Mining Laser cleans up loose leftovers and follows your ore priority.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+## Laser mining for auto mine
+
+- **Auto mining works with the Mining Laser.** Put one on a miner and it skips the digging. It flies out, hovers over the deposit (the open face on asteroids), and lets the laser do the work.
+- **The laser only runs in place.** It turns on once the ship is in position and holding still. It stays off for takeoff, travel, docking and everything else, and goes back to how you had it set afterward.
+- **Same ore picks.** The laser goes after the same ore the miner's ore list (or the base list) picked.
+- **No clear shot?** If the hull is in the way or the laser can't reach, the ship turns, tilts or slides over a bit until it finds an angle that works. If nothing works, it skips that deposit and moves on.
+- **Full? Laser off first.** When it's full, it shuts the laser off first, then heads home like normal.
+- Ships with regular drills mine exactly like before.
+
+Asteroid mining is still a work in progress.
+
+See [Automining](Automining.md#mining-with-a-mining-laser).
+
+## Mining Laser
+
+- **Clean up leftovers.** While cutting, the laser looks around its cut for loose chunks of rock left hanging and removes them. Ore from them goes into the turret like normal mining, and it does one last sweep right after the beam stops. Only fully loose pieces are removed, and only right around where it's cutting. Filter Stone still works on cleaned-up bits, and CLEAR mode clears them without collecting. There's a new terminal switch, **Clean up leftovers**, on by default, and the info panel shows whether it's on and how many leftover bits it has cleared.
+- **Ore priority fix.** The laser follows your ore order. If the ore list was never rearranged, it used to ignore the order and go for the nearest or richest spot. Now the top ore always wins when it's in reach, and Nearest / Richest only decides between spots of the same ore. If a higher-priority ore comes into reach while it's mining something lower, it switches within a couple of seconds.
+
+See [Mining Laser](Mining-Laser.md).
+
+[Workshop: Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) · [Workshop: Ratwork Mining Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3843173404)
+
+## Earlier: December 15, 2026
+
 **Ratwork Logistics** went up on the Workshop on December 15, 2026, at 4:29 PM CST (America/Chicago). Long range ore scans reach further, a miner's ore list is now strict, and the FOOD tab has a new RESERVE setting.
 
 This page is the short tour. Each section points at the topic page for the details.
 
-## Auto mining
+### Auto mining
 
 - **Long range scans actually reach.** The ore scan covers the widest range set on the base or on any miner, out to 5 km, and it samples more finely, so far deposits don't slip through the gaps anymore.
 - **The scan doesn't quit early.** It used to stop after finding a few deposits. Now it keeps going until every miner has a few good deposits of its own top ore to pick from.
@@ -22,7 +50,7 @@ This page is the short tour. Each section points at the topic page for the detai
 
 See [Automining](Automining.md).
 
-## Food and farming
+### Food and farming
 
 - **New: Reserve.** Every row on the FOOD tab (Hub and wristpad) has a **RESERVE** setting next to Target, with −10 and +10. Auto food won't use an ingredient below its reserve, so you can keep a stock of veggies, fruit or mushrooms for yourself and meals only get made from the extra.
 - Reserve starts at 0, so nothing changes until you set one.
@@ -32,7 +60,7 @@ See [Automining](Automining.md).
 
 See [Food and store trading](Food-and-Store.md).
 
-## Thanks
+### Thanks
 
 Thanks to KeithFromCanada for the mining reports and Enstain for catching the seed problem.
 
