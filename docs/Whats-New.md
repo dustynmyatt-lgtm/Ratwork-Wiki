@@ -7,6 +7,49 @@ nav_order: 0
 
 # What's new
 
+**Ratwork Logistics** was updated on the Workshop three times on December 17, 2026, most recently at 7:53 AM CST (America/Chicago). The autopilot now climbs over mountains in time, Ratwork apps work on every screen, and there are laser miner, automine battery and ground-nav fixes.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+## Autopilot and terrain
+
+- **Mountains:** the autopilot now looks at the ground ahead and climbs over it in time, even with **Ride the net** and **Terrain follow** switched off. When terrain ahead needs more height it climbs harder than before, and the AP log says how much it's climbing for.
+- **Ride the net** (terrain riding) is now ON by default for new setups. Saved setups keep whatever you had, and you can still switch it off.
+- **Short trips:** miners and ships no longer get shoved 250-400 m straight up on short trips, like a quick hop home or heading down to a dig site. On short legs the lift only gives the clearance the terrain actually needs.
+- **Look-ahead:** the terrain look-ahead stops at the end of the trip, so a ridge behind your destination doesn't count as something in the way.
+
+See [Autopilot basics](Autopilot.md) and [Cruise control](Cruise.md).
+
+## Screens and inventory
+
+- **Any screen:** touch now works on every vanilla screen: inset LCDs, corner, curved and transparent LCDs, cockpits, seats, consoles and button panels. Modded screens, such as banner LCDs, learn their touch area from the block itself the first time you aim at them.
+- **Tiny screens:** button-panel keys and small console panels show a clean little card with the app name, its status and a fill bar instead of a squished app.
+- **Inventory:** the "auto" tag on item rows is hidden when **CRAFT STATUS** colours are on, since the colour already says it's an autocraft item. CRAFT STATUS now shows a small legend (STOCKED / CRAFTING / CAN'T CRAFT). It only colours items you have an autocraft quota on.
+
+See [Touch screens and LCDs](Screens-and-LCDs.md) and [Cargo sorting](Cargo-Sorting.md).
+
+## Laser miners
+
+- Laser miners no longer pause over and over for an "unnamed grid" that isn't really there. That was the Mining Laser's own hidden cutting drill, and the laser now ignores it.
+- If a laser miner does pause for a grid, the log shows that grid's block count, owner and first block, so it's easy to tell what it was.
+- When the laser switches to a new target, the miner re-checks its poses right away and moves to the best one, instead of waiting out the old pose timer.
+
+See [Automining](Automining.md#mining-with-a-mining-laser).
+
+## Automine
+
+- **Battery:** miners keep enough battery for the climb straight out of the shaft plus what they're using right now, so they shouldn't run flat down in a hole. Short trips close to base get a sensible battery estimate instead of counting as zero.
+- **Shallow ore first:** when some shafts have the ore at or near the surface, miners start on those instead of shafts where the ore is buried under stone.
+- **Safe radius:** the safe radius around your own grids now includes your base's own grid too.
+- **Connector tip:** when you enrol a miner or set its home, you get a tip if its home connector doesn't face down. Down-facing connectors dock most reliably on floor pads.
+- **Terrain climb:** the flight out to a mine still keeps its terrain clearance, in proportion to the trip. Once a miner gets near the dig site and starts heading down, the terrain climb shuts off completely, so nothing pushes it back up. Coming home, it also shuts off as the miner closes on the base, so the dock approach takes over cleanly. Drill and laser miners are handled the same way.
+
+Asteroid mining is still a work in progress. Planet mining is the solid one for now.
+
+See [Automining](Automining.md).
+
+## Earlier: December 16, 2026 (4:41 PM)
+
 **Ratwork Logistics** was updated on the Workshop on December 16, 2026, most recently at 4:41 PM CST (America/Chicago). Laser auto mining got a big rework, autominers dock more reliably, and there are new route, loadout, refinery, rover and winch changes since the 7:01 AM upload.
 
 This page is the short tour. Each section points at the topic page for the details.

@@ -34,7 +34,9 @@ nav_order: 1
 ## What she does
 
 - Pad to pad, planet to planet, and back to the exact connector you meant.
-- Over planets she follows the terrain above a safety net, climbing early for hills.
+- Over planets she follows the terrain above a safety net, climbing early for hills. She looks at the ground ahead and climbs over it in time even with **Ride the net** and **Terrain follow** switched off, and the AP log says how much it's climbing for ("terrain ahead needs +N m").
+- On short trips, such as a quick hop home or heading down to a dig site, the terrain lift only gives the clearance the ground actually needs, so ships are no longer pushed hundreds of metres straight up. The terrain look-ahead stops at the end of the trip, so a ridge behind your destination isn't treated as an obstacle.
+- **Ride the net** (terrain riding) is on by default for new setups. Saved setups keep your choice, and you can still switch it off.
 - Steers around stations, grids and asteroids. HOLDs when the way is shut.
 - Can use your jump drives for long legs. AUTO JUMP sits under Top speed in OPTIONS and is on by default. A leader with wingmen waits so the fleet can jump together.
 

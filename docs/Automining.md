@@ -68,6 +68,8 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - Every time it leaves a shaft it climbs straight out first, then moves across.
 - When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads.
 - If a miner sits still or digs without getting deeper, it writes a "no progress" line in its automining log with what it's doing. After a while it gives up on that shaft, climbs out and tries again later.
+- When some shafts have the ore at or near the surface, miners start on those instead of shafts where the ore is buried under stone.
+- Miners keep enough battery for the climb straight out of the shaft plus what they're using right now, so they shouldn't run flat down in a hole. Short trips close to base get a sensible battery estimate.
 - Other ships and bases in the way make it skip that shaft. A player standing nearby doesn't stop it. If the hull is wider than the drill cut, it warns you.
 
 ## Mining with a Mining Laser
@@ -89,7 +91,8 @@ A miner with a Ratwork **Mining Laser** can automine too, and it skips the diggi
 - When the rest of the ore is out of laser reach, it moves on to the next shaft.
 - Rock, ice or other ore sitting on top of your target gets cut through and collected, then it goes back to the target ore.
 - The beam no longer pauses when a player is nearby, so you can ride along or stand next to it.
-- The grid safety pause ignores your own ship, anything docked or connected to it, projections and tiny debris. If something else is in the way it waits, and it resumes after a few seconds of clear space.
+- The grid safety pause ignores your own ship, anything docked or connected to it, projections, tiny debris and the Mining Laser's own hidden cutting drill, so the miner no longer pauses over and over for an "unnamed grid" that isn't really there. If something else is in the way it waits, and it resumes after a few seconds of clear space. If it does pause for a grid, the automining log shows that grid's block count, owner and first block.
+- When the laser switches to a new target, the miner re-checks its poses right away and moves to the best one, instead of waiting out the old pose timer.
 
 **Leaving and coming home**
 
@@ -117,9 +120,13 @@ The - and + buttons work on every Auto Mining setting, including **Laser: Filter
 
 ## Zones
 
-- **SAFE RADIUS (own grids)**, the exclusion range, keeps miners from digging near your own or your faction's grids. The default is 175 m.
+- **SAFE RADIUS (own grids)**, the exclusion range, keeps miners from digging near your own or your faction's grids, including your base's own grid. The default is 175 m.
 - Add your own no-mine zones on the **BASE** view with **+ ZONE HERE** or **+ ZONE AT GPS**, and remove one with **X**.
 - To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **DEPOSITS**.
+
+## Terrain on the way
+
+The flight out to a mine keeps its terrain clearance, in proportion to the trip. Once a miner gets near the dig site and starts heading down, the terrain climb shuts off completely, so nothing pushes it back up. Coming home, the climb also shuts off as the miner closes on the base, so the dock approach takes over cleanly. This applies to drill and laser miners alike. See [Autopilot basics](Autopilot.md).
 
 ## Logs and distress
 
@@ -128,6 +135,7 @@ The - and + buttons work on every Auto Mining setting, including **Laser: Filter
 
 ## Pads and carrier homes
 
+- When you enrol a miner or set its home, the log gives you a tip if its home connector doesn't face down. Down-facing connectors dock most reliably on floor pads.
 - Miners coming home no longer spin and give up at the pad. If the ship has to roll or flip to line up its connector, it finishes turning, moves back to its spot, and then docks. Regular autopilot docking is unchanged.
 - If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).

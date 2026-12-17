@@ -2,13 +2,13 @@
 
 Player pages describe what is **on the Steam Workshop**, not test builds. When a new version is uploaded, diff its Workshop changelog against the table below and update only the pages it touches.
 
-## Baseline used for this draft (Logistics: Dec 16 2026, 4:41 PM CT; Mining Laser: Dec 16 2026, 7:02 AM CT)
+## Baseline used for this draft (Logistics: Dec 17 2026, 7:53 AM CT; Mining Laser: Dec 16 2026, 7:02 AM CT)
 
 Steam published-file metadata has no separate version string for these uploads. Cite the Workshop change-notes title and the upload time (America/Chicago). Do not put internal build IDs on player pages.
 
 | Mod | Workshop ID | Version / last upload this wiki matches |
 |---|---|---|
-| Ratwork Logistics | 3831904142 | Workshop update of Dec 16, 2026, 4:41 PM CT — laser mining holds the original ground level, moves on when ore is out of reach, cargo-full HOLD fix, hover back-out fix (after the Dec 16, 3:51 PM CT upload: "Laser Auto Mining, Round Two", automine docking, settings, routes, refineries, loadout, rovers, cable winch) |
+| Ratwork Logistics | 3831904142 | Workshop update of Dec 17, 2026, 7:53 AM CT — ground nav on short trips, automine terrain climb off near the dig site and base (after the Dec 17, 7:02 AM CT upload: autopilot climbs over mountains, touch on any screen, inventory CRAFT STATUS legend; and the Dec 17, 7:28 AM CT upload: laser miner pause fix, automine battery reserve, shallow ore first, safe radius, connector tip). Previous baseline: Dec 16, 2026, 4:41 PM CT |
 | Ratwork Mining Laser | 3843173404 | Workshop update of Dec 16, 2026, 7:02 AM CT — Clean Up Leftovers, Ore Priority Fix |
 | Ratwork Welding Laser | 3844958053 | Workshop update of Dec 2, 2026, 7:21 PM CT — "Fix: joining players could lose a whole ship" |
 | Ratwork Salvage Laser | 3845593301 | Workshop update of Dec 2, 2026, 7:21 PM CT (change notes published blank; same joining-player / Drain All load fix as Welding) |

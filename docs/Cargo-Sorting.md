@@ -58,11 +58,13 @@ Two switches sit on the Inventory LCD and on Hub **CARGO > INV**, under SORT / C
 
   Paused targets, and AutoCraft being off, keep the normal colours.
 
+  A small legend under the switches shows what the colours mean (STOCKED / CRAFTING / CAN'T CRAFT). CRAFT STATUS only colours items you have an autocraft quota on.
+
 ![SET TARGET number pad](images/inv-set-target.png)
 
 *Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
 
-No target set but you have an autocraft quota? The card uses that amount and marks it *auto*.
+No target set but you have an autocraft quota? The card uses that amount and marks it *auto*. That *auto* tag is hidden while **CRAFT STATUS** colours are on, because the colour already shows it's an autocraft item.
 
 Targets are **display only**. They never drive autocraft, refining or sorting, so you can set one without changing how anything behaves. They're saved with the Core and carried by Core presets. Old saves load with no targets. Fits the 1x1 screen, the wristpad and the holo.
 

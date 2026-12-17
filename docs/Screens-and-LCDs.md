@@ -58,6 +58,12 @@ Tick **Read only** on a display and nobody can press its buttons. Handy for publ
 
 Mount an Ores, Autocraft, Power (and so on) LCD on a refinery, assembler, reactor, battery or generator and it can show just that block, with an on/off button. Set it under **Dedicated block** in the LCD terminal.
 
+## Touch on any screen
+
+- Touch works on every vanilla screen: inset LCDs, corner, curved and transparent LCDs, cockpits, seats, consoles and button panels.
+- Modded screens, such as banner LCDs, learn their touch area from the block itself the first time you aim at them, so they should just work.
+- Really tiny screens, like button-panel keys and small console panels, show a clean little card with the app name, its status and a fill bar instead of a squished app. Use a bigger LCD for the full app.
+
 ## Corner and odd-shaped LCDs
 
 Each Ratwork display has **Screen frame** (Auto / On / Off) and **Safe margin** (0–15%) in its terminal. Auto already handles corner, sloped and curved LCDs. Bump the margin if text hits the edge.
