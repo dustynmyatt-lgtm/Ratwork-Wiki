@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics](Whats-New.md) was updated on the Workshop on December 17, 2026, most recently at 7:53 AM CT, with mountain climbing for the autopilot, touch on every screen, and laser miner, automine battery and ground-nav fixes. The [Mining Laser](Mining-Laser.md) update from 7:02 AM CT that day added leftover clean-up and the ore priority fix. See [What's new](Whats-New.md).
+**Just updated?** [Ratwork Logistics](Whats-New.md) was updated on the Workshop on December 17, 2026, most recently at 7:53 AM CT, with mountain climbing for the autopilot, touch on every screen, and laser miner, automine battery and ground-nav fixes. On the afternoon of December 17, the [Mining Laser](Mining-Laser.md) (2:14 PM CT), [Salvage Laser](Salvage-Laser.md) (2:14 PM CT) and [Welding Laser](Welding-Laser.md) (2:15 PM CT) got compact small-grid models, and the Mining Laser improved its leftover clean-up. See [What's new](Whats-New.md).
 
 ## Common questions
 

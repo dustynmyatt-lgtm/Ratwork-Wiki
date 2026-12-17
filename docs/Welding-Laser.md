@@ -28,6 +28,10 @@ Place it, connect to cargo, give it power. Parts must be in cargo you own or sha
 
 Autonomous, Projections, Repair (all on by default), Weld docked ships (off), Range 5–300 m, Weld speed 0.25x–4x, Component reserve, Skip and Reset.
 
+## Small-grid model
+
+The small-grid Welding Laser uses a compact 3x3x3 model instead of the old 5x5x5 one, so it fits on small ships much more easily. It has a third build stage to match the new model. The large-grid laser is unchanged.
+
 ## Power
 
 About 2 kW idle. 15 MW (large) / 4.5 MW (small) while welding.

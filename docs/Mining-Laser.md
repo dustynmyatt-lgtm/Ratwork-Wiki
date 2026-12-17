@@ -34,8 +34,10 @@ The laser follows your ore order. The top ore on the list always wins when it's 
 
 While cutting, the laser looks around its cut for loose chunks of rock left hanging and removes them. Ore from them goes into the turret like normal mining, and it does one last sweep right after the beam stops.
 
-- Only fully loose pieces are removed. Anything still attached is left alone.
-- It only cleans up right around where it's cutting.
+- It also catches floating chunks that were only held on by invisible dust, so those get cleaned up too.
+- Thin spikes and slivers left sticking out of the hole walls get shaved off.
+- It looks further back up the pit and along the beam, so ice floating high above the hole gets removed too.
+- Pieces still attached to the ground or asteroid are left alone.
 - **Filter Stone** still works on cleaned-up bits, and **CLEAR** mode clears them without collecting.
 - Turn it off with the **Clean up leftovers** switch in the terminal.
 - The info panel shows whether clean-up is on and how many leftover bits it has cleared.
@@ -43,6 +45,10 @@ While cutting, the laser looks around its cut for loose chunks of rock left hang
 ## Automining
 
 A miner with a Mining Laser can be sent out by Ratwork Logistics auto mining. See [Automining](Automining.md#mining-with-a-mining-laser).
+
+## Small-grid model
+
+The small-grid Mining Laser uses a compact 3x3x3 model instead of the old 5x5x5 one, so it fits on small ships much more easily. It has a third build stage to match the new model. The large-grid laser is unchanged.
 
 ## Power
 

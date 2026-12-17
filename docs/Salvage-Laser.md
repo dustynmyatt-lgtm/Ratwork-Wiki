@@ -19,6 +19,10 @@ nav_order: 3
 - Empties containers before cutting and picks up loose parts nearby.
 - Won't grind a block someone's sitting in or standing next to.
 
+## Small-grid model
+
+The small-grid Salvage Laser uses a compact 3x3x3 model instead of the old 5x5x5 one, so it fits on small ships much more easily. Its conveyor port is now a small conveyor port, so it connects properly to small-grid conveyors. It has a third build stage to match the new model. The large-grid laser is unchanged.
+
 ## Status
 
 SCANNING, SALVAGING, LOOTING, FULL, NO POWER, BLOCKED, NO TARGETS. A piece it can't finish gets skipped (NO PROGRESS).

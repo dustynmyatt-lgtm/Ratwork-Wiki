@@ -7,6 +7,27 @@ nav_order: 0
 
 # What's new
 
+## Laser updates: December 17, 2026 (2:14 PM)
+
+**Ratwork Mining Laser**, **Ratwork Salvage Laser** and **Ratwork Welding Laser** were updated on the Workshop on December 17, 2026, between 2:14 and 2:15 PM CST (America/Chicago).
+
+### Compact small-grid model (all three lasers)
+
+- The small-grid Mining, Welding and Salvage Lasers now use a compact 3x3x3 model instead of the old 5x5x5 one, so they fit on small ships much more easily.
+- Each one got a third build stage to match the new model.
+- The small-grid Salvage Laser's conveyor port is now a small conveyor port, so it connects properly to small-grid conveyors.
+- The large-grid lasers are unchanged, and so is how the Welding Laser welds.
+
+### Mining Laser: Clean Sweep II
+
+- Leftover cleanup now catches floating chunks that were only held on by invisible dust.
+- Thin spikes and slivers left sticking out of the hole walls get shaved off.
+- Cleanup looks further back up the pit and along the beam, so ice floating high above the hole gets removed too.
+
+See [Mining Laser](Mining-Laser.md), [Welding Laser](Welding-Laser.md) and [Salvage Laser](Salvage-Laser.md).
+
+## Ratwork Logistics: December 17, 2026 (7:53 AM)
+
 **Ratwork Logistics** was updated on the Workshop three times on December 17, 2026, most recently at 7:53 AM CST (America/Chicago). The autopilot now climbs over mountains in time, Ratwork apps work on every screen, and there are laser miner, automine battery and ground-nav fixes.
 
 This page is the short tour. Each section points at the topic page for the details.
