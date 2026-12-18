@@ -166,36 +166,40 @@ def feature_list():
         ('3x1 Airlocks & Base Automation', 'Walk-in pressurizing airlocks, smart power and night lighting presets, and food and farm reserves.'),
         ('Defense, Threat Board & Alerts', 'Live threat scoring, missile defense, subsystem targeting, EMP and jump-signature GPS alerts, and a jukebox.'),
         ('Automated Store Trading', 'Auto-buy and auto-sell through connected Store blocks with configurable rules.'),
+        ('Conveyor Cable', 'A conveyor link that reaches up to 50 m per block, with a Cable Head at the far end.'),
         ('Companion Laser Suite', 'Optional Mining, Auto-Welding, Salvage and Combat Laser turrets built to pair with Ratwork.'),
     ]
-    cw = (W - 2 * M - 20) / 2
-    ftt = F('semi', 20); fbd = F('reg', 16.5)
+    cols, rows, gap = 3, 3, 14
+    cw = (W - 2 * M - gap * (cols - 1)) / cols
+    ftt = F('semi', 18); fbd = F('reg', 15.5)
     tmp = ImageDraw.Draw(Image.new('RGB', (10, 10)))
-    inner = cw - 36 - 44
-    wrapped = [wrap(tmp, b, fbd, inner) for _, b in items]
-    rows = 4
-    rh = [max(max(len(wrapped[r * 2]), len(wrapped[r * 2 + 1])) * 23 + 58, 104) for r in range(rows)]
-    top = 128; gap = 14
+    pad = 18
+    tw = [wrap(tmp, t, ftt, cw - 2 * pad - 40) for t, _ in items]
+    bw = [wrap(tmp, b_, fbd, cw - 2 * pad) for _, b_ in items]
+    rh = []
+    for r in range(rows):
+        ks = range(r * cols, r * cols + cols)
+        rh.append(max(20 + max(len(tw[k]) for k in ks) * 24 + 10 + max(len(bw[k]) for k in ks) * 22 + 18 for _ in [0]))
+    top = 128
     h = int(top + sum(rh) + gap * (rows - 1) + 40)
     img = background(W, h)
     section_head(img, 'Full feature list', 'What You Get')
-    d = ImageDraw.Draw(img)
     y = top
     for r in range(rows):
-        for c in range(2):
-            k = r * 2 + c
-            title, _ = items[k]
-            x = M + c * (cw + 20)
+        for c in range(cols):
+            k = r * cols + c
+            x = M + c * (cw + gap)
             rrect(img, (x, y, x + cw, y + rh[r]), 8, fill=PANEL + (255,), outline=PANEL_LINE + (255,))
             d = ImageDraw.Draw(img)
-            # number chip
-            rrect(img, (x + 18, y + 18, x + 50, y + 50), 6, fill=(0x1d, 0x2a, 0x38, 255), outline=(0x33, 0x4a, 0x60, 255))
+            rrect(img, (x + pad, y + 18, x + pad + 30, y + 48), 6, fill=(0x1d, 0x2a, 0x38, 255), outline=(0x33, 0x4a, 0x60, 255))
             d = ImageDraw.Draw(img)
-            d.text((x + 34, y + 34), f'{k + 1:02d}', font=F('semi', 15), fill=CYAN, anchor='mm')
-            d.text((x + 62, y + 34), title, font=ftt, fill=TITLE, anchor='lm')
-            yy = y + 64
-            for ln in wrapped[k]:
-                d.text((x + 62, yy + 11), ln, font=fbd, fill=BODY, anchor='lm'); yy += 23
+            d.text((x + pad + 15, y + 33), f'{k + 1:02d}', font=F('semi', 14), fill=CYAN, anchor='mm')
+            ty = y + 33 - (len(tw[k]) - 1) * 12
+            for ln in tw[k]:
+                d.text((x + pad + 40, ty), ln, font=ftt, fill=TITLE, anchor='lm'); ty += 24
+            yy = y + 20 + len(tw[k]) * 24 + 10
+            for ln in bw[k]:
+                d.text((x + pad, yy + 11), ln, font=fbd, fill=BODY, anchor='lm'); yy += 22
         y += rh[r] + gap
     save_png(img, 'card_feature_list.png')
 
@@ -283,7 +287,66 @@ def links():
     d.text((W / 2, 236), 'Report bugs, share ideas, and a rating goes a long way.', font=F('reg', 16), fill=BODY, anchor='mm')
     save_png(img, 'card_links_wiki.png')
 
-# ---------- hero (only animated asset) ----------
+
+# ---------- conveyor cable (animated card) ----------
+def conveyor_cable():
+    h = 416
+    src = Image.open(os.path.join(HERE, 'arty_conveyor_cable.gif'))
+    frames_src, durs = [], []
+    try:
+        while True:
+            frames_src.append(src.convert('RGB').crop((128, 0, 352, 320)).copy()); durs.append(src.info.get('duration', 70)); src.seek(src.tell() + 1)
+    except EOFError:
+        pass
+    tag, titles = 'FEATURE 06  /  TRANSFER', ['Conveyor Cable']
+    bullets = ['Conveyor link up to 50 m per block',
+               'Cable Head at the far end pays out the cable',
+               'Moves items through the cable like a conveyor',
+               'Listed in the Ratwork Logistics G-menu tab']
+    tx, text_w = M, 356
+    ft, fb = F('bold', 31), F('reg', 18)
+    tmp = ImageDraw.Draw(Image.new('RGB', (10, 10)))
+    bl = [wrap(tmp, b_, fb, text_w - 22) for b_ in bullets]
+    text_h = 16 + 22 + 40 * len(titles) + 18 + sum(len(l) * 26 + 10 for l in bl) - 10
+    base = background(W, h)
+    d = ImageDraw.Draw(base)
+    y = (h - text_h) / 2
+    tracked(d, (tx, y + 8), tag.upper(), F('semi', 13), CYAN, track=1.8)
+    y += 38
+    for tl in titles:
+        d.text((tx, y + 20), tl, font=ft, fill=TITLE, anchor='lm'); y += 40
+    y += 2
+    d.line([(tx, y), (tx + 56, y)], fill=CYAN, width=2)
+    y += 16
+    for lines in bl:
+        cy = y + 13
+        d.ellipse([tx + 2, cy - 3, tx + 8, cy + 3], fill=CYAN)
+        for ln in lines:
+            d.text((tx + 22, y + 13), ln, font=fb, fill=BODY, anchor='lm'); y += 26
+        y += 10
+    # render frame: subtle rounded border, animation at native 480x320
+    aw, ah = frames_src[0].size
+    rx, rw = 436, W - M - 436
+    fx = int(round(rx + (rw - aw) / 2)) - 5; fy = int((h - ah) / 2) - 5
+    rrect(base, (fx, fy, fx + aw + 10, fy + ah + 10), 8, fill=(0x12, 0x18, 0x21, 255), outline=BORDER + (255,))
+    out = []
+    for fr in frames_src:
+        img = base.copy()
+        mask = Image.new('L', (aw * S, ah * S), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, aw * S - 1, ah * S - 1], radius=5 * S, fill=255)
+        img.paste(fr, (fx + 5, fy + 5), mask.resize((aw, ah), Image.LANCZOS))
+        out.append(img.convert('RGB'))
+    # shared palette from several frames, no dither
+    pick = [out[i] for i in range(0, len(out), 4)]
+    sheet = Image.new('RGB', (W, h * len(pick)))
+    for k, f in enumerate(pick): sheet.paste(f, (0, k * h))
+    pal = sheet.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    q = [f.quantize(palette=pal, dither=Image.Dither.NONE) for f in out]
+    p = os.path.join(OUT, 'feat_conveyor_cable.gif')
+    q[0].save(p, save_all=True, append_images=q[1:], duration=durs, loop=0, optimize=False, disposal=1)
+    print('feat_conveyor_cable.gif', out[0].size, len(out), os.path.getsize(p))
+
+# ---------- hero ----------
 def hero():
     h = 280
     base = background(W, h)
@@ -353,11 +416,12 @@ def main():
             [(load('hub-addl-shields.png', (0, 0, 1024, 255)), 480)])
     tiles = [Image.open(os.path.join(LAS, f + '.img')).convert('RGB') for f in
              ['3843173404', '3844958053', '3845593301', '3846195064']]
-    feature('feat_laser_suite.png', 'Feature 06  /  Companion Mods', ['Ratwork Companion', 'Laser Suite'],
+    feature('feat_laser_suite.png', 'Feature 07  /  Companion Mods', ['Ratwork Companion', 'Laser Suite'],
             ['Mining, Auto-Welding, Salvage and Combat Lasers',
              'Compact 3x3x3 small-grid and large-grid turrets',
              'Works together with Ratwork Logistics'],
             ('grid', tiles, 222))
+    conveyor_cable()
     compatibility(); with_respect(); links()
 
 if __name__ == '__main__':
