@@ -389,7 +389,7 @@ def main():
             ['Works on any vanilla or modded LCD, cockpit or console screen',
              'Seated holo HUD and handheld wristpad',
              'Look, tap, done: touch is built in'],
-            [(load('wristpad-link.png', (0, 0, 640, 322)), 470)])
+            [(load('hub-home-wide.png', (0, 0, 1024, 512)), 480)])
     feature('feat_sorting_autocraft.png', 'Feature 02  /  Cargo', ['Smart Cargo Sorting,', 'Pins & Autocraft'],
             ['Automatic category sorting',
              'Deposit All sweeps cockpit and cryo inventories',
