@@ -48,6 +48,9 @@
 - [Salvage Laser](Salvage-Laser.md)
 - [Combat Lasers](Combat-Lasers.md)
 
+**Terrafab & Data Center**
+- [Terrafab & Data Center](Terrafab-Data-Center.md)
+
 **Admin and servers**
 - [Server admin](Server-Admin.md)
 - [Chat commands](Commands.md)

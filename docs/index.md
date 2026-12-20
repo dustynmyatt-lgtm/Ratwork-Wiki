@@ -7,7 +7,7 @@ permalink: /
 
 # Ratwork Wiki
 
-The player and server-admin guide for **Ratwork Logistics** and the Ratwork laser turrets for Space Engineers. Written by me, Dust-Rat. Short pages, answer first.
+The player and server-admin guide for **Ratwork Logistics**, the Ratwork laser turrets and **Ratwork Terrafab & Data Center** for Space Engineers. Written by me, Dust-Rat. Short pages, answer first.
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
@@ -82,6 +82,9 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 - [Salvage Laser](Salvage-Laser.md)
 - [Combat Lasers](Combat-Lasers.md)
 
+**Terrafab & Data Center**
+- [Terrafab & Data Center](Terrafab-Data-Center.md)
+
 **Admin and servers**
 - [Server admin](Server-Admin.md)
 - [Chat commands](Commands.md)
@@ -94,7 +97,7 @@ The player and server-admin guide for **Ratwork Logistics** and the Ratwork lase
 
 ## Workshop links
 
-[Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) · [Mining Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3843173404) · [Welding Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3844958053) · [Salvage Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3845593301) · [Combat Lasers](https://steamcommunity.com/sharedfiles/filedetails/?id=3846195064)
+[Ratwork Logistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3831904142) · [Mining Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3843173404) · [Welding Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3844958053) · [Salvage Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=3845593301) · [Combat Lasers](https://steamcommunity.com/sharedfiles/filedetails/?id=3846195064) · [Terrafab & Data Center](https://steamcommunity.com/sharedfiles/filedetails/?id=3859356221)
 
 Screen images in this wiki are simulated previews, not in-game screenshots. Real ones will come later.
 
