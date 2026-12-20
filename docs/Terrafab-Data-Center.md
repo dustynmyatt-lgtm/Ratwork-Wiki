@@ -194,8 +194,10 @@ Tune the mod live with **/ratdc** chat commands, or edit **RatworkDataCenter.cfg
 | `/ratdc setcurrency <id> <dataPerUnit> [cartridgeDataPerUnit]` | Changes a currency's rate, and optionally its cartridge cost. |
 | `/ratdc togglecurrency <id> <on\|off>` | Enables or disables a currency. |
 | `/ratdc delcurrency <id>` | Removes a currency. |
+| `/ratdc euvvac <on\|off>` | EUV Lithography Machine requires vacuum, 5% oxygen or less (default on). |
+| `/ratdc euvh2 <on\|off>` | EUV Lithography Machine requires Hydrogen while etching (default on). |
 
-Config-only settings in RatworkDataCenter.cfg (no chat command): EUV vacuum requirement, EUV Hydrogen requirement and L/s, the farm scaling free tier (6), floor (0.50x), and the Cluster Switch bonus (+6) and power (1.5 MW).
+Config-only settings in RatworkDataCenter.cfg (no chat command): EUV Hydrogen use in L/s, the farm scaling free tier (6), floor (0.50x), and the Cluster Switch bonus (+6) and power (1.5 MW).
 
 ## See also
 
