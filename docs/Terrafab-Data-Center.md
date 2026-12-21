@@ -14,7 +14,7 @@ nav_order: 12
 
 ## Quick setup
 
-1. Build an **EUV Lithography Machine** in vacuum (space, or a room pumped down to 5% oxygen or less) and conveyor it to a working **Hydrogen tank**.
+1. Build an **EUV Lithography Machine** anywhere and conveyor it to a working **Hydrogen tank**.
 2. Conveyor a **GPU Fab** to the EUV machine so wafers flow in.
 3. Build **Server Racks** and a **Data Center Controller** on the same grid.
 4. Give Standard racks cooling: a pressurized room with working Air Vents, or an **In-Row Chiller** plus a **Water Pump**. Sealed racks cool themselves.
@@ -29,7 +29,6 @@ nav_order: 12
 Large grid, 3x2x2. Draws 12 MW while working (0.5 MW standby).
 
 - Etches **1 Ratwork EUV Wafer every 20 s** from **0.5 Silicon + 0.05 Gold + 0.05 Silver**.
-- Needs **vacuum**: 5% oxygen or less at the machine. Otherwise it shows **VACUUM FAULT** and holds production.
 - Needs **Hydrogen** from a working Hydrogen tank connected by conveyor. It uses **50 L/s while etching**. With no Hydrogen it shows **NO H2 GAS**.
 - Queue wafers from the **Ratwork EUV Wafers** blueprint class, which only this machine has.
 
@@ -194,7 +193,6 @@ Tune the mod live with **/ratdc** chat commands, or edit **RatworkDataCenter.cfg
 | `/ratdc setcurrency <id> <dataPerUnit> [cartridgeDataPerUnit]` | Changes a currency's rate, and optionally its cartridge cost. |
 | `/ratdc togglecurrency <id> <on\|off>` | Enables or disables a currency. |
 | `/ratdc delcurrency <id>` | Removes a currency. |
-| `/ratdc euvvac <on\|off>` | EUV Lithography Machine requires vacuum, 5% oxygen or less (default on). |
 | `/ratdc euvh2 <on\|off>` | EUV Lithography Machine requires Hydrogen while etching (default on). |
 
 Config-only settings in RatworkDataCenter.cfg (no chat command): EUV Hydrogen use in L/s, the farm scaling free tier (6), floor (0.50x), and the Cluster Switch bonus (+6) and power (1.5 MW).
