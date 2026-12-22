@@ -18,6 +18,7 @@ nav_order: 3
 - The pad shows the same tabs as the Hub, and all of them stay visible. `/ratwork simple` no longer hides any tabs; it just tells you that.
 - Inventory targets work here too: pick an item on INV and press **SET TARGET**. Same number pad, same display-only bar as on the Hub. See [Cargo sorting](Cargo-Sorting.md).
 - **SAVE TO LOADOUT** on the Build screen fits the pad and the holo, and asks which docked ship to save to. See [Docking, unloading and loadouts](Docking-and-Loadouts.md).
+- The wristpad screen and the seated holo screen are brighter, so they stay readable in shadow and at night with dark lighting mods such as *Space Just Got Real*.
 
 ## LINK screen
 

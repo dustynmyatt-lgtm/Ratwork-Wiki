@@ -55,6 +55,15 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - **Scan range:** the ore scan covers the widest range set on the base or on any miner, out to 5 km. It samples more finely than before, so far deposits aren't missed.
 - **Scan length:** the scan no longer stops after finding a few deposits. It keeps going until every miner has a few good deposits of its own top ore to pick from.
 - **A miner's ore list is exclusive.** If you set a miner to Gold > Magnesium, it only goes after Gold or Magnesium. Ore that isn't on its list is never picked, even if nothing on the list is close. Leave the list empty and the miner mines anything. Miner screens spell out the order, for example "Gold > Magnesium only".
+
+### AUTO DEMAND
+
+**AUTO DEMAND** is a per-miner switch, off by default. Turn it on in that miner's own settings: on the miner, open **OPS > AUTO-MINING > AUTOMINER SETTINGS** (the page is titled **THIS MINER**), or tap the miner on the base **MINERS** view. The button reads **AUTO DEMAND (mine what the base is short of): ON/OFF**.
+
+- When it's on, the miner goes after the ores your base is short of first. The shortage comes from what your assemblers have queued and your autocraft quotas, minus the ingots in stock. Raw ore already sitting in base cargo or the refineries counts as the ingots it will make, so miners don't go after ore you already have.
+- After the needed ores, the miner falls back to its own ore priority list (or mines anything, if its list is empty).
+- If nothing is short, or no deposit of a needed ore is known, it uses its normal ore priority list.
+- The miner's status says why it picked a deposit, for example `DEMAND: Cobalt (need 1.2k)`, `DEMAND: no Cobalt site · using ORE PRIORITY` or `DEMAND: nothing short · using ORE PRIORITY`. While it's on, the miner's AUTOMINE tab also shows a line like `AUTO DEMAND: ON · Cobalt 1.2k > Silicon 300`.
 - **No ore in range:** if there's no ore for a miner in range, it stays docked and writes why in its automining log.
 - **Empty deposits:** if a miner reaches a deposit and finds nothing worth digging, that deposit is blacklisted and skipped from then on. After two empty trips in a row, the miner rests for 10 minutes instead of burning fuel.
 
@@ -71,6 +80,7 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - When some shafts have the ore at or near the surface, miners start on those instead of shafts where the ore is buried under stone.
 - Miners keep enough battery for the climb straight out of the shaft plus what they're using right now, so they shouldn't run flat down in a hole. Short trips close to base get a sensible battery estimate.
 - Other ships and bases in the way make it skip that shaft. A player standing nearby doesn't stop it. If the hull is wider than the drill cut, it warns you.
+- **Deposits in old pits:** on planets, a deposit sitting in a pit that was already dug out (for example by other mining drones) gets its approach point lifted above the surrounding ground, so the miner comes in from above the pit instead of heading for a spot the autopilot treats as underground. If the pit is deeper than the miner's max dig depth, the deposit is skipped. If a miner does end up in the underground HOLD ("Target was underground"), it now skips that deposit and returns home instead of hovering until it calls MAYDAY.
 
 ## Mining with a Mining Laser
 
@@ -108,6 +118,8 @@ Asteroid mining is still a work in progress; see below.
 
 Automining on asteroids is new and **still a work in progress**, and it hasn't been tested in game yet. With no gravity, the miner picks the "top" as an open face of the ore box: one that is clear of rock and has room to hover, with the least rock above the ore. It digs straight in from that face and climbs back out the same way. Planets are unaffected.
 
+An asteroid deposit that is refused because it has no open face now says **no open face** in the deposit list, instead of "under a grid / no surface".
+
 ## On the miner itself
 
 Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
@@ -132,6 +144,9 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 
 - Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
 - **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
+- **After a reload:** a miner no longer calls a false "drills lost" MAYDAY while its blocks are still loading. The drill check waits until the block list is ready, and "drills lost" only goes out after the miner has really had no drills for 5 seconds.
+- **Antenna restore:** when a MAYDAY ends, the miner's antennas and beacons go back to their original settings. A MAYDAY name or the 20 km distress range is never saved as the "original", so it can't be restored by mistake.
+- **Stuck MAYDAY from older saves:** an antenna or beacon left showing `MAYDAY · ...` when no distress is active is cleaned up on its own. Its name goes back to the block's name, and a leftover 20 km range drops to 5 km.
 
 ## Pads and carrier homes
 

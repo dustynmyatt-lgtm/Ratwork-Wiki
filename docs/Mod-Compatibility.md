@@ -25,6 +25,8 @@ nav_order: 3
 
 Modded items show up in sorting and autocraft automatically.
 
+Energy weapons from other mods that use a virtual energy charge bigger than the weapon's own inventory (for example **Halcyon Arc Systems: Energy Weapons**) are no longer flagged as missing ammunition, and Ratwork no longer tries to stock them with ammo.
+
 Only one copy of Ratwork runs. A second copy stays idle.
 
 ## See also

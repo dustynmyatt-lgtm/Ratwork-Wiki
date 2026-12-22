@@ -18,6 +18,7 @@ nav_order: 1
 - **LOCK / UNLOCK** and **RESERVE** a pad by ship name.
 - **DUMP ALL CARGO** is on CARGO > DUMP.
 - **Carriers:** when the autopilot leaves a pad, it only releases the connector docked to the station or pad, never one holding a ship docked to the carrier. Miners docked to a carrier ride along. See [Autopilot](Autopilot.md).
+- **Platform connectors:** docking roll is fixed for connectors whose Up axis runs along the docking lane, such as the 5x1x5 Structural Platform Connector. The ship now lines up with the pad itself instead of spinning or drifting at the standoff.
 
 ## Station CARGO tab
 

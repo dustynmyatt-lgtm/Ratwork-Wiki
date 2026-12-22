@@ -7,6 +7,41 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics: December 22, 2026 (2:13 AM)
+
+**Ratwork Logistics** was updated on the Workshop on December 22, 2026, at 2:13 AM CST (America/Chicago). Automining gets an AUTO DEMAND mode and fixes for old pits and stuck MAYDAYs, Deposit All leftovers get swept out of cockpits and cryo chambers, and there are autopilot, docking, display and mod compatibility fixes.
+
+This page is the short tour. Each section points at the topic page for the details.
+
+### Automining
+
+- **AUTO DEMAND:** a per-miner switch, off by default, in the miner's **AUTOMINER SETTINGS**. When it's on, the miner goes after the ores your base's assemblers and autocraft are short of, counting raw ore you already have, and falls back to its normal ore priority when nothing is short or no matching deposit is known.
+- **Old pits on planets:** approach points are lifted above the ground around a pit that was already dug out, so miners no longer get stuck in the underground HOLD. Pits deeper than the max dig depth are skipped, and a miner that does hit an underground HOLD skips that deposit and returns home.
+- **Reload and MAYDAY:** miners no longer call a false "drills lost" MAYDAY right after a reload. Antennas go back to their original settings when a MAYDAY ends, and antennas left stuck on MAYDAY from older saves clean themselves up.
+- **Asteroids:** a deposit refused for having no open face now says "no open face" instead of "under a grid / no surface".
+
+See [Automining](Automining.md).
+
+### Cargo sorting
+
+- **Sweep cockpits & cryo:** on by default. While sorting is on, Deposit All (Alt + MMB) leftovers in cockpits, cryo chambers and other ship controllers are moved into cargo. Tag a seat [Manual] to keep items in it.
+
+See [Cargo sorting](Cargo-Sorting.md).
+
+### Autopilot and docking
+
+- **Fast descents:** after a fast FREE-FALL, the autopilot keeps braking with full lift until the descent is slow enough for travel, and uses its real spare upward thrust when climbing over terrain while sinking.
+- **Platform connectors:** fixed the docking roll for connectors whose Up axis runs along the docking lane, such as the 5x1x5 Structural Platform Connector.
+
+See [Autopilot basics](Autopilot.md) and [Docking, unloading and loadouts](Docking-and-Loadouts.md).
+
+### Displays and mod compatibility
+
+- **Wristpad and holo screens:** brighter, so they stay readable in shadow and at night with dark lighting mods such as *Space Just Got Real*.
+- **Energy weapon mods:** weapons that use a virtual energy charge bigger than their own inventory (for example *Halcyon Arc Systems: Energy Weapons*) are no longer flagged as missing ammo.
+
+See [Wristpad and cockpit holo HUD](Wristpad-and-Holo-HUD.md) and [Mod compatibility](Mod-Compatibility.md).
+
 ## Laser updates: December 17, 2026 (2:14 PM)
 
 **Ratwork Mining Laser**, **Ratwork Salvage Laser** and **Ratwork Welding Laser** were updated on the Workshop on December 17, 2026, between 2:14 and 2:15 PM CST (America/Chicago).

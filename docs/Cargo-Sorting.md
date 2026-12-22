@@ -34,6 +34,14 @@ Your own choices, Locked and pins always win.
 - **Auto-add storage** (on while sorting) grabs one free, untagged, connected box when a category hits 95%. Undo gives it back.
 - Otherwise items overflow into untagged cargo.
 
+## Cockpits and cryo chambers
+
+**Sweep cockpits & cryo** is on by default. While **Sorting** is on, leftovers from **Deposit All** (Alt + MMB) that end up in cockpits, cryo chambers and other ship controllers are moved into your cargo containers on the next sort.
+
+To keep items in a seat, tag it **[Manual]**, lock it, or give it KEEP HERE pins. Special-purpose inventories such as reactors, gas generators and weapons are never swept, and neither are seats on a docked ship.
+
+The switch is in the Core's terminal settings, next to **Auto-add storage**, and on Hub **SYS > TUNE**.
+
 ## Watching it
 
 CARGO > INV (or an Inventory LCD) shows totals, fill bars, item lists and an "out in Xh Ym" forecast once it has a few minutes of history.

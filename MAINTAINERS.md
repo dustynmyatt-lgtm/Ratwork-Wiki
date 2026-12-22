@@ -2,13 +2,13 @@
 
 Player pages describe what is **on the Steam Workshop**, not test builds. When a new version is uploaded, diff its Workshop changelog against the table below and update only the pages it touches.
 
-## Baseline used for this draft (Logistics: Dec 17 2026, 7:53 AM CT; Mining, Welding and Salvage Lasers: Dec 17 2026, 2:14-2:15 PM CT)
+## Baseline used for this draft (Logistics: Dec 22 2026, 2:13 AM CT; Mining, Welding and Salvage Lasers: Dec 17 2026, 2:14-2:15 PM CT)
 
 Steam published-file metadata has no separate version string for these uploads. Cite the Workshop change-notes title and the upload time (America/Chicago). Do not put internal build IDs on player pages.
 
 | Mod | Workshop ID | Version / last upload this wiki matches |
 |---|---|---|
-| Ratwork Logistics | 3831904142 | Workshop update of Dec 17, 2026, 7:53 AM CT — ground nav on short trips, automine terrain climb off near the dig site and base (after the Dec 17, 7:02 AM CT upload: autopilot climbs over mountains, touch on any screen, inventory CRAFT STATUS legend; and the Dec 17, 7:28 AM CT upload: laser miner pause fix, automine battery reserve, shallow ore first, safe radius, connector tip). Previous baseline: Dec 16, 2026, 4:41 PM CT |
+| Ratwork Logistics | 3831904142 | Workshop update of Dec 22, 2026, 2:13 AM CT — AUTO DEMAND automine mode, Sweep cockpits & cryo, pit / MAYDAY / asteroid status fixes, wristpad and holo brightness, energy weapon ammo compat, fast descent braking, platform connector roll (previous baseline: Dec 17, 2026, 7:53 AM CT — ground nav on short trips, automine terrain climb off near the dig site and base (after the Dec 17, 7:02 AM CT upload: autopilot climbs over mountains, touch on any screen, inventory CRAFT STATUS legend; and the Dec 17, 7:28 AM CT upload: laser miner pause fix, automine battery reserve, shallow ore first, safe radius, connector tip). Previous baseline: Dec 16, 2026, 4:41 PM CT |
 | Ratwork Mining Laser | 3843173404 | Workshop update of Dec 17, 2026, 2:14 PM CT — "Clean Sweep II + Compact Small-Grid Model" (previous baseline: Dec 16, 2026, 7:02 AM CT — Clean Up Leftovers, Ore Priority Fix) |
 | Ratwork Welding Laser | 3844958053 | Workshop update of Dec 17, 2026, 2:15 PM CT — "Compact Small-Grid Model" (previous upload: Dec 2, 2026, 7:21 PM CT — "Fix: joining players could lose a whole ship"; nothing in between) |
 | Ratwork Salvage Laser | 3845593301 | Workshop update of Dec 17, 2026, 2:14 PM CT — "Compact Small-Grid Model" (previous upload: Dec 2, 2026, 7:21 PM CT, change notes published blank, same joining-player / Drain All load fix as Welding; nothing in between) |
