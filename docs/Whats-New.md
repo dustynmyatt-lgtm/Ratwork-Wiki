@@ -7,6 +7,69 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.0.1: December 27, 2026 (7:57 AM)
+
+**Ratwork Logistics 3.0.1** was updated on the Workshop on December 27, 2026, at 7:57 AM CST (America/Chicago). It fixes multiplayer client crashes on large bases, adds a per-player language choice with 7 languages, and brings production upgrades and a few fixes.
+
+### Multiplayer crash fix
+
+- **Large bases in multiplayer:** Core settings, ledger and workplace data moved out of per-block storage into world storage, so large stations no longer corrupt multi-part grid streams when players load or approach them. Existing worlds migrate automatically on load.
+
+### Languages (per player)
+
+- **7 languages:** English, Español, Deutsch, Русский, Français, Português (Brasil) and Türkçe.
+- **Per-player setting:** pick your language on the Setup screen, at the top of **HOME > SETTINGS**, or under **SYS > TUNE**. It saves on your own PC, so it only changes your screens and follows you across ships and servers. Nobody else's language changes.
+- **Coverage:** the Control Hub, standalone LCD apps, wristpad, Options/Settings, alerts, menus, scroll lists, and ore, ingot and component names.
+
+See [Touch screens and LCDs](Screens-and-LCDs.md#language).
+
+### Production
+
+- **Refinery ORE / INGOTS tab:** a new tab on the Ores & Refining screen lists every ore with its amount and the matching ingot total on the same line. Tap an ore for details and its refinery controls.
+- **Assembler QUEUE DEPTH:** choose how many autocraft batches Ratwork keeps queued on one assembler, from 1 to 4 (default 2), so the next batch is ready before the current one finishes.
+
+See [Refineries](Refineries.md#ore--ingots-tab) and [Autocraft](Autocraft.md#batch-size-and-dials).
+
+### Fixes
+
+- **WeaponCore energy weapons:** fixed energy weapon handling on the defense and weapons screens.
+- **Space LOOP cargo drones:** fixed cargo drone cycling on a LOOP in space.
+- **Long power-pylon chains:** fixed power tracking across long chains of power pylons.
+
+### Screens
+
+- **Bigger Setup screens:** the Setup wizard text, buttons and language picker tiles and flags are larger and easier to read on LCDs.
+- **OS Version strip:** wristpad and LCD headers now show **OS Version: 3.0.1**.
+
+## Laser updates: December 27, 2026 (12:19 to 12:25 AM)
+
+**Ratwork Salvage Laser** (12:19 AM), **Ratwork Welding Laser** (12:22 AM) and **Ratwork Mining Laser** (12:25 AM) were updated on the Workshop early on December 27, 2026 (CST, America/Chicago). After updating, reload the world, or restart the game if a reload doesn't pick it up.
+
+### Mining Laser: stronger voxel cleanup
+
+- Angled beams no longer silently skip cleanup higher up the pit. Each pass scans its own centered section along the beam.
+- Cleanup reaches twice as far back up the beam (24 m to 48 m), so deeper craters stay clear of floating rock and ice.
+- The floating-chunk size limit is doubled, and thin 2-block-thick fins and rock bridges get cleaned up too. Solid crater walls and flat ground are still left alone.
+- After the beam stops, the laser runs a short multi-section sweep back up the hole instead of a single pass.
+- **Clean up leftovers**, **Filter Stone**, **CLEAR** mode and ore collection work as before.
+
+### Welding Laser: better overlapping coverage
+
+- Overlapping Welding Lasers no longer waste their scan limit on blocks another laser already claimed, or on blocks that are skipped, blocked, being hand-ground or held by a Salvage Laser. Extra lasers no longer sit idle when their zones overlap.
+- Each laser starts scanning a grid from its own offset instead of all starting in the same corner.
+- Overlapping lasers spread out across different parts of a ship or projection instead of bunching up on the same spot, while still following block priority, and they team up once only one area is left.
+- A single laser behaves the same as before.
+
+### Salvage Laser: auto-disassemble and zero-push salvaging
+
+- **Auto-Disassemble Salvage** (new terminal switch, off by default): components the laser salvages are queued for disassembly in a conveyor-connected assembler, so they break back down into raw ingots.
+- **Disasm Filter Mode**: Blacklist (default) melts everything except the listed parts; Whitelist melts only the listed parts. The **Disasm Component Filter** list shows **[MELT]** or **[KEEP]** for each part, with toggle and clear buttons.
+- You can also edit it in the laser's Custom Data under an `[AutoDisassemble]` section. It stays in sync with the terminal and works in multiplayer.
+- It uses a conveyor-connected assembler that is already in Disassembly mode first, or switches an idle assembler with an empty queue and nothing producing. Busy, queued and cooperative assemblers are never touched.
+- **Zero-push salvaging:** free-floating and undocked grids are salvaged with no push force, so loose wrecks stop bouncing or spinning away while being cut. Static grids and anchored stations work as before, and the shield, safe-zone, line-of-sight, player keep-out and Welding Laser truce rules are unchanged.
+
+See [Mining Laser](Mining-Laser.md), [Welding Laser](Welding-Laser.md) and [Salvage Laser](Salvage-Laser.md).
+
 ## Ratwork Logistics: December 22, 2026 (2:13 AM)
 
 **Ratwork Logistics** was updated on the Workshop on December 22, 2026, at 2:13 AM CST (America/Chicago). Automining gets an AUTO DEMAND mode and fixes for old pits and stuck MAYDAYs, Deposit All leftovers get swept out of cockpits and cryo chambers, and there are autopilot, docking, display and mod compatibility fixes.

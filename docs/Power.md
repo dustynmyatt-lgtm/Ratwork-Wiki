@@ -16,6 +16,8 @@ nav_order: 1
 
 - **Linked power (Pipelines)**, off by default: if you use Pipelines And Powerlines, grids linked by a Dataline count in POWER (generation, load, batteries). Grids on a Powerline show their battery charge as shared. Grids with their own Ratwork Core are skipped. Sorting and autocraft stay on this construct. It's a Core terminal checkbox, **Linked power (Pipelines)**.
 
+- **Long pylon chains**: power tracking follows long chains of power pylons.
+
 ## Night mode
 
 Night mode is a power mix, not a clock. It's off by default. When solar can't carry the load, it covers the shortfall in order: wind first, then hydrogen engines, then reactors, with batteries helping out. It steps back down when solar comes back.

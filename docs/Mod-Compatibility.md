@@ -16,7 +16,7 @@ nav_order: 3
 | **Nerd's Shield Framework** packs | DEF > ADDL SHIELDS. |
 | **Nanobot Build and Repair** | PROD > BaR page, can feed autocraft. |
 | **Nanobot Drill and Fill** | PROD > DnF page. |
-| **WeaponCore** | On/off only. |
+| **WeaponCore** | On/off only. Energy weapons are handled correctly on the defense and weapons screens (fixed in 3.0.1). |
 | **Grabby Hands** | Pad/holo keys move to ( ' ) and ( \ ). |
 | **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. The Logistics turret line-of-sight toggle does not apply to Combat Lasers. |
 | **VCZ Elevator Remastered** | Ratwork leaves those elevator doors alone so they don't crash the server. Auto doors still work on the game's own doors. |

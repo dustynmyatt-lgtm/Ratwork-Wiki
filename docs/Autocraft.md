@@ -24,6 +24,7 @@ nav_order: 2
 
 - Per item: **AUTO / ALL / NEVER / MAX N**.
 - **STOCK %** scales every target. **BATCH %** scales batch sizes. Both default to 100%.
+- **QUEUE DEPTH** (1 to 4, default 2) is how many autocraft batches Ratwork keeps queued on one assembler. At 2 or more, the next batch is already waiting when the current one finishes, so the assembler doesn't sit idle in between. At 1, each assembler gets one batch at a time. Batches are spread across assemblers first, then filled up to the depth. It's on the autocraft settings page and as **Autocraft queue depth** in **SYS > TUNE**. Your own queue is still never touched.
 
 ![Autocraft settings dials](images/autocraft-settings.png)
 

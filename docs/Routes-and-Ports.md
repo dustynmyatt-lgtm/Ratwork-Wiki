@@ -28,7 +28,7 @@ nav_order: 2
 
 ## LOOP
 
-Repeats the route with a dock wait and a start timer. Pair it with loadouts and gas delivery for hands-off supply runs.
+Repeats the route with a dock wait and a start timer. Pair it with loadouts and gas delivery for hands-off supply runs. Cargo drones on a LOOP in space cycle correctly (fixed in 3.0.1).
 
 ## Route presets
 

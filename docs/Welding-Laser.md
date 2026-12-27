@@ -24,6 +24,16 @@ Place it, connect to cargo, give it power. Parts must be in cargo you own or sha
 - Never touches neutral or enemy blocks, other players' projections, or no-weld safe zones.
 - Several turrets share the work.
 
+## Overlapping lasers
+
+When several Welding Lasers cover the same area:
+
+- A laser doesn't waste its scan limit on blocks another laser already claimed, or on blocks that are skipped, blocked, being hand-ground or held by a Salvage Laser, so extra lasers don't sit idle when their zones overlap.
+- Each laser starts scanning a grid from its own offset instead of all starting in the same corner.
+- They spread out across different parts of a ship or projection instead of bunching up on the same spot, while still following block priority, and team up once only one area is left.
+
+A single laser works the same as before.
+
 ## Settings
 
 Autonomous, Projections, Repair (all on by default), Weld docked ships (off), Range 5–300 m, Weld speed 0.25x–4x, Component reserve, Skip and Reset.

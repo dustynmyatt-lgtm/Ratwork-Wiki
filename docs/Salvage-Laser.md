@@ -18,6 +18,7 @@ nav_order: 3
 - Your own grids **only** if you put `SALVAGE` in the grid name.
 - Empties containers before cutting and picks up loose parts nearby.
 - Won't grind a block someone's sitting in or standing next to.
+- Free-floating and undocked grids are salvaged with no push force, so loose wrecks don't bounce or spin away while being cut. Static grids and anchored stations work as before.
 
 ## Small-grid model
 
@@ -30,6 +31,15 @@ SCANNING, SALVAGING, LOOTING, FULL, NO POWER, BLOCKED, NO TARGETS. A piece it ca
 ## Settings (K menu)
 
 Autonomous salvage, Salvage enemy grids, Salvage neutral grids, Range 5–300 m, Sound.
+
+## Auto-disassemble salvage
+
+**Auto-Disassemble Salvage** is off by default. Turn it on and components the laser salvages are queued for disassembly in a conveyor-connected assembler, so they break back down into raw ingots.
+
+- **Disasm Filter Mode**: **Blacklist** (default) melts everything except the listed parts. **Whitelist** melts only the listed parts.
+- The **Disasm Component Filter** list shows **[MELT]** or **[KEEP]** for each part, with toggle and clear buttons.
+- You can also edit it in the laser's Custom Data under an `[AutoDisassemble]` section. It stays in sync with the terminal and works in multiplayer.
+- It uses a conveyor-connected assembler that is already in Disassembly mode first, or switches an idle assembler with an empty queue and nothing producing. Busy, queued and cooperative assemblers are never touched.
 
 ## Power
 

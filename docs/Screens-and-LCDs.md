@@ -9,6 +9,15 @@ nav_order: 2
 
 **Short version:** Rat Tap is built in, so there's nothing extra to subscribe to. On a placed LCD, your crosshair is the pointer. Look at a button, click. Scroll lists with the wheel or by dragging.
 
+## Language
+
+Ratwork screens can be shown in 7 languages: English, Español, Deutsch, Русский, Français, Português (Brasil) and Türkçe.
+
+- Pick your language on the Setup screen, at the top of **HOME > SETTINGS** (the **LANGUAGE** picker), or with **Language** in **SYS > TUNE**.
+- The choice is saved on your own PC, not on the Core, so it only changes your screens. It follows you across ships and servers, and other players keep their own language.
+- It covers the Control Hub, standalone LCD apps, the wristpad, Options/Settings, alerts, menus, scroll lists, and ore, ingot and component names.
+- The Setup screens, their buttons and the language picker tiles and flags are sized to be easy to read on LCDs.
+
 ## Rat Tap
 
 From 3.0.0, Ratwork uses its own touch engine, called **Rat Tap**. It does the aiming and clicking itself. Every LCD, Core, wristpad and holo works out of the box.

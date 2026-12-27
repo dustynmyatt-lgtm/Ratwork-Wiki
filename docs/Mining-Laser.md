@@ -37,6 +37,10 @@ While cutting, the laser looks around its cut for loose chunks of rock left hang
 - It also catches floating chunks that were only held on by invisible dust, so those get cleaned up too.
 - Thin spikes and slivers left sticking out of the hole walls get shaved off.
 - It looks further back up the pit and along the beam, so ice floating high above the hole gets removed too.
+- Cleanup reaches 48 m back up the beam (it was 24 m), so deeper craters stay clear of floating rock and ice.
+- Angled beams no longer skip cleanup higher up the pit. Each pass scans its own centered section along the beam.
+- Bigger floating chunks get cleaned up (the size limit is doubled), and so do thin 2-block-thick fins and rock bridges. Solid crater walls and flat ground are still left alone.
+- After the beam stops, the laser runs a short multi-section sweep back up the hole instead of a single pass.
 - Pieces still attached to the ground or asteroid are left alone.
 - **Filter Stone** still works on cleaned-up bits, and **CLEAR** mode clears them without collecting.
 - Turn it off with the **Clean up leftovers** switch in the terminal.

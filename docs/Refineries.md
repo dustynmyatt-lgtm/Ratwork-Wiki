@@ -13,6 +13,10 @@ nav_order: 1
 
 *Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
 
+## ORE / INGOTS tab
+
+The Ores & Refining screen (Hub **PROD** or an Ores LCD) has the tabs **OVERVIEW**, **ORE / INGOTS**, **REFINERIES**, **PRIORITY** and **CONTROL**. **ORE / INGOTS** lists every ore in storage with its amount and, on the same line, how much of the matching ingot you have (Stone shows gravel). Ice and ores with no matching ingot show only the ore amount. On a wide screen the list uses two columns. Tap an ore to see its total, refinery priority and which refineries are processing it, with **REFINE FIRST**, **MOVE TO TOP** and **REFINING ON / SKIPPED**.
+
 ## Ore priority
 
 - An ordered on/off list. Top goes first.
