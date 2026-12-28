@@ -85,7 +85,7 @@ Restart the server so it loads the new Workshop version.
 
 ## Still stuck?
 
-Come find me on Discord (link on the Workshop page) with what you did and what the screen said.
+Come find me on [Discord](https://discord.gg/DkSFFa6ge) with what you did and what the screen said.
 
 ## See also
 
