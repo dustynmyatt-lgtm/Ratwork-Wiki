@@ -47,6 +47,7 @@
 - [Welding Laser](Welding-Laser.md)
 - [Salvage Laser](Salvage-Laser.md)
 - [Combat Lasers](Combat-Lasers.md)
+- [Focus Lens](Focus-Lens.md)
 
 **Terrafab & Data Center**
 - [Terrafab & Data Center](Terrafab-Data-Center.md)

@@ -12,3 +12,4 @@ has_toc: false
 - [Welding Laser](Welding-Laser.md)
 - [Salvage Laser](Salvage-Laser.md)
 - [Combat Lasers](Combat-Lasers.md)
+- [Focus Lens](Focus-Lens.md) (optional, shared by the Mining, Salvage and Welding Lasers)

@@ -53,9 +53,78 @@ Rock between the turret and a block stops it. Connect it to cargo, it pauses wit
 
 If you joined someone else's world and a ship with a conveyor sorter set to **Drain All** was just gone, that was a setup bug on the laser's end: it added its terminal rows too early for joining players, and the game couldn't finish its own sorter controls. That's fixed. The laser itself works exactly the same. Do a full Space Engineers restart after updating.
 
+## Laser tiers
+
+### Turning tiers on
+
+- Tiers are **off by default**. With tiers off, the build menu and the lasers work as before.
+- Admins turn them on with **/salvagelaser tiers on**, then **reload the world**. Turn them off again with /salvagelaser tiers off, then reload.
+- With tiers on, the Basic, Standard and Advanced lasers replace the original lasers in the build menu. Originals you already placed keep working with their original stats.
+- Tier icons have colored borders (red for Basic, blue for Standard, violet for Advanced), and the tiers are grouped in order in the build menu.
+
+### Progression unlocks
+
+- This only matters in worlds with **progression on**.
+- Basic is available from the start. Building a Basic unlocks Standard, and building a Standard unlocks Advanced.
+- You have to **finish the block by hand** for the unlock to count. A block finished by a welder or a Welding Laser doesn't unlock the next tier.
+- Large and small grid unlock separately. The progression tree shows the large-grid chain.
+
+### Tier stats
+
+| | Original | Basic | Standard | Advanced |
+|---|---|---|---|---|
+| Max range, large | 300 m | 240 m | 300 m | 420 m |
+| Max range, small | 300 m | about 214 m | 300 m | about 386 m |
+| Grind speed | 100% | 50% | 100% | 140% |
+| Power | 100% | 1/3 | 100% | 5/3 |
+| Recipe cost | 100% | 60% | 100% | 150% |
+| Beam color | Red | Red | Blue | Violet |
+
+The original Salvage Laser draws 0.5 MW idle and 12 MW salvaging (large), or 0.1 MW idle and 2.5 MW salvaging (small). So Basic draws a third of that, and Advanced about 1.67 times. 
+
+The tier ranges above are before the range multiplier. A range multiplier scales every tier.
+
+Recipe cost, large grid (small grid in brackets):
+
+| Component | Original / Standard | Basic | Advanced |
+|---|---|---|---|
+| Steel Plate | 100 (25) | 60 (15) | 150 (37) |
+| Construction Component | 40 (15) | 24 (9) | 60 (22) |
+| Metal Grid | 30 (8) | 18 (5) | 45 (12) |
+| Large Steel Tube | 16 (3) | 10 (2) | 24 (4) |
+| Small Steel Tube | – (10) | – (6) | – (15) |
+| Motor | 24 (8) | 14 (5) | 36 (12) |
+| Computer | 40 (15) | 24 (9) | 60 (22) |
+| Superconductor | 30 (8) | 18 (5) | 45 (12) |
+| Power Cell | 20 (6) | 12 (4) | 30 (9) |
+| Detector | 4 (1) | 2 (1) | 6 (2) |
+
+## Salvage storage containers
+
+- The **Salvage storage containers** list in the terminal lets you pick which containers this laser sends salvaged items to.
+- If you don't pick any, items go to any connected cargo, same as before.
+
+## Idle sweep
+
+Lasers slowly look around while they have no target, like vanilla turrets. It's visual only and **on by default**. Turn it off with the **Idle sweep** switch in the terminal.
+
+## Range slider and range multiplier
+
+- The **Range** slider in the terminal sets how far this laser reaches.
+- Admins can scale the range of every Salvage Laser with **/salvagelaser range <x>**, from 0.1 to 5 (1 = normal). It applies right away. /salvagelaser range shows the current value.
+
+## Focus Lens
+
+The optional [Focus Lens](Focus-Lens.md) is shared by the Mining, Salvage and Welding Lasers and is off by default. When it's on, this laser uses lenses while it grinds. See [Focus Lens](Focus-Lens.md) for commands and rates.
+
+## New look
+
+Updated models with animated cooling vents and longer barrels.
+
 ## See also
 
 - [Welding Laser](Welding-Laser.md)
 - [Mining Laser](Mining-Laser.md)
+- [Focus Lens](Focus-Lens.md)
 
 [← Back to Home](index.md)
