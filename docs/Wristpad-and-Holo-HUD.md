@@ -45,7 +45,7 @@ It uses the ship's own Core, never a docked station's. The seated holo **ROUTE**
 
 ## Pointer
 
-On the wristpad and the seated holo, you get an arrow the same size as the normal game cursor. The tip is the click point. Placed LCDs just use your crosshair.
+On the wristpad and the seated holo, you get an arrow the same size as the normal game cursor. It is dark orange with a dark outline, so it's easy to see on every theme. The tip is the click point. Placed LCDs just use your crosshair.
 
 If the tip ever looks off on your setup, aim at a screen and type `/ratwork cursor calibrate`. Put the arrow tip on the yellow dot and click. ESC or the same command cancels. `/ratwork cursor up`, `down`, `left` and `right` nudge it in small steps. `/ratwork cursor reset` restores the built-in default. The offset is only visual — clicks still use the real aim point — and it's saved on this computer.
 

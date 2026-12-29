@@ -68,7 +68,7 @@ If you joined someone else's world and a ship with a conveyor sorter set to **Dr
 - This only matters in worlds with **progression on**.
 - Basic is available from the start. Building a Basic unlocks Standard, and building a Standard unlocks Advanced.
 - You have to **finish the block by hand** for the unlock to count. A block finished by a welder or a Welding Laser doesn't unlock the next tier.
-- Large and small grid unlock separately. The progression tree shows the large-grid chain.
+- Building either the large or small laser of a tier unlocks the next tier for both sizes. The progression tree shows the large-grid chain.
 
 ### Tier stats
 
@@ -103,7 +103,9 @@ Recipe cost, large grid (small grid in brackets):
 ## Component source containers
 
 - The **Component source containers** list in the terminal lets you pick which containers this laser pulls building components from.
-- If you don't pick any, it pulls from any connected cargo, same as before.
+- If you don't pick any, it pulls from any working inventory it can reach by conveyor, including cargo containers, assembler outputs and Build and Repair systems.
+- If a component is missing, the "waiting for parts" text lists the missing components. It doesn't name containers the laser can't reach.
+- If a Welding Laser shows as not connected to conveyors after the afternoon update of December 29, 2026, grind it down and place it again.
 
 ## Idle sweep
 

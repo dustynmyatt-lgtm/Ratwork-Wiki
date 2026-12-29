@@ -108,7 +108,7 @@ A drill miner stays clear of the ground until it starts boring.
 
 ## Mining with a Mining Laser
 
-A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging. Laser-only ships (no drills) are recognized as miners, so the Auto Mining menu, the **AUTOMINE** button, the wristpad and the Hub all work with them.
+A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging. Laser-only ships (no drills) are recognized as miners, so the Auto Mining menu, the **AUTOMINE** button, the wristpad and the Hub all work with them. AutoMine recognizes all Basic, Standard and Advanced Mining Lasers, on both large and small grids, as well as the Giant Ratwork Mining Laser.
 
 **Getting there and hovering**
 
@@ -144,6 +144,19 @@ Automining on asteroids is new and **still a work in progress**, and it hasn't b
 
 An asteroid deposit that is refused because it has no open face now says **no open face** in the deposit list, instead of "under a grid / no surface".
 
+Flying to and around an asteroid in space:
+
+- Miners flying to an asteroid deposit come in through an approach point further out from the rock, then head straight in, so they don't skim sideways across the surface.
+- Path planning checks the actual shape of the asteroid being mined instead of its whole bounding box, which cuts down false **NO WAY** results.
+- If a deposit is on the far side of an asteroid, the miner can plan a route around the rock to reach it.
+- Miners starting close to rock can plan a way out instead of getting stuck.
+- Near the deposit, miners scan a wider area for ridges and overhangs, steer away from nearby rock and slow down as they get closer.
+- These changes only apply to AutoMine in space. Planet mining and normal autopilot flight are unchanged.
+
+## Drill check
+
+Ships with most of their drills on the side, top or back, plus a few on the front or bottom, are recognized correctly and no longer report "no working drills".
+
 ## On the miner itself
 
 Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
@@ -152,7 +165,7 @@ Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad
 
 Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. The **BASE** view holds defaults for new miners.
 
-The - and + buttons work on every Auto Mining setting, including **Laser: Filter Stone** and **LIFT MARGIN**. "Dump stone when too heavy" has been removed: auto mining never throws anything out, it just heads home when it's full.
+The - and + buttons work on every Auto Mining setting, including **Laser: Filter Stone** and **LIFT MARGIN**. **DIG FACE** on the miner's own **MINE** tab shows the miner's saved setting, and **LIFT MARGIN** and **LASER: FILTER STONE** opened from the base Hub show that miner's saved settings rather than the defaults. "Dump stone when too heavy" has been removed: auto mining never throws anything out, it just heads home when it's full.
 
 ## Zones
 
@@ -170,6 +183,7 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 - Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
 - If a dig scan finds none of the target ore, the log says which ore the miner looked for and what it found instead. Check the miner's ore list if it was looking for the wrong ore.
 - **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
+- **Blocked deposits after a reload:** blocked deposits keep their mining progress after a world reload.
 - **After a reload:** a miner no longer calls a false "drills lost" MAYDAY while its blocks are still loading. The drill check waits until the block list is ready, and "drills lost" only goes out after the miner has really had no drills for 5 seconds.
 - **Antenna restore:** when a MAYDAY ends, the miner's antennas and beacons go back to their original settings. A MAYDAY name or the 20 km distress range is never saved as the "original", so it can't be restored by mistake.
 - **Stuck MAYDAY from older saves:** an antenna or beacon left showing `MAYDAY · ...` when no distress is active is cleaned up on its own. Its name goes back to the block's name, and a leftover 20 km range drops to 5 km.

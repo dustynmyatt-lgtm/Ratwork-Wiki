@@ -70,7 +70,9 @@ Miners that dig on their own are covered in [Automining](Automining.md). While a
 
 ## HOLD
 
-HOLD always shows a reason. Fix it and press CONTINUE. Overrides can waive DAMAGE, PLAYER IN PATH, TRIP FUEL or POWER holds. Hard collision and terrain checks stay on.
+HOLD always shows a reason. Fix it and press CONTINUE.
+
+A ship in space that takes a long time to turn toward its heading shows **turning to heading** and writes the reason to the AP log. If the turn makes no progress for 60 seconds, the autopilot holds instead of waiting forever. Check the gyros and press **CONTINUE** to retry. Overrides can waive DAMAGE, PLAYER IN PATH, TRIP FUEL or POWER holds. Hard collision and terrain checks stay on.
 
 Your own fleet does not count as occupying a stop. Formed wingmen, ships you've docked or carried, and your own grid are ignored. A different grid still holds the ship. You'll see **HOLDING: stop occupied by &lt;grid&gt;** on HOME, the FLEET board, the Fleet LCD and as an alert, where that line used to say only FLYING.
 

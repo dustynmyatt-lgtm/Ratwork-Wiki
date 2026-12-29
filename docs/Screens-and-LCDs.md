@@ -33,7 +33,7 @@ From 3.0.0, Ratwork uses its own touch engine, called **Rat Tap**. It does the a
 
 On a placed LCD, your normal crosshair is the pointer. Nothing extra is drawn on the screen.
 
-The wristpad and seated holo HUD use an arrow the same size as the game cursor. The tip is the click point. If it looks off, calibrate it — see [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md). The old `/ratwork pointer` modes are gone.
+The wristpad and seated holo HUD use a dark orange arrow with a dark outline, the same size as the game cursor. The tip is the click point. If it looks off, calibrate it — see [Wristpad and holo HUD](Wristpad-and-Holo-HUD.md). The old `/ratwork pointer` modes are gone.
 
 ## Hover tips
 

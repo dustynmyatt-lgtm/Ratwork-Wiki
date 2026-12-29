@@ -131,6 +131,7 @@ Recipe cost, large grid (small grid in brackets):
 ## Ore storage containers
 
 - The **Ore storage containers** list in the terminal lets you pick which containers this laser sends ore to.
+- The list shows only cargo containers that have a conveyor connection to the Mining Laser.
 - If you don't pick any, ore goes to any connected cargo, same as before.
 - If the chosen containers are full, the laser stops cutting and shows **DESIGNATED CARGO FULL**. It carries on when one of them has room again.
 - The Giant Mining Laser has the same list.
@@ -162,7 +163,7 @@ The optional [Focus Lens](Focus-Lens.md) is shared by the Mining, Salvage and We
 
 ## New look
 
-Updated models with animated cooling vents and longer barrels. The swivel and head of the Mining Laser now have collision, so players and ships no longer pass through them.
+Updated models with animated cooling vents and longer barrels. The swivel and the main body of the head have collision, so players and ships no longer pass through them. This collision is a fixed shell that is part of the block itself, so it can't push the ship the laser is mounted on. The shell doesn't turn with the head, and the outer barrel has no collision. The laser's line of sight is no longer blocked by its own body, though other blocks and neighbouring lasers in the way still block it. These changes apply to every Mining Laser, including the Basic, Standard and Advanced tiers and the Giant Mining Laser.
 
 ## See also
 

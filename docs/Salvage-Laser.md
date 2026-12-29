@@ -18,7 +18,16 @@ nav_order: 3
 - Your own grids **only** if you put `SALVAGE` in the grid name.
 - Empties containers before cutting and picks up loose parts nearby.
 - Won't grind a block someone's sitting in or standing next to.
+- Enemy, neutral or ownerless ships that still have a working weapon are not ground. See [Armed ships](#armed-ships).
 - Free-floating and undocked grids are salvaged with no push force, so loose wrecks don't bounce or spin away while being cut. Static grids and anchored stations work as before.
+
+## Armed ships
+
+- Salvage Lasers no longer grind enemy, neutral or ownerless ships that still have a working weapon. A weapon counts as working when it is built, switched on and powered.
+- Ships joined by rotors, pistons or hinges count together, so a working weapon on any of them protects the whole ship.
+- Once a ship's weapons are destroyed, switched off or unpowered, it can be salvaged again.
+- Ships with **SALVAGE** in their name are still salvaged, even with working weapons.
+- This is **on by default**. Admins can turn it off with **/rsl armed off**. **/rsl status** shows the current setting.
 
 ## Small-grid model
 
@@ -102,7 +111,10 @@ Recipe cost, large grid (small grid in brackets):
 ## Salvage storage containers
 
 - The **Salvage storage containers** list in the terminal lets you pick which containers this laser sends salvaged items to.
+- The list shows only cargo containers with a conveyor connection to the laser, including ones on rotor, piston and hinge subgrids.
+- Salvaged components go only into cargo containers connected to the laser by conveyor.
 - If you don't pick any, items go to any connected cargo, same as before.
+- If no connected container can be reached, the laser reports **no connected storage**.
 
 ## Idle sweep
 

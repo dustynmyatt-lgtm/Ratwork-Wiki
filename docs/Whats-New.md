@@ -7,6 +7,76 @@ nav_order: 0
 
 # What's new
 
+## Laser updates: December 29, 2026 (5:23 to 5:24 PM)
+
+**Ratwork Mining Laser** and **Ratwork Auto-Welding Laser** (5:23 PM) and **Ratwork Salvage Laser** (5:24 PM) were updated on the Workshop on December 29, 2026 (CST, America/Chicago). Earlier that afternoon, the Mining Laser also got a drift fix and a fixed head collision shell (3:23 PM).
+
+### Mining Laser
+- **Ore storage containers:** the list in the terminal now shows only cargo containers that have a conveyor connection to the Mining Laser.
+- **Drifting ships:** fixed ships with a Mining Laser drifting on their own or refusing to move in some directions. The separate collision on the laser's moving swivel and head was pushing against the ship it was mounted on, so that collision was removed.
+- **Head collision:** the swivel and the main body of the head now have a fixed collision shell that is part of the block itself, so it can't push the ship. The shell doesn't turn with the head, and the outer barrel has no collision.
+- **Line of sight:** the laser's line of sight is no longer blocked by its own body. Other blocks and neighbouring lasers in the way still block it.
+- The collision changes apply to every Mining Laser, including the Basic, Standard and Advanced tiers and the Giant Mining Laser.
+
+See [Ore storage containers](Mining-Laser.md#ore-storage-containers) and [New look](Mining-Laser.md#new-look).
+
+### Welding Laser
+- **Where components come from:** Welding Lasers now take components from any working inventory they can reach by conveyor, including Build and Repair systems, not only cargo containers and assembler outputs.
+- **Waiting for parts:** the "waiting for parts" text no longer names containers the laser can't reach. It just lists the missing components.
+- **Progression:** fixed the small-grid Standard and Advanced Welding Lasers pointing to research groups the game could not find. Building either the large or small laser of a tier now unlocks the next tier for both sizes.
+- **Head collision removed:** the head collision added in a short-lived afternoon update was removed, because it interfered with aiming at projections. Models and aiming are back to how they were before that update.
+- If a Welding Laser placed during that afternoon update shows as not connected to conveyors, grind it down and place it again.
+
+See [Component source containers](Welding-Laser.md#component-source-containers).
+
+### Salvage Laser
+- **Armed ships:** Salvage Lasers no longer grind enemy, neutral or ownerless ships that still have a working weapon. Working means built, switched on and powered. Ships joined by rotors, pistons or hinges count together.
+- Once a ship's weapons are destroyed, switched off or unpowered, it can be salvaged again.
+- Ships with **SALVAGE** in their name are still salvaged, even with working weapons.
+- This is on by default. Admins can turn it off with **/rsl armed off**, and **/rsl status** shows the current setting.
+- **Salvage storage:** salvaged components now go only into cargo containers with a conveyor connection to the laser, including ones on rotor, piston and hinge subgrids. The storage list shows only connected containers, and the laser reports **no connected storage** if none can be reached.
+- **Head collision removed:** the head collision added in a short-lived afternoon update was removed.
+
+See [Armed ships](Salvage-Laser.md#armed-ships) and [Salvage storage containers](Salvage-Laser.md#salvage-storage-containers).
+
+## Ratwork Logistics 3.0.7: December 29, 2026 (3:24 PM)
+
+**Ratwork Logistics 3.0.7** was updated on the Workshop on December 29, 2026, at 3:24 PM CST (America/Chicago). It improves how AutoMine miners fly to and around asteroids, makes AutoMine recognize the new Mining Laser tiers, and fixes several AutoMine settings and a slow turn in space.
+
+### Asteroid AutoMine
+- **Approach:** miners flying to an asteroid deposit now come in through an approach point further out from the rock, then head straight in. This stops them skimming sideways across the surface.
+- **Path planning:** planning now checks the actual shape of the asteroid being mined instead of its whole bounding box, which cuts down false **NO WAY** results.
+- **Far side:** if a deposit is on the far side of an asteroid, the miner can now plan a route around the rock to reach it.
+- **Starting near rock:** miners starting close to rock can now plan a way out instead of getting stuck.
+- **Near the deposit:** miners scan a wider area for ridges and overhangs, steer away from nearby rock and slow down as they get closer.
+- These changes only apply to AutoMine in space. Planet mining and normal autopilot flight are unchanged.
+
+See [Asteroids and space](Automining.md#asteroids-and-space-work-in-progress).
+
+### AutoMine
+- **Mining Laser tiers:** AutoMine now recognizes all Basic, Standard and Advanced Mining Lasers, on both large and small grids, as well as the Giant Ratwork Mining Laser.
+- **No working drills:** fixed ships with most of their drills on the side, top or back, plus a few on the front or bottom, reporting "no working drills".
+- **DIG FACE:** fixed the **DIG FACE** setting on the miner's own **MINE** tab always showing **AUTO**.
+- **Settings from the base Hub:** fixed **LIFT MARGIN** and **LASER: FILTER STONE** showing default values when opened from the base Hub. They now show that miner's saved settings.
+- **Blocked deposits:** fixed blocked deposits losing their mining progress after a world reload.
+- **Leftover stops:** fixed drill tip depth and rock contact checks used when a leftover AutoMine stop is flown by a ship that is no longer enrolled.
+
+See [Automining](Automining.md).
+
+### Autopilot
+- A ship in space that takes a long time to turn toward its heading now shows **turning to heading** and writes the reason to the AP log.
+- If the turn makes no progress for 60 seconds, the autopilot holds instead of waiting forever. Check the gyros and press **CONTINUE** to retry.
+
+See [HOLD](Autopilot.md#hold).
+
+### Pointer
+- The wristpad and seated hologram pointer is now dark orange with a dark outline, making it easier to see on every theme. Its size and click point are unchanged.
+
+See [Pointer](Wristpad-and-Holo-HUD.md#pointer).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.0.7**.
+
 ## Ratwork Logistics 3.0.5: December 29, 2026 (6:49 AM)
 
 **Ratwork Logistics 3.0.5** was updated on the Workshop on December 29, 2026, at 6:49 AM CST (America/Chicago). Drill miners now keep clear of the ground on their way to a shaft, and the autopilot checks lift thrust before docking on planets so ships don't turn upside down and fall.
@@ -87,7 +157,7 @@ See [Giant Mining Laser](Mining-Laser.md#giant-mining-laser).
 - All three laser mods add **Basic**, **Standard** and **Advanced** lasers for large and small grids. Basic has a red beam, Standard a blue beam and Advanced a violet beam.
 - Tiers are **off by default**. Admins turn them on with the commands below, then reload the world. Use **off** instead of **on** to turn them off again.
 - With tiers on, the tier lasers replace the originals in the build menu. Original lasers already placed keep working with their original stats.
-- In worlds with progression, building a Basic unlocks Standard, and building a Standard unlocks Advanced. Finish the block by hand for the unlock to count. Large and small grids unlock separately.
+- In worlds with progression, building a Basic unlocks Standard, and building a Standard unlocks Advanced. Finish the block by hand for the unlock to count. For the Mining and Salvage Lasers, large and small grids unlock separately. For the Welding Laser, building either the large or small laser of a tier unlocks the next tier for both sizes.
 
 | Laser | Admin command | Containers you can choose in the terminal |
 |---|---|---|
@@ -110,7 +180,7 @@ See [Focus Lens](Focus-Lens.md).
 - **Idle sweep:** lasers slowly look around when they have no target. This is visual only and on by default; turn it off with **Idle sweep** in the terminal.
 - **Range multiplier:** admins can scale the range of all lasers in a mod with `/mininglaser range <x>`, `/weldinglaser range <x>` or `/salvagelaser range <x>`, from 0.1 to 5 (1 = normal). The change applies right away. The Giant Mining Laser isn't affected by the Mining Laser multiplier.
 - **Ore detector boost:** admins can raise every ore detector to at least 500 m with **/mininglaser oredetector on**, or choose another distance with `/mininglaser oredetector <metres>`. It is off by default. Reload the world to apply it.
-- **New look:** updated models with animated cooling vents and longer barrels. The Mining Laser's swivel and head now have collision.
+- **New look:** updated models with animated cooling vents and longer barrels. The Mining Laser's swivel and head now have collision (a fixed shell since the [afternoon Mining Laser update](#laser-updates-december-29-2026-523-to-524-pm)).
 
 ## Ratwork Logistics 3.0.1: December 27, 2026 (7:57 AM)
 
