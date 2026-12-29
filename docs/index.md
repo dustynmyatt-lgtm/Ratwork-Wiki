@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics**, the Ratwork laser t
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics 3.0.4](Whats-New.md) was updated on the Workshop on December 29, 2026, at 5:26 AM CT, with improved docking on vertical and angled planet ports, faster and more accurate automining, a new **ORE FILTER** for deposits, and a station ledger setting. The [Mining Laser](Mining-Laser.md), [Salvage Laser](Salvage-Laser.md) and [Welding Laser](Welding-Laser.md) were also updated on December 29, 2026. See [What's new](Whats-New.md) for all changes.
+**Just updated?** [Ratwork Logistics 3.0.5](Whats-New.md) was updated on the Workshop on December 29, 2026, at 6:49 AM CT, with safer automining approaches and a lift check before docking on planets. The [Mining Laser](Mining-Laser.md), [Salvage Laser](Salvage-Laser.md) and [Welding Laser](Welding-Laser.md) were also updated on December 29, 2026, with [optional laser tiers and other new features](Whats-New.md#laser-updates-december-29-2026-152-to-153-am). See [What's new](Whats-New.md) for all changes.
 
 ## Common questions
 

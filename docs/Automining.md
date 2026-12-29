@@ -95,6 +95,17 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 - Other ships and bases in the way make it skip that shaft. A player standing nearby doesn't stop it. If the hull is wider than the drill cut, it warns you.
 - **Deposits in old pits:** on planets, a deposit sitting in a pit that was already dug out (for example by other mining drones) gets its approach point lifted above the surrounding ground, so the miner comes in from above the pit instead of heading for a spot the autopilot treats as underground. If the pit is deeper than the miner's max dig depth, the deposit is skipped. If a miner does end up in the underground HOLD ("Target was underground"), it now skips that deposit and returns home instead of hovering until it calls MAYDAY.
 
+### Approaching a shaft
+
+A drill miner stays clear of the ground until it starts boring.
+
+- **Mining stop:** the planned stop is always on real ground, never at a point in the air. This keeps the yellow mining box from floating above the ground, for example over an ice lake.
+- **Ground clearance:** the lowest point of the whole ship, not just its centre, stays at least **12 m** above the real surface during the approach.
+- **Too low?** The ship climbs straight up first, then moves across to the shaft without descending. It starts boring only once it is over the shaft with enough clearance.
+- **Resuming an old hole:** the miner measures the ground around the hole, not the bottom of the hole, so an existing hole doesn't lower the approach.
+- **Nose drills:** miners that tip forward to bore keep their nose clear of the ground during the approach.
+- **Big ships:** they get enough height to turn safely before picking a shaft.
+
 ## Mining with a Mining Laser
 
 A miner with a Ratwork **Mining Laser** can automine too, and it skips the digging. Laser-only ships (no drills) are recognized as miners, so the Auto Mining menu, the **AUTOMINE** button, the wristpad and the Hub all work with them.
@@ -152,7 +163,7 @@ The - and + buttons work on every Auto Mining setting, including **Laser: Filter
 
 ## Terrain on the way
 
-The flight out to a mine keeps its terrain clearance, in proportion to the trip. Once a miner gets near the dig site and starts heading down, the terrain climb shuts off completely, so nothing pushes it back up. Coming home, the climb also shuts off as the miner closes on the base, so the dock approach takes over cleanly. This applies to drill and laser miners alike. See [Autopilot basics](Autopilot.md).
+The flight out to a mine keeps its terrain clearance, in proportion to the trip. Once a miner gets near the dig site and starts heading down, the terrain climb shuts off completely. Drill miners still keep their [clearance while approaching a shaft](#approaching-a-shaft). Coming home, the climb also shuts off as the miner closes on the base, so the dock approach takes over cleanly. This applies to drill and laser miners alike. See [Autopilot basics](Autopilot.md).
 
 ## Logs and distress
 

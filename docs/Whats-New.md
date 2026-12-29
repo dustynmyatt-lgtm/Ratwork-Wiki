@@ -7,6 +7,30 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.0.5: December 29, 2026 (6:49 AM)
+
+**Ratwork Logistics 3.0.5** was updated on the Workshop on December 29, 2026, at 6:49 AM CST (America/Chicago). Drill miners now keep clear of the ground on their way to a shaft, and the autopilot checks lift thrust before docking on planets so ships don't turn upside down and fall.
+
+### Automining
+- **Mining box:** the planned mining stop is always placed on real ground, fixing a yellow mining box that sometimes floated high above the ground, for example over an ice lake.
+- **Ground clearance:** while approaching a shaft, the lowest point of the whole ship stays at least 12 m above the real surface. If the ship is too low, it climbs straight up first, then moves across without descending.
+- **Starting to drill:** the miner only starts boring once it is over the shaft with enough clearance.
+- **Old holes:** when resuming an open hole, the miner measures the ground around the hole, not the hole floor.
+- **Nose drills and big ships:** miners that tip forward to bore keep their nose clear of the ground during the approach. Big ships get enough height to turn safely before picking a shaft.
+
+See [Approaching a shaft](Automining.md#approaching-a-shaft).
+
+### Autopilot docking
+- **Lift check:** before lining up at a planet port, the ship checks whether its lift thrusters can hold it at the docking angle. If they can't, it uses another connector that docks safely.
+- **No safe connector:** the ship holds position and logs **CANT DOCK** with the reason, instead of flipping.
+- **Clearance for turns:** before a big turn near a pad, the ship checks that its hull will clear the ground and nearby grids. If it won't, the ship backs away from the port first.
+- Space docking and carrier docking are unchanged.
+
+See [Docking on planets](Autopilot.md#docking-on-planets).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.0.5**.
+
 ## Ratwork Logistics 3.0.4: December 29, 2026 (5:26 AM)
 
 **Ratwork Logistics 3.0.4** was updated on the Workshop on December 29, 2026, at 5:26 AM CST (America/Chicago). It improves autopilot docking on planets and automining, and adds an ore filter for the **DEPOSITS** list and a setting for the station ledger.
@@ -48,6 +72,45 @@ See [Mod compatibility](Mod-Compatibility.md).
 
 ### Version
 - Wristpad and LCD headers now show **OS Version: 3.0.4**.
+
+## Laser updates: December 29, 2026 (1:52 to 1:53 AM)
+
+**Ratwork Mining Laser** and **Ratwork Auto-Welding Laser** (1:52 AM) and **Ratwork Salvage Laser** (1:53 AM) were updated on the Workshop early on December 29, 2026 (CST, America/Chicago).
+
+### Giant Mining Laser
+- The Ratwork Mining Laser mod now includes the **Giant Mining Laser**, a capital-scale large-grid mining laser with a 300 m range.
+- It is always available in the build menu, whether tiers are on or off. Admins can change its range with **MaxRangeM** in its world config.
+
+See [Giant Mining Laser](Mining-Laser.md#giant-mining-laser).
+
+### Optional laser tiers
+- All three laser mods add **Basic**, **Standard** and **Advanced** lasers for large and small grids. Basic has a red beam, Standard a blue beam and Advanced a violet beam.
+- Tiers are **off by default**. Admins turn them on with the commands below, then reload the world. Use **off** instead of **on** to turn them off again.
+- With tiers on, the tier lasers replace the originals in the build menu. Original lasers already placed keep working with their original stats.
+- In worlds with progression, building a Basic unlocks Standard, and building a Standard unlocks Advanced. Finish the block by hand for the unlock to count. Large and small grids unlock separately.
+
+| Laser | Admin command | Containers you can choose in the terminal |
+|---|---|---|
+| [Mining Laser](Mining-Laser.md#laser-tiers) | **/mininglaser tiers on** | **Ore storage containers**: where the laser sends ore |
+| [Welding Laser](Welding-Laser.md#laser-tiers) | **/weldinglaser tiers on** | **Component source containers**: where the laser takes building components |
+| [Salvage Laser](Salvage-Laser.md#laser-tiers) | **/salvagelaser tiers on** | **Salvage storage containers**: where the laser sends salvaged items |
+
+- If you don't choose any containers, the laser uses any connected cargo, as before.
+- If a Mining Laser's chosen containers are full, it waits and shows **DESIGNATED CARGO FULL**.
+
+### Optional Focus Lens
+- The Mining, Welding and Salvage Lasers share an optional consumable, the **Focus Lens**. It is **off by default**. Admins turn it on with **/rwlasers lens on** and off with **/rwlasers lens off**.
+- A laser takes lenses from its own inventory first, then from connected cargo. If none are available, it pauses and shows **NEEDS FOCUS LENS**, then continues once a lens is available.
+- Focus Lenses are built on the **Components** tab of every assembler, including the Basic Assembler and Survival Kit. The recipe needs a Superconductor, which still needs a full assembler.
+
+See [Focus Lens](Focus-Lens.md).
+
+### Other laser changes
+- **Faster mining target search:** autonomous Mining Lasers start mining much sooner. They start on the first good target and finish the rest of the scan in the background, while still following ore priority.
+- **Idle sweep:** lasers slowly look around when they have no target. This is visual only and on by default; turn it off with **Idle sweep** in the terminal.
+- **Range multiplier:** admins can scale the range of all lasers in a mod with `/mininglaser range <x>`, `/weldinglaser range <x>` or `/salvagelaser range <x>`, from 0.1 to 5 (1 = normal). The change applies right away. The Giant Mining Laser isn't affected by the Mining Laser multiplier.
+- **Ore detector boost:** admins can raise every ore detector to at least 500 m with **/mininglaser oredetector on**, or choose another distance with `/mininglaser oredetector <metres>`. It is off by default. Reload the world to apply it.
+- **New look:** updated models with animated cooling vents and longer barrels. The Mining Laser's swivel and head now have collision.
 
 ## Ratwork Logistics 3.0.1: December 27, 2026 (7:57 AM)
 

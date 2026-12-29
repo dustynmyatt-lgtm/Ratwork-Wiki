@@ -79,6 +79,10 @@ The first click on a screen that hadn't finished registering could leave the gam
 
 Make sure you're on Ratwork Logistics 3.0.4 or later; the **OS Version** strip on the wristpad and LCDs shows the version. This release improves docking on vertical and angled planet ports. If your ship has several connectors and picks the wrong one, add `[dock]` to the name of the connector you want it to use. See [Docking on planets](Autopilot.md#docking-on-planets).
 
+## A ship turns upside down or logs CANT DOCK on a planet pad
+
+Make sure you're on Ratwork Logistics 3.0.5 or later. Before lining up at a planet port, the autopilot checks that the ship's lift thrusters can hold it at the docking angle, and switches to another safe connector if they can't. If no connector is safe, the ship holds position and logs **CANT DOCK** with the reason. See [Docking on planets](Autopilot.md#docking-on-planets).
+
 ## Multiplayer clients crash near a large base
 
 If players crashed when loading or approaching a large station in multiplayer, that was fixed in 3.0.1. Core settings, ledger and workplace data now live in world storage instead of per-block storage, so large bases no longer corrupt multi-part grid streams. Existing worlds migrate automatically on load. Update the mod on the server and on clients, then restart.

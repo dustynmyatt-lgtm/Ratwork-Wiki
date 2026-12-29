@@ -47,6 +47,9 @@ On planets, the autopilot docks at vertical and angled ports, including ports ti
 
 - **Choosing a connector:** on a ship with several connectors, the autopilot uses a downward-facing connector when needed to dock level on an upward-facing port. This choice applies to that docking attempt and doesn't change your saved home or port.
 - **Pick your own connector:** put `[dock]` in a compatible connector's name, for example **Belly Connector [dock]**. The autopilot prefers that connector on upward-facing planet ports. Use a connector on the same grid as the **Ratwork Nav** block.
+- **Lift check:** before lining up at a planet port, the ship checks whether its lift thrusters can hold it at the docking angle. If they can't, the autopilot uses another connector that docks safely.
+- **CANT DOCK:** if no connector can dock safely, the ship holds position and logs **CANT DOCK** with the reason, instead of turning upside down and falling.
+- **Clearance for big turns:** before a big turn near a pad, the ship checks that its hull will clear the ground and nearby grids. If it won't, the ship backs away from the port first.
 - **Wall and ceiling ports:** the first approach is unchanged. If the ship has to back out and try again (**REACQUIRE** in the AP log), it uses the same improved alignment for the retry.
 - **Space and carriers:** docking in space and docking to carriers are unchanged.
 
