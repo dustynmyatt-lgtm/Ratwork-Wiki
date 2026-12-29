@@ -46,14 +46,25 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - Tap a deposit to put a **GPS** marker on it.
 - Tap a miner on **MINERS** first, then **SEND** on a deposit to send that miner there.
 - **ALLOW** shows on a deposit that is excluded because it sits inside the safe radius, if you want it mined anyway.
+- **Grouped deposits:** patches of the same ore within 180 m of each other on the same planet or asteroid are shown as one entry, with the number of patches. The list shows up to 24 entries and shares them across different ores, so common ores such as Ice don't hide the others.
 - **SCAN NOW** starts a fresh scan. The sort toggle switches between **SORT: PRIORITY** and **SORT: DISTANCE**.
 
 **MINING SURVEY** shows the base, deposits, miners and no-mine zones from above, up to 150 deposits. **BASE** holds the settings that apply to every miner, plus the no-mine zones.
 
+### ORE FILTER
+
+1. On **DEPOSITS**, tap **ORE FILTER**.
+2. Tap an ore to switch it between **SHOWN** and **HIDDEN**, then tap **BACK**.
+
+Hidden ores are left out of the scan and the list. For example, hide Ice to make other ores easier to see. The **ORE FILTER** button shows how many ores are hidden, and the names are listed below it. The filter is saved on that Core.
+
+To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a previously hidden ore in a fresh scan. The ore filter is separate from a miner's own ore list; see [Ore scan and ore picks](#ore-scan-and-ore-picks).
+
 ## Ore scan and ore picks
 
 - **Scan range:** the ore scan covers the widest range set on the base or on any miner, out to 5 km. It samples more finely than before, so far deposits aren't missed.
-- **Scan length:** the scan no longer stops after finding a few deposits. It keeps going until every miner has a few good deposits of its own top ore to pick from.
+- **Scan length:** the scan covers the full scan range, including when Ore Priority is set to **ANY**, so ores farther away are found even when there is a lot of Ice nearby.
+- **Depth check:** on planets, the survey checks ore and ice at the same level of detail the miner uses when digging. A deposit that appeared too deep is moved to its real depth, or dropped if the ore isn't there.
 - **A miner's ore list is exclusive.** If you set a miner to Gold > Magnesium, it only goes after Gold or Magnesium. Ore that isn't on its list is never picked, even if nothing on the list is close. Leave the list empty and the miner mines anything. Miner screens spell out the order, for example "Gold > Magnesium only".
 
 ### AUTO DEMAND
@@ -65,17 +76,19 @@ Lists what the scan found, with distance, rough size and status (for example **N
 - If nothing is short, or no deposit of a needed ore is known, it uses its normal ore priority list.
 - The miner's status says why it picked a deposit, for example `DEMAND: Cobalt (need 1.2k)`, `DEMAND: no Cobalt site · using ORE PRIORITY` or `DEMAND: nothing short · using ORE PRIORITY`. While it's on, the miner's AUTOMINE tab also shows a line like `AUTO DEMAND: ON · Cobalt 1.2k > Silicon 300`.
 - **No ore in range:** if there's no ore for a miner in range, it stays docked and writes why in its automining log.
+- **Before launch:** on planets, the base checks for a spot over the deposit where the miner is allowed to dig and can reach the ore. If there is no ore the miner can dig, it doesn't launch to that deposit.
 - **Empty deposits:** if a miner reaches a deposit and finds nothing worth digging, that deposit is blacklisted and skipped from then on. After two empty trips in a row, the miner rests for 10 minutes instead of burning fuel.
 
 ## How a miner digs
 
 - The scan draws a box around the ore and splits it into one grid of shafts, spaced by how wide the drills cut, so the cuts overlap a little and no ribs are left.
+- **Choosing where to dig (PICK CELL):** on large areas the miner makes a quick sweep first, then checks only the shafts near the ore it wants. It shows scan progress while doing this. Small wobbles after lining up don't pause the scan. If it can't line up, the log suggests checking that the gyroscopes are on and powered, that all drills face the same way, and that nothing is touching the ship.
 - The grid is square to the box. The ship turns square to the box edges and keeps that heading in every shaft, so the holes line up.
 - It starts in the top-left corner of the box, inset by half the cut, and sweeps back and forth row by row.
 - The centre of the ship lines up on each shaft. Each shaft reads its own ground height and ore depth, so uneven ground is fine, and it digs down through all of its ore, stone above it included.
 - A shaft only counts as done when its ore is gone, and a half-dug shaft is always finished first.
 - Every time it leaves a shaft it climbs straight out first, then moves across.
-- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads.
+- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads. An unfinished stop is only resumed for the same ore.
 - If a miner sits still or digs without getting deeper, it writes a "no progress" line in its automining log with what it's doing. After a while it gives up on that shaft, climbs out and tries again later.
 - When some shafts have the ore at or near the surface, miners start on those instead of shafts where the ore is buried under stone.
 - Miners keep enough battery for the climb straight out of the shaft plus what they're using right now, so they shouldn't run flat down in a hole. Short trips close to base get a sensible battery estimate.
@@ -134,7 +147,8 @@ The - and + buttons work on every Auto Mining setting, including **Laser: Filter
 
 - **SAFE RADIUS (own grids)**, the exclusion range, keeps miners from digging near your own or your faction's grids, including your base's own grid. The default is 175 m.
 - Add your own no-mine zones on the **BASE** view with **+ ZONE HERE** or **+ ZONE AT GPS**, and remove one with **X**.
-- To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **DEPOSITS**.
+- To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **DEPOSITS**. The miner honors this when it chooses where to dig, for Ice as well as other ores. You can't use **ALLOW** to dig inside a no-mine zone you added yourself.
+- The miner checks the top layers of the ground closely, so thin layers of ice or ore near the surface aren't missed.
 
 ## Terrain on the way
 
@@ -143,6 +157,7 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 ## Logs and distress
 
 - Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
+- If a dig scan finds none of the target ore, the log says which ore the miner looked for and what it found instead. Check the miner's ore list if it was looking for the wrong ore.
 - **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
 - **After a reload:** a miner no longer calls a false "drills lost" MAYDAY while its blocks are still loading. The drill check waits until the block list is ready, and "drills lost" only goes out after the miner has really had no drills for 5 seconds.
 - **Antenna restore:** when a MAYDAY ends, the miner's antennas and beacons go back to their original settings. A MAYDAY name or the 20 km distress range is never saved as the "original", so it can't be restored by mistake.
@@ -151,7 +166,7 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 ## Pads and carrier homes
 
 - When you enrol a miner or set its home, the log gives you a tip if its home connector doesn't face down. Down-facing connectors dock most reliably on floor pads.
-- Miners coming home no longer spin and give up at the pad. If the ship has to roll or flip to line up its connector, it finishes turning, moves back to its spot, and then docks. Regular autopilot docking is unchanged.
+- Miners coming home finish turning to line up their connector, move back to their spot, and then dock. On planets this applies to regular autopilot docking too. See [Docking on planets](Autopilot.md#docking-on-planets).
 - If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).
 

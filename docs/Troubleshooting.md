@@ -75,6 +75,10 @@ That was a timing issue: the Play command could go out before the new sound had 
 
 The first click on a screen that hadn't finished registering could leave the game's Public Title window open. That's fixed in the December 6 update. F on other blocks (doors, refills) and anything with a tool in hand is unchanged. See [Touch screens and LCDs](Screens-and-LCDs.md).
 
+## A ship spins or hovers over a docking pad
+
+Make sure you're on Ratwork Logistics 3.0.4 or later; the **OS Version** strip on the wristpad and LCDs shows the version. This release improves docking on vertical and angled planet ports. If your ship has several connectors and picks the wrong one, add `[dock]` to the name of the connector you want it to use. See [Docking on planets](Autopilot.md#docking-on-planets).
+
 ## Multiplayer clients crash near a large base
 
 If players crashed when loading or approaching a large station in multiplayer, that was fixed in 3.0.1. Core settings, ledger and workplace data now live in world storage instead of per-block storage, so large bases no longer corrupt multi-part grid streams. Existing worlds migrate automatically on load. Update the mod on the server and on clients, then restart.

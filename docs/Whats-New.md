@@ -7,6 +7,48 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.0.4: December 29, 2026 (5:26 AM)
+
+**Ratwork Logistics 3.0.4** was updated on the Workshop on December 29, 2026, at 5:26 AM CST (America/Chicago). It improves autopilot docking on planets and automining, and adds an ore filter for the **DEPOSITS** list and a setting for the station ledger.
+
+### Autopilot docking
+- **Planet ports:** fixed ships spinning and hovering over vertical or angled planet connectors instead of docking. Every ship uses the improved approach on planet ports tilted up to 60° from straight up.
+- **Lining up:** the ship waits for its turn to finish before checking its position, then moves back into place. The turn itself no longer makes it back out and start over.
+- **Choosing a connector:** ships with several connectors pick one that lets them dock level on an upward-facing port. Add `[dock]` to a connector's name to choose that connector yourself.
+- **Wall and ceiling ports:** if a docking attempt has to back out and try again, the ship recovers the same way. Normal docks on those ports, space docking and carrier docking are unchanged.
+
+See [Docking on planets](Autopilot.md#docking-on-planets).
+
+### Automining
+- **PICK CELL:** fixed miners getting stuck while choosing where to dig over large areas. On large areas the miner sweeps the area quickly and only checks shafts near the ore it wants, showing scan progress along the way. Small wobbles while lining up no longer pause the scan.
+- **Ice and allowed deposits:** the miner now takes Ice and deposits marked **ALLOW** into account correctly when it decides where it may dig.
+- **Deposit depth:** survey hits are checked in detail and moved to their real depth or dropped, so ore and ice no longer appear deeper than they really are.
+- **Before launch:** a miner no longer launches to a deposit that has no ore it can dig.
+- **Resuming a stop:** a miner resuming an unfinished stop only goes back for the same ore.
+- **Logs:** when a dig scan finds no target ore, the log names the ore it was looking for and what was there.
+
+See [Automining](Automining.md).
+
+### Deposits list
+- **Full-range scan:** with Ore Priority set to **ANY**, the deposit scan covers the full range, so farther ores are no longer skipped after a few Ice deposits.
+- **Grouped entries:** nearby patches of the same ore appear as one entry, and the list shares its rows across ores instead of filling up with the nearest Ice.
+- **ORE FILTER:** tap an ore to hide or show it. Hidden ores are left out of the scan and the list.
+
+See [The DEPOSITS view](Automining.md#the-deposits-view).
+
+### Station ledger
+- A new **LEDGER** setting under **SYS > GENERAL** offers **FULL** (default), **ERRORS** (only problem entries are recorded) or **OFF**.
+
+See [Station ledger](Control-Hub.md#station-ledger).
+
+### Weapons
+- WeaponCore energy weapons whose magazine WeaponCore reports as **Energy** are no longer treated as missing ammo.
+
+See [Mod compatibility](Mod-Compatibility.md).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.0.4**.
+
 ## Ratwork Logistics 3.0.1: December 27, 2026 (7:57 AM)
 
 **Ratwork Logistics 3.0.1** was updated on the Workshop on December 27, 2026, at 7:57 AM CST (America/Chicago). It fixes multiplayer client crashes on large bases, adds a per-player language choice with 7 languages, and brings production upgrades and a few fixes.

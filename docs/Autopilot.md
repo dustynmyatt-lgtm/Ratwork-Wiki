@@ -41,6 +41,17 @@ nav_order: 1
 - Steers around stations, grids and asteroids. HOLDs when the way is shut.
 - Can use your jump drives for long legs. AUTO JUMP sits under Top speed in OPTIONS and is on by default. A leader with wingmen waits so the fleet can jump together.
 
+## Docking on planets
+
+On planets, the autopilot docks at vertical and angled ports, including ports tilted up to 60° from straight up. During the last few metres the ship holds a steady heading and moves onto the point in front of the port. After lining up its connector, it waits for the turn to finish before checking its position. If the turn moved it off that point, it slides back without changing its connector's orientation and then docks.
+
+- **Choosing a connector:** on a ship with several connectors, the autopilot uses a downward-facing connector when needed to dock level on an upward-facing port. This choice applies to that docking attempt and doesn't change your saved home or port.
+- **Pick your own connector:** put `[dock]` in a compatible connector's name, for example **Belly Connector [dock]**. The autopilot prefers that connector on upward-facing planet ports. Use a connector on the same grid as the **Ratwork Nav** block.
+- **Wall and ceiling ports:** the first approach is unchanged. If the ship has to back out and try again (**REACQUIRE** in the AP log), it uses the same improved alignment for the retry.
+- **Space and carriers:** docking in space and docking to carriers are unchanged.
+
+See also [Docking, unloading and loadouts](Docking-and-Loadouts.md).
+
 ## Carriers and docked miners
 
 When a ship leaves a pad, the autopilot unlocks the connector it is parked on and backs out. On a carrier it could grab the first locked connector it found, and that could be one holding a miner. Now it only lets go of the connector docked to the **station or pad** you are leaving (your saved home or dock connector first), never one that holds a ship docked to you.

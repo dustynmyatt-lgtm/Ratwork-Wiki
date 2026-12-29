@@ -16,7 +16,7 @@ nav_order: 3
 | **Nerd's Shield Framework** packs | DEF > ADDL SHIELDS. |
 | **Nanobot Build and Repair** | PROD > BaR page, can feed autocraft. |
 | **Nanobot Drill and Fill** | PROD > DnF page. |
-| **WeaponCore** | On/off only. Energy weapons are handled correctly on the defense and weapons screens (fixed in 3.0.1). |
+| **WeaponCore** | On/off only. Energy weapons are handled correctly on the defense and weapons screens (fixed in 3.0.1; extended in 3.0.4). |
 | **Grabby Hands** | Pad/holo keys move to ( ' ) and ( \ ). |
 | **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. The Logistics turret line-of-sight toggle does not apply to Combat Lasers. |
 | **VCZ Elevator Remastered** | Ratwork leaves those elevator doors alone so they don't crash the server. Auto doors still work on the game's own doors. |
@@ -24,6 +24,8 @@ nav_order: 3
 | **AMP** | Pairs well if you want mining drones. |
 
 Modded items show up in sorting and autocraft automatically.
+
+As of 3.0.4, WeaponCore weapons whose magazine WeaponCore reports as **Energy** are recognized as power-only weapons and aren't flagged as missing ammo, whatever the ammunition itself is called.
 
 Energy weapons from other mods that use a virtual energy charge bigger than the weapon's own inventory (for example **Halcyon Arc Systems: Energy Weapons**) are no longer flagged as missing ammunition, and Ratwork no longer tries to stock them with ammo.
 

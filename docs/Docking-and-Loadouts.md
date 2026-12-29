@@ -20,6 +20,8 @@ nav_order: 1
 - **Carriers:** when the autopilot leaves a pad, it only releases the connector docked to the station or pad, never one holding a ship docked to the carrier. Miners docked to a carrier ride along. See [Autopilot](Autopilot.md).
 - **Platform connectors:** docking roll is fixed for connectors whose Up axis runs along the docking lane, such as the 5x1x5 Structural Platform Connector. The ship now lines up with the pad itself instead of spinning or drifting at the standoff.
 
+For automatic docking on vertical, angled, wall and ceiling ports on planets, and for choosing the ship's connector with the `[dock]` tag, see [Docking on planets](Autopilot.md#docking-on-planets).
+
 ## Station CARGO tab
 
 On a **Station** Core the CARGO sub-tab is **DOCK**. Loadouts only exist on ship and rover Cores, so a station no longer shows an empty LOADOUT page. There's a short note on that page telling you to link to the ship to edit its loadout. Ships and rovers still say **LOADOUT**.
@@ -46,7 +48,7 @@ On a **Station** Core the CARGO sub-tab is **DOCK**. Loadouts only exist on ship
 
 ## Faction ledger
 
-On stations, SYS > LOG tracks each member's deposits and withdrawals.
+On stations, **SYS > LOG** tracks each member's deposits and withdrawals. Choose what gets recorded under **SYS > GENERAL > LEDGER**. See [Station ledger](Control-Hub.md#station-ledger).
 
 ## See also
 

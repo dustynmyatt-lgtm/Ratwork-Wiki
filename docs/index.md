@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics**, the Ratwork laser t
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics 3.0.1](Whats-New.md) was updated on the Workshop on December 27, 2026, at 7:57 AM CT, with a multiplayer crash fix for large bases, a per-player choice of 7 languages, a refinery **ORE / INGOTS** tab and assembler **QUEUE DEPTH**. Early the same day, the [Salvage Laser](Salvage-Laser.md) (12:19 AM CT), [Welding Laser](Welding-Laser.md) (12:22 AM CT) and [Mining Laser](Mining-Laser.md) (12:25 AM CT) were updated too: auto-disassemble and zero-push salvaging, better overlapping welding coverage, and stronger voxel cleanup. See [What's new](Whats-New.md).
+**Just updated?** [Ratwork Logistics 3.0.4](Whats-New.md) was updated on the Workshop on December 29, 2026, at 5:26 AM CT, with improved docking on vertical and angled planet ports, faster and more accurate automining, a new **ORE FILTER** for deposits, and a station ledger setting. The [Mining Laser](Mining-Laser.md), [Salvage Laser](Salvage-Laser.md) and [Welding Laser](Welding-Laser.md) were also updated on December 29, 2026. See [What's new](Whats-New.md) for all changes.
 
 ## Common questions
 

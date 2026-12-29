@@ -21,7 +21,7 @@ nav_order: 1
 | **CARGO** | Inventory (including targets), docking and loadouts, dump. On a Station Core the cargo sub-tab is **DOCK**; ships and rovers say **LOADOUT**. |
 | **PWR** | Power grid, lights, music, life support (rooms, airlocks, purge, environment). |
 | **DEF** | Weapons, Threat Board, damage, security, shields. |
-| **SYS** | General stuff, comms, log, **TUNE**. |
+| **SYS** | General stuff, comms, log, **TUNE**. On stations, **GENERAL** also holds the [ledger setting](#station-ledger). |
 
 Some tabs only show up when they make sense. No food processor, no FOOD tab. No Defense Shields mod, no SHIELDS tab. Autopilot only shows on Ship Cores. **AUTO-MINING** shows on a base, and on any ship with drills.
 
@@ -46,6 +46,18 @@ Ratwork does not add its own range cap by default. The antenna's broadcast range
 ![Link list on the holo Hub](images/hub-ops-link.png)
 
 *Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+## Station ledger
+
+On a Station Core, **SYS > LOG** records deposits, withdrawals and other item movements. To choose what the ledger records, open **SYS > GENERAL** and tap the **LEDGER** button to switch between modes.
+
+| Mode | What it records |
+|---|---|
+| **FULL** | All ledger activity. This is the default. |
+| **ERRORS** | Only problem entries, such as a ship moving items when the owner of the ship couldn't be determined. Routine deposits, withdrawals, drill collection and store sales are skipped. |
+| **OFF** | No new ledger entries. |
+
+Switching modes keeps entries that were already recorded. The setting is saved on that Station Core.
 
 ## Same Hub everywhere
 
