@@ -9,6 +9,8 @@ nav_order: 1
 
 **Short version:** turn **Sorting** on, then tell containers what they hold. Ratwork moves items to their home every few seconds. Off by default.
 
+Even with **Sorting** off, a docked ship can use **DUMP ALL CARGO** to unload at your Ratwork base. AutoMine miners unload the same way. See [Dumping cargo](Docking-and-Loadouts.md#dumping-cargo).
+
 ## Categories
 
 Ore, Ingots, Components, Tools, Ammo, Bottles, Consumables, Other.

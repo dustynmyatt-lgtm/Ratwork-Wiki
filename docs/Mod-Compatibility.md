@@ -21,6 +21,7 @@ nav_order: 3
 | **Ratwork lasers** | Their own pages, and Combat Lasers hook into Defense. The Logistics turret line-of-sight toggle does not apply to Combat Lasers. |
 | **VCZ Elevator Remastered** | Ratwork leaves those elevator doors alone so they don't crash the server. Auto doors still work on the game's own doors. |
 | **Pipelines And Powerlines** | Optional **Linked power (Pipelines)** (off by default): grids linked by a Dataline count in POWER. See [Power](Power.md). |
+| **WobblyHive, WobblyPrinter, WobblyHangar, WobblyVector** | Their menus keep control of left-clicks while they are open. See [Controls shared with other mods](#controls-shared-with-other-mods). |
 | **AMP** | Pairs well if you want mining drones. |
 
 Modded items show up in sorting and autocraft automatically.
@@ -30,6 +31,12 @@ As of 3.0.4, WeaponCore weapons whose magazine WeaponCore reports as **Energy** 
 Energy weapons from other mods that use a virtual energy charge bigger than the weapon's own inventory (for example **Halcyon Arc Systems: Energy Weapons**) are no longer flagged as missing ammunition, and Ratwork no longer tries to stock them with ammo.
 
 Only one copy of Ratwork runs. A second copy stays idle.
+
+## Controls shared with other mods
+
+While you use a Ratwork screen, Ratwork blocks some game controls so you don't fire or act behind the screen. When you finish, Ratwork releases only the controls it blocked itself. If another mod has blocked a control, such as left-click, use or the terminal key, Ratwork leaves that block in place. This applies to the host and to multiplayer clients.
+
+If clicks in another mod's menu close it when your hands are empty, make sure you are on Ratwork Logistics 3.0.9 or later.
 
 ## See also
 

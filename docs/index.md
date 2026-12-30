@@ -11,7 +11,7 @@ The player and server-admin guide for **Ratwork Logistics**, the Ratwork laser t
 
 **New here?** Start with [Quick start](Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics 3.0.7](Whats-New.md) was updated on the Workshop on December 29, 2026, at 3:24 PM CT, with better asteroid automining, support for the Mining Laser tiers in AutoMine, and AutoMine fixes. The [Mining Laser](Mining-Laser.md), [Welding Laser](Welding-Laser.md) and [Salvage Laser](Salvage-Laser.md) were also updated on December 29, 2026, between 5:23 and 5:24 PM CT, with [connected-only storage lists and other changes](Whats-New.md#laser-updates-december-29-2026-523-to-524-pm). See [What's new](Whats-New.md) for all changes.
+**Just updated?** [Ratwork Logistics 3.0.9](Whats-New.md#ratwork-logistics-309-december-30-2026-504-pm) was updated on the Workshop on December 30, 2026, at 5:04 PM CT, with better asteroid drilling, improved compatibility with other mods, and unloading fixes. The [Mining Laser](Mining-Laser.md), [Welding Laser](Welding-Laser.md) and [Salvage Laser](Salvage-Laser.md) were last updated on December 29, 2026, between 5:23 and 5:24 PM CT, with [connected-only storage lists and other changes](Whats-New.md#laser-updates-december-29-2026-523-to-524-pm). See [What's new](Whats-New.md) for all changes.
 
 ## Common questions
 

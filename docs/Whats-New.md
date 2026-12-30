@@ -7,6 +7,37 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.0.9: December 30, 2026 (5:04 PM)
+
+**Ratwork Logistics 3.0.9** was updated on the Workshop on December 30, 2026, at 5:04 PM CST (America/Chicago). It improves asteroid automining, fixes a control conflict with other mods, and makes unloading at your base more reliable.
+
+### Asteroid AutoMine
+- **Stronger drilling push:** miners push harder while drilling in zero gravity, using up to 50% of their downward thrust, capped at 2 m/s². Small ion miners no longer stall on minor friction. Stronger ships are limited by the cap, and miners still brake when they move faster than 1 m/s into the rock.
+- **Deep ore:** if the miner knows there is ore deeper in a shaft, it no longer gives up on that shaft as barren after about 8 seconds of slow progress. It keeps drilling up to the normal stuck limit.
+- **Ledges:** fixed a huge negative depth reading when an asteroid miner hovered over a ledge before touching rock.
+- **Performance:** planning detours around asteroids now has a time limit, which cuts down lag spikes near large asteroids and dead-end pockets.
+- These changes only apply to AutoMine in space. Planet mining is unchanged.
+
+See [Asteroids and space](Automining.md#asteroids-and-space-work-in-progress).
+
+### Mod compatibility
+- While you use a Ratwork screen, Ratwork blocks some game controls. It now releases only the controls it blocked itself and leaves blocks set by other mods alone.
+- This fixes left-clicks with empty hands closing menus in mods such as **WobblyHive**, **WobblyPrinter**, **WobblyHangar** and **WobblyVector**.
+- The same fix applies to the use and terminal keys and to multiplayer clients.
+
+See [Controls shared with other mods](Mod-Compatibility.md#controls-shared-with-other-mods).
+
+### Unloading at base
+- Fixed AutoMine ships waiting at the dock for a long time, showing **loadout refilling**, while ice slowly filled or burned in their O2/H2 generators.
+- The wait for the loadout to finish refilling is now limited to 2 minutes.
+- **DUMP ALL CARGO**, which AutoMine also uses, now unloads at a Ratwork base even when **Sorting** is off there. Locked containers and item filters are respected.
+- When a base doesn't take your cargo, the dump result now gives the real reason instead of always saying **no room**.
+
+See [Dumping cargo](Docking-and-Loadouts.md#dumping-cargo) and [Unloading and refilling at home](Automining.md#unloading-and-refilling-at-home).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.0.9**.
+
 ## Laser updates: December 29, 2026 (5:23 to 5:24 PM)
 
 **Ratwork Mining Laser** and **Ratwork Auto-Welding Laser** (5:23 PM) and **Ratwork Salvage Laser** (5:24 PM) were updated on the Workshop on December 29, 2026 (CST, America/Chicago). Earlier that afternoon, the Mining Laser also got a drift fix and a fixed head collision shell (3:23 PM).

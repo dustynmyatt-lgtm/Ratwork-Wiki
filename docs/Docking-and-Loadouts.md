@@ -16,11 +16,18 @@ nav_order: 1
 - "Unload when docked" picks what gets taken off (Ore and Ingots by default).
 - **REFUEL** fills tanks and charges batteries, then puts things back.
 - **LOCK / UNLOCK** and **RESERVE** a pad by ship name.
-- **DUMP ALL CARGO** is on CARGO > DUMP.
+- **DUMP ALL CARGO** is on CARGO > DUMP. See [Dumping cargo](#dumping-cargo).
 - **Carriers:** when the autopilot leaves a pad, it only releases the connector docked to the station or pad, never one holding a ship docked to the carrier. Miners docked to a carrier ride along. See [Autopilot](Autopilot.md).
 - **Platform connectors:** docking roll is fixed for connectors whose Up axis runs along the docking lane, such as the 5x1x5 Structural Platform Connector. The ship now lines up with the pad itself instead of spinning or drifting at the standoff.
 
 For automatic docking on vertical, angled, wall and ceiling ports on planets, and for choosing the ship's connector with the `[dock]` tag, see [Docking on planets](Autopilot.md#docking-on-planets).
+
+## Dumping cargo
+
+- **DUMP ALL CARGO** on **CARGO > DUMP** moves a docked ship's cargo to the grid it is docked to. Tap it, then tap **PRESS AGAIN TO DUMP**. AutoMine uses the same dump when a miner arrives home.
+- At a Ratwork base, this works even when **Sorting** is off at the base. Locked containers are left alone, and item filters are respected.
+- The separate continuous **DUMP ALL** on/off toggle still waits if the base has Sorting off.
+- The result shows how many items moved and how many are left. If items are left, it gives the reason: **no room** (the containers it can use are full), **no conveyor path**, **no cargo containers there**, **station did not take it**, or another reason such as an enemy grid.
 
 ## Station CARGO tab
 

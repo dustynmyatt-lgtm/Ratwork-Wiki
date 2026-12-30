@@ -38,6 +38,16 @@ If it still won't open:
 - Suit energy above 1%?
 - Key conflict? `/ratwork padkey list` and rebind.
 
+## A ship or AutoMine miner won't unload
+
+- Use **DUMP ALL CARGO** on the ship's **CARGO > DUMP** page. At a Ratwork base this works even when Sorting is off, and AutoMine uses it too.
+- The dump result says why any cargo was left aboard. Check the conveyor connection between the ship and the base, and make sure the base has unlocked containers that accept those items. See [Dumping cargo](Docking-and-Loadouts.md#dumping-cargo).
+- An AutoMine miner showing **loadout refilling** waits at most 2 minutes for its loadout. On versions before 3.0.9, ice moving through O2/H2 generators could keep it waiting longer.
+
+## Clicks close another mod's menu
+
+Update to Ratwork Logistics 3.0.9 or later and do a full game restart. Ratwork now releases only the controls it blocked itself. See [Controls shared with other mods](Mod-Compatibility.md#controls-shared-with-other-mods).
+
 ## Sorting isn't moving stuff
 
 - Sorting is off by default.

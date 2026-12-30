@@ -151,7 +151,15 @@ Flying to and around an asteroid in space:
 - If a deposit is on the far side of an asteroid, the miner can plan a route around the rock to reach it.
 - Miners starting close to rock can plan a way out instead of getting stuck.
 - Near the deposit, miners scan a wider area for ridges and overhangs, steer away from nearby rock and slow down as they get closer.
+- Planning detours around asteroids has a time limit, which cuts down lag spikes near large asteroids and dead-end pockets.
 - These changes only apply to AutoMine in space. Planet mining and normal autopilot flight are unchanged.
+
+Drilling into an asteroid in space:
+
+- **Drilling push:** in zero gravity, the miner pushes into the rock with up to 50% of its downward thrust, capped at 2 m/s², so small ion miners can get past minor friction. It eases off as it speeds up and brakes above 1 m/s.
+- **Deep ore:** asteroids often have a thick layer of stone over the ore. If the miner knows there is ore deeper in the shaft, it keeps drilling through slow progress up to the normal stuck limit (about 50 seconds), instead of giving up on the shaft as barren after about 8 seconds.
+- **Depth:** if the miner hovers over a ledge before touching rock, the depth reading stays within a normal range.
+- These drilling changes apply only in zero gravity. Planet mining is unchanged.
 
 ## Drill check
 
@@ -194,6 +202,12 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 - Miners coming home finish turning to line up their connector, move back to their spot, and then dock. On planets this applies to regular autopilot docking too. See [Docking on planets](Autopilot.md#docking-on-planets).
 - If a home pad stays busy for 3 minutes, an autominer tries another saved port.
 - A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).
+
+## Unloading and refilling at home
+
+- The miner unloads at a Ratwork base even when **Sorting** is off at that base. Locked containers and item filters are respected. See [Dumping cargo](Docking-and-Loadouts.md#dumping-cargo).
+- If some cargo stays aboard, the dump result says why, for example **no conveyor path** or **station did not take it**.
+- While the ship restocks, it can show **DOCKED · loadout refilling**. Ice slowly filling or burning in O2/H2 generators no longer keeps the miner waiting. The refill wait lasts at most 2 minutes; the miner may still wait to finish charging or refueling before it leaves.
 
 ## MINE stops on a route
 
