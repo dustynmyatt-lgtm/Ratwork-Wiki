@@ -7,49 +7,93 @@ nav_order: 6
 
 # Automining: miners that dig on their own
 
-**Short version:** dock a ship with drills (or a Ratwork Mining Laser) and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
+**Short version:** dock a ship with drills (or a Ratwork Mining Laser) and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING > AUTOMINE FLEET** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
 
-![OPS > AUTO-MINING, MINERS view on the base Hub](images/hub-ops-automining-miners.png)
+![OPS > AUTO-MINING, AUTOMINE FLEET page on the base Hub](images/hub-ops-automine-fleet.png)
 
-*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
 
 ## Getting started
 
 1. Build a miner: a ship with drills, or with a Ratwork [Mining Laser](Mining-Laser.md), plus a Ship Core and a Ratwork **Nav** block.
 2. Dock it at your base.
-3. On the base Hub, go to **OPS > AUTO-MINING**. The docked miner is listed on the **MINERS** view.
+3. On the base Hub, go to **OPS > AUTO-MINING > AUTOMINE FLEET**. Your docked miner is listed there.
 4. Tap **AUTOMINE** on that miner.
 
 The base scans for ore around itself, with no ore detector needed. Any ore can be the target, Ice included. The miner flies out, digs, comes back to the same pad, unloads everything, refills, charges up and goes again.
 
-## The MINERS view
+## Base pages
 
-Each miner is a card with its name, drill count, status and a badge: **RUNNING**, **STOPPED**, **RECALLING** or **HOME**. Tap a card to open that miner's settings.
+On a base, **OPS > AUTO-MINING** has two main pages. Both are available on the Control Hub, wristpad, holo HUD and LCDs.
 
-| Button | What it does |
+| Page | What it's for |
+|---|---|
+| [**AUTOMINE OPTIONS**](#automine-options) | Base-wide mining settings, no-mine zones and defaults for new miners. Opens the [DEPOSITS](#the-deposits-view) list and the MINING SURVEY map. |
+| [**AUTOMINE FLEET**](#automine-fleet) | Control every miner of the base, all at once or one by one, whether it's docked or out mining. |
+
+These replace the earlier **MINERS** and **BASE** tabs. DEPOSITS and MINING SURVEY are now opened from AUTOMINE OPTIONS.
+
+## AUTOMINE OPTIONS
+
+![OPS > AUTO-MINING, AUTOMINE OPTIONS page on the base Hub](images/hub-ops-automine-options.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+- **Scan status and SCAN NOW:** shows the latest scan and how many deposits it found. Every miner of the base uses this same deposit list. **SCAN NOW** starts a fresh scan.
+- **SCAN RANGE:** how far the base scans for ore, measured from the base Core.
+- **ON-DEMAND (all miners mine what the base is short of):** turns on-demand mining on or off for all of the base's miners. See [AUTO DEMAND](#auto-demand).
+- **SPLIT DEMAND:** on by default. Shares the ores the base is short of among your on-demand miners. See [SPLIT DEMAND](#split-demand).
+- **DEPOSITS** and **MINING SURVEY:** open the deposit list or the survey map. Use `< BACK TO AUTOMINE OPTIONS` to return.
+- **BASE (all miners)**, **NO-MINE ZONES:** the safe radius and areas where miners shouldn't dig. See [Zones](#zones).
+- **DEFAULTS FOR NEW MINERS:** **DEFAULT ORE**, **COME HOME AT CARGO**, and the battery and hydrogen levels before leaving the pad.
+
+Scroll down to see the rest of the page on smaller screens.
+
+<a id="the-miners-view"></a>
+
+## AUTOMINE FLEET
+
+Lists each miner of the base once, docked or out mining. A ship with two Cores still appears only once. Each miner is a card with its name, drill count, status, cargo, battery, current ore list and on-demand setting, plus a badge: **RUNNING**, **STOPPED**, **RECALLING** or **HOME**. Tap a card outside its buttons to open that miner's settings.
+
+Commands on this page work while miners are away from the base.
+
+| Top bar | What it does |
+|---|---|
+| **SEND ALL** | Starts automining on every eligible miner docked at the base that you may control. |
+| **SET ORE ALL** | Opens ore choices under the top bar to change the ore list for all miners. |
+| **RECALL ALL** | Calls the base's miners home. |
+| **ON-DEMAND ALL** | Turns on-demand mining on for all miners, or off if every miner already has it on. |
+
+| Miner button | What it does |
 |---|---|
 | **AUTOMINE** | Shown on a docked miner that isn't automining yet. Starts it. |
 | **START** | Starts or resumes an autominer. |
 | **ABORT** | Drills off, climb out, and hold right there. |
 | **RECALL** | Climb out, fly home, dock, unload and stay. |
+| **ORE** | Opens ore choices right under that miner. |
+| **ON-DEMAND** | Turns [AUTO DEMAND](#auto-demand) on or off for that miner. When it's on and the base has assigned an ore, the card shows it, for example `DEMAND: Iron`. |
 
-Above the list: **SEND ALL**, **SCAN NOW**, a sort toggle (**SORT: NAME** / **SORT: HAULED**), **SCAN RANGE** (measured from the base Core) and **SAFE RADIUS (own grids)**. The combined **MINE LOG** for all miners is at the bottom.
+In the ore choices, tap an ore to add or remove it. The numbers show the priority order. Tap **ANY** to clear the list so the miner can mine anything, and **CLOSE** when you're done. Narrow screens shorten some ON-DEMAND labels to **DEMAND**.
+
+Use **SORT: NAME** / **SORT: HAULED** to change the order of the list. The combined **MINE LOG** for all miners is at the bottom.
 
 ## The DEPOSITS view
 
-![OPS > AUTO-MINING, DEPOSITS view on the base Hub](images/hub-ops-automining-deposits.png)
+Open **AUTOMINE OPTIONS > DEPOSITS**.
 
-*Simulated preview. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+![OPS > AUTO-MINING, DEPOSITS list opened from AUTOMINE OPTIONS](images/hub-ops-automine-deposits.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
 
 Lists what the scan found, with distance, rough size and status (for example **NEW**, **MINING**, **DEPLETED** or **EXCLUDED**).
 
 - Tap a deposit to put a **GPS** marker on it.
-- Tap a miner on **MINERS** first, then **SEND** on a deposit to send that miner there.
+- Tap a miner on **AUTOMINE FLEET** first, then open **AUTOMINE OPTIONS > DEPOSITS** and tap **SEND** on a deposit to send that miner there.
 - **ALLOW** shows on a deposit that is excluded because it sits inside the safe radius, if you want it mined anyway.
 - **Grouped deposits:** patches of the same ore within 180 m of each other on the same planet or asteroid are shown as one entry, with the number of patches. The list shows up to 24 entries and shares them across different ores, so common ores such as Ice don't hide the others.
 - **SCAN NOW** starts a fresh scan. The sort toggle switches between **SORT: PRIORITY** and **SORT: DISTANCE**.
 
-**MINING SURVEY** shows the base, deposits, miners and no-mine zones from above, up to 150 deposits. **BASE** holds the settings that apply to every miner, plus the no-mine zones.
+**MINING SURVEY**, also opened from **AUTOMINE OPTIONS**, shows the base, deposits, miners and no-mine zones from above, up to 150 deposits.
 
 ### ORE FILTER
 
@@ -62,6 +106,7 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 
 ## Ore scan and ore picks
 
+- **Shared scan:** all miners of a base use the base's deposit scan and choose from the same deposit list.
 - **Scan range:** the ore scan covers the widest range set on the base or on any miner, out to 5 km. It samples more finely than before, so far deposits aren't missed.
 - **Scan length:** the scan covers the full scan range, including when Ore Priority is set to **ANY**, so ores farther away are found even when there is a lot of Ice nearby.
 - **Depth check:** on planets, the survey checks ore and ice at the same level of detail the miner uses when digging. A deposit that appeared too deep is moved to its real depth, or dropped if the ore isn't there.
@@ -69,7 +114,7 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 
 ### AUTO DEMAND
 
-**AUTO DEMAND** is a per-miner switch, off by default. Turn it on in that miner's own settings: on the miner, open **OPS > AUTO-MINING > AUTOMINER SETTINGS** (the page is titled **THIS MINER**), or tap the miner on the base **MINERS** view. The button reads **AUTO DEMAND (mine what the base is short of): ON/OFF**.
+**AUTO DEMAND** is a per-miner switch, off by default. Turn it on in that miner's own settings: on the miner, open **OPS > AUTO-MINING > AUTOMINER SETTINGS** (the page is titled **THIS MINER**), or tap the miner on the base **AUTOMINE FLEET** page. You can also use the **ON-DEMAND** button on the miner's card there, or **ON-DEMAND ALL** to switch all miners together. In the miner's settings, the button reads **AUTO DEMAND (mine what the base is short of): ON/OFF**.
 
 - When it's on, the miner goes after the ores your base is short of first. The shortage comes from what your assemblers have queued and your autocraft quotas, minus the ingots in stock. Raw ore already sitting in base cargo or the refineries counts as the ingots it will make, so miners don't go after ore you already have.
 - After the needed ores, the miner falls back to its own ore priority list (or mines anything, if its list is empty).
@@ -78,6 +123,14 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 - **No ore in range:** if there's no ore for a miner in range, it stays docked and writes why in its automining log.
 - **Before launch:** on planets, the base checks for a spot over the deposit where the miner is allowed to dig and can reach the ore. If there is no ore the miner can dig, it doesn't launch to that deposit.
 - **Empty deposits:** if a miner reaches a deposit and finds nothing worth digging, that deposit is blacklisted and skipped from then on. After two empty trips in a row, the miner rests for 10 minutes instead of burning fuel.
+
+### SPLIT DEMAND
+
+**SPLIT DEMAND** on **AUTOMINE OPTIONS** is on by default. When two or more miners have **ON-DEMAND** on, the base gives each one a different ore it is short of, starting with the biggest shortage. If there are more on-demand miners than shortages, the extra miners are shared across the shortages, with the bigger shortages getting more of them.
+
+- **AUTOMINE FLEET** shows each on-demand miner's assigned ore, for example `DEMAND: Iron`.
+- A miner keeps its assigned ore until it picks its next deposit. If that ore is no longer needed, or miners are added or removed, it can get a new ore at that point.
+- Turn **SPLIT DEMAND** off and each on-demand miner chooses from the base's shortages on its own, as before. A single on-demand miner also works as before.
 
 ## How a miner digs
 
@@ -171,15 +224,15 @@ Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad
 
 ## Miner settings
 
-Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. The **BASE** view holds defaults for new miners.
+Each miner keeps its own settings: ore picks, range, **COME HOME AT CARGO**, battery and H2 levels, **LIFT MARGIN**, dig face, **DELIVER TO** pad, **RETREAT ON HOSTILES** (on by default) and **CHAT UPDATES**. [**AUTOMINE OPTIONS**](#automine-options) holds defaults for new miners.
 
 The - and + buttons work on every Auto Mining setting, including **Laser: Filter Stone** and **LIFT MARGIN**. **DIG FACE** on the miner's own **MINE** tab shows the miner's saved setting, and **LIFT MARGIN** and **LASER: FILTER STONE** opened from the base Hub show that miner's saved settings rather than the defaults. "Dump stone when too heavy" has been removed: auto mining never throws anything out, it just heads home when it's full.
 
 ## Zones
 
 - **SAFE RADIUS (own grids)**, the exclusion range, keeps miners from digging near your own or your faction's grids, including your base's own grid. The default is 175 m.
-- Add your own no-mine zones on the **BASE** view with **+ ZONE HERE** or **+ ZONE AT GPS**, and remove one with **X**.
-- To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **DEPOSITS**. The miner honors this when it chooses where to dig, for Ice as well as other ores. You can't use **ALLOW** to dig inside a no-mine zone you added yourself.
+- Add your own no-mine zones on **AUTOMINE OPTIONS** with **+ ZONE HERE** or **+ ZONE AT GPS**, and remove one with **X**.
+- To mine a deposit inside the safe radius anyway, tap **ALLOW** on it in **AUTOMINE OPTIONS > DEPOSITS**. The miner honors this when it chooses where to dig, for Ice as well as other ores. You can't use **ALLOW** to dig inside a no-mine zone you added yourself.
 - The miner checks the top layers of the ground closely, so thin layers of ice or ore near the surface aren't missed.
 
 ## Terrain on the way

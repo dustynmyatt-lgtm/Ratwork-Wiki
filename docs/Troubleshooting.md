@@ -48,6 +48,14 @@ If it still won't open:
 
 Update to Ratwork Logistics 3.0.9 or later and do a full game restart. Ratwork now releases only the controls it blocked itself. See [Controls shared with other mods](Mod-Compatibility.md#controls-shared-with-other-mods).
 
+## Clicking a Ratwork screen opens the LCD edit window
+
+Update to Ratwork Logistics 3.0.10 or later and do a full game restart. This fixes touch failing when another mod releases left-click, including on AQD Banner LCDs. See [Touch on any screen](Screens-and-LCDs.md#touch-on-any-screen).
+
+## Turrets on my base are switched off
+
+If the base is static and the Threat Board is clear, **IDLE TURRETS OFF** may have switched them off to save performance. They switch back on when there's a threat or the base takes damage. To stop this, turn the option off on **SYS > WEAPONS**. See [Idle turrets off](Defense.md#idle-turrets-off).
+
 ## Sorting isn't moving stuff
 
 - Sorting is off by default.

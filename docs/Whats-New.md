@@ -7,6 +7,38 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.0.10: December 30, 2026 (7:31 PM)
+
+**Ratwork Logistics 3.0.10** was updated on the Workshop on December 30, 2026, at 7:31 PM CST (America/Chicago). It reorganizes the base automining screens, shares mining demand among miners, switches off idle turrets on static bases, and adds a personal screen brightness setting.
+
+### Automining: two pages
+- **OPS > AUTO-MINING** on a base now has two main pages, **AUTOMINE OPTIONS** and **AUTOMINE FLEET**, on the Control Hub, wristpad, holo HUD and LCDs.
+- **AUTOMINE OPTIONS** holds the scan status, **SCAN NOW**, scan range, safe radius, no-mine zones and defaults for new miners, including the default ore. **DEPOSITS** and **MINING SURVEY** open from this page.
+- **AUTOMINE FLEET** lists every miner, docked or out mining. Use the top bar to send, set ores, recall or switch on-demand mining for all miners, or use the buttons on each miner's row. Commands work while miners are away from the base.
+- New **SPLIT DEMAND** option, on by default: two or more on-demand miners are given different ores the base is short of, starting with the biggest shortage. Extra miners join the same shortages.
+- Fixed a miner showing up twice when its ship has two Cores.
+
+See [Base pages](Automining.md#base-pages) and [SPLIT DEMAND](Automining.md#split-demand).
+
+### Base defense
+- New **IDLE TURRETS OFF** option on **SYS > WEAPONS**, on by default for static bases. After the Threat Board has been **CLEAR** for 30 seconds (adjustable from 5 to 600 seconds), turrets switch off to save performance.
+- Turrets switch back on immediately on a threat or damage, or when you turn the option off. Only turrets Ratwork switched off are restored. Turrets that reach beyond the Threat Board's 2.5 km range stay on.
+
+See [Idle turrets off](Defense.md#idle-turrets-off).
+
+### Screens
+- New **Brightness** row on **HOME > SETTINGS**. Use **-** and **+** to set it between 50% and 200% in steps of 10 percentage points. The default, 100%, keeps the current look. It is saved on your own PC and only changes your screens.
+
+See [Screen brightness](Screens-and-LCDs.md#screen-brightness).
+
+### Touch fix
+- Fixed touch on Ratwork screens, such as AQD Banner LCDs, failing when another mod releases left-click. Ratwork keeps its own click and F blocks active while you aim at a screen, without affecting other mods.
+
+See [Touch on any screen](Screens-and-LCDs.md#touch-on-any-screen).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.0.10**.
+
 ## Ratwork Logistics 3.0.9: December 30, 2026 (5:04 PM)
 
 **Ratwork Logistics 3.0.9** was updated on the Workshop on December 30, 2026, at 5:04 PM CST (America/Chicago). It improves asteroid automining, fixes a control conflict with other mods, and makes unloading at your base more reliable.

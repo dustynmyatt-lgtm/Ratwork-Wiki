@@ -18,6 +18,18 @@ Ratwork screens can be shown in 7 languages: English, Español, Deutsch, Рус�
 - It covers the Control Hub, standalone LCD apps, the wristpad, Options/Settings, alerts, menus, scroll lists, and ore, ingot and component names.
 - The Setup screens, their buttons and the language picker tiles and flags are sized to be easy to read on LCDs.
 
+## Screen brightness
+
+Open **HOME > SETTINGS** and go to the **Brightness** row, below **Holo opacity**. Tap **-** or **+** to lower or raise the brightness in steps of 10 percentage points, from **50%** to **200%**.
+
+![HOME > SETTINGS with the Brightness row and - and + buttons](images/hub-home-settings-brightness.png)
+
+*Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
+
+- The default is **100%**, which leaves the screens looking the same as before this setting was added.
+- It changes the wristpad, holo HUD, ship pad and Ratwork LCD apps.
+- It is saved on your own PC and only changes your screens. Other players keep their own brightness.
+
 ## Rat Tap
 
 From 3.0.0, Ratwork uses its own touch engine, called **Rat Tap**. It does the aiming and clicking itself. Every LCD, Core, wristpad and holo works out of the box.
@@ -72,6 +84,8 @@ Mount an Ores, Autocraft, Power (and so on) LCD on a refinery, assembler, reacto
 - Touch works on every vanilla screen: inset LCDs, corner, curved and transparent LCDs, cockpits, seats, consoles and button panels.
 - Modded screens, such as banner LCDs, learn their touch area from the block itself the first time you aim at them, so they should just work.
 - Really tiny screens, like button-panel keys and small console panels, show a clean little card with the app name, its status and a fill bar instead of a squished app. Use a bigger LCD for the full app.
+
+As of 3.0.10, while you aim at a Ratwork screen, Ratwork keeps its own left-click and F blocks active. This fixes touch failing on Ratwork screens, such as AQD Banner LCDs, when another mod released left-click: the click could open the LCD's edit window instead of pressing the screen. Other mods' controls are not affected. See [Controls shared with other mods](Mod-Compatibility.md#controls-shared-with-other-mods).
 
 ## Corner and odd-shaped LCDs
 

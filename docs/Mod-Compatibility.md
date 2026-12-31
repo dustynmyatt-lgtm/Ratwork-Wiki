@@ -36,6 +36,8 @@ Only one copy of Ratwork runs. A second copy stays idle.
 
 While you use a Ratwork screen, Ratwork blocks some game controls so you don't fire or act behind the screen. When you finish, Ratwork releases only the controls it blocked itself. If another mod has blocked a control, such as left-click, use or the terminal key, Ratwork leaves that block in place. This applies to the host and to multiplayer clients.
 
+From 3.0.10, Ratwork also keeps re-applying its own click and use blocks while you aim at a Ratwork screen. If another mod releases the same control, touch on Ratwork screens (including AQD Banner LCDs) keeps working, and Ratwork still doesn't release controls blocked by other mods.
+
 If clicks in another mod's menu close it when your hands are empty, make sure you are on Ratwork Logistics 3.0.9 or later.
 
 ## See also
