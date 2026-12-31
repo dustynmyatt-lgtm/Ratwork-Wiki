@@ -16,6 +16,7 @@ Ratwork screens can be shown in 7 languages: English, Español, Deutsch, Рус�
 - Pick your language on the Setup screen, at the top of **HOME > SETTINGS** (the **LANGUAGE** picker), or with **Language** in **SYS > TUNE**.
 - The choice is saved on your own PC, not on the Core, so it only changes your screens. It follows you across ships and servers, and other players keep their own language.
 - It covers the Control Hub, standalone LCD apps, the wristpad, Options/Settings, alerts, menus, scroll lists, and ore, ingot and component names.
+- Automining messages are translated too. Ship and grid names stay as you set them.
 - The Setup screens, their buttons and the language picker tiles and flags are sized to be easy to read on LCDs.
 
 ## Screen brightness

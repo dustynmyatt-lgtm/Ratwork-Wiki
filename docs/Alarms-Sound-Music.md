@@ -21,6 +21,10 @@ In multiplayer, the selected sound (and its volume and loop) are set first, and 
 
 When several different alerts first appear in the very same moment, only the most severe is voiced. That's on purpose, so you don't get a wall of speech.
 
+## Muting miners
+
+Turn on **MUTE MINERS** on a base's **OPS > AUTO-MINING > AUTOMINE FLEET** page to silence the Ratwork voice lines and alert sounds of automining miners. It's off by default, saved on your own PC, and only affects you. See [AUTOMINE FLEET](Automining.md#automine-fleet).
+
 ## Ratwork Alarm
 
 - Critical = klaxon, Warning = beep, Info = chime. Info is muted by default.

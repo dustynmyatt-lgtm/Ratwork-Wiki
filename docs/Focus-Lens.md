@@ -48,6 +48,10 @@ Turning lens use on or off changes whether the lens can be crafted. **Reload the
 - The laser takes lenses from its own inventory first, then from connected cargo.
 - If no lens can be found, the laser pauses and shows **NEEDS FOCUS LENS**. It carries on by itself once a lens is available.
 
+## Focus Lenses on automining miners
+
+With Focus Lenses turned on, Ratwork Logistics automining miners top up spare lenses from the base before launch, take spares from their own cargo during a run, and return home when they run out. Set the amount with **SPARE LENSES** on **AUTOMINE OPTIONS**. See [Focus Lenses in Automining](Automining.md#focus-lenses).
+
 ## Building a Focus Lens
 
 - The Focus Lens is on the **Components** tab of every assembler, including the Basic Assembler and Survival Kit.

@@ -7,6 +7,45 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.1.0: December 31, 2026 (4:55 AM)
+
+**Ratwork Logistics 3.1.0** was updated on the Workshop on December 31, 2026, at 4:55 AM CST (America/Chicago). It adds fleet enrollment and management for up to 24 miners per base, adjustable launch and docking limits, and automatic Focus Lens restocking.
+
+### Mining fleet
+- New **ENROLL** button on **AUTOMINE FLEET** lists nearby ships you can add. A docked miner saves its pad as its home pad, and at home it docks only at that pad.
+- Each Fleet row has **ACTIVE / INACTIVE**, **REMOVE** (tap twice to confirm) and **LOCATE**. Rows explain why an action was refused and when a miner Core is in standby, off or has an error.
+- Fleet-wide buttons include every miner assigned to the base, skipping inactive miners except for **RECALL ALL**. A base no longer controls another base's miners. Miners whose Core is gone are removed after 2 minutes.
+- **ABORT** now ends the job and sends the miner home.
+- Miners spread out across deposits and keep clear of each other's ships and laser beams.
+- New **HOSTILE HOLD** switch, on by default, and more detailed cards for miners waiting because of hostiles.
+- New personal **MUTE MINERS** switch, off by default.
+
+See [AUTOMINE FLEET](Automining.md#automine-fleet) and [Enrolling miners and home pads](Automining.md#enrolling-miners-and-home-pads).
+
+### Launching, docking and returning
+- New **LAUNCH LIMIT** and **DOCKING LIMIT** settings: 1, 2, 3, 4, 6, 8 or **OFF**. Both default to 1.
+- Returning miners wait at holding points and show their place in line on their antenna. Miners low on fuel get priority to land.
+- Waiting or making way for another miner no longer counts as stalled or sends a MAYDAY.
+- Miners return home as soon as their cargo is full. A laser miner that gets no ore for 60 seconds also returns home.
+- A miner climbing out of the base no longer detours around the base itself.
+- Routine automining messages stay in the log and on the Fleet row, instead of repeating chat sounds.
+
+See [Launching and docking traffic](Automining.md#launching-and-docking-traffic).
+
+### Laser mining and Focus Lenses
+- Laser miners use their own laser range and move down when the ore is out of reach, as far as is safe. The **MINE** plan line shows how deep the laser can reach.
+- When Focus Lenses are enabled, miners top up spare lenses before launch (**SPARE LENSES**, 0–10, default 3 per laser, adjusted by laser tier). They use spares from their own cargo and return home when none are left.
+
+See [Mining with a Mining Laser](Automining.md#mining-with-a-mining-laser) and [Focus Lenses](Automining.md#focus-lenses).
+
+### Screens
+- New and changed automining messages are translated into Spanish, Russian, German, French, Portuguese and Turkish.
+- On **AUTOMINE FLEET**, only the button under the cursor is highlighted on an expanded miner card, instead of the whole card lighting up.
+- **RECALL ALL** and the row **RECALL** buttons are readable again.
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.1.0**.
+
 ## Ratwork Logistics 3.0.10: December 30, 2026 (7:31 PM)
 
 **Ratwork Logistics 3.0.10** was updated on the Workshop on December 30, 2026, at 7:31 PM CST (America/Chicago). It reorganizes the base automining screens, shares mining demand among miners, switches off idle turrets on static bases, and adds a personal screen brightness setting.

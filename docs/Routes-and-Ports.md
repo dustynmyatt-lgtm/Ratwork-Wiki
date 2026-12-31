@@ -15,7 +15,7 @@ nav_order: 2
 - **SET HOME** marks your home connector. **RETURN HOME** takes you there.
 - The Route page (**OPS > ROUTE**) has its own **RETURN HOME** button. One tap sends the ship home to dock. It's greyed out if no home is set.
 - A connector on another ship, such as a carrier, can be a home too, and it follows the carrier. **RETURN HOME** then waits beside the carrier while it moves and docks once it stops. **ADD PORT** accepts carrier connectors as well. If SET HOME fails, it tells you the reason.
-- If a home pad stays busy for 3 minutes, an autominer tries another saved port.
+- An [autominer](Automining.md#enrolling-miners-and-home-pads) at home only docks at its own enrolled pad. If that pad is occupied, it waits and its Fleet card shows which ship is using the pad.
 - **Travel to Port** flies to any saved port and docks.
 - For how the autopilot lines up on planet ports and picks which of the ship's connectors to use, see [Docking on planets](Autopilot.md#docking-on-planets).
 - A plain GPS is just a fly-to. If someone's parked on the pad she holds off and tells you.

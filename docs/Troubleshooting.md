@@ -38,6 +38,14 @@ If it still won't open:
 - Suit energy above 1%?
 - Key conflict? `/ratwork padkey list` and rebind.
 
+## An AutoMine miner won't launch or is waiting
+
+- **NEEDS FOCUS LENS:** the miner has no [Focus Lenses](Automining.md#focus-lenses). Put lenses in the base storage or the miner, or check whether Focus Lenses are meant to be on in your world.
+- **HOSTILES NEAR** or **HOSTILE HOLD:** the card names the hostile. See [Hostiles](Automining.md#hostiles).
+- **INACTIVE:** switch the miner back to active on **AUTOMINE FLEET**.
+- **Waiting to dock:** the miner is waiting for its turn or for its [home pad](Automining.md#enrolling-miners-and-home-pads) to free up. Check its antenna status and its card on **AUTOMINE FLEET**. See [Launching and docking traffic](Automining.md#launching-and-docking-traffic).
+- **ENROLL refuses a ship:** check that the ship isn't already enrolled at another base, that the chosen pad isn't another miner's home, and that the base has fewer than 24 miners.
+
 ## A ship or AutoMine miner won't unload
 
 - Use **DUMP ALL CARGO** on the ship's **CARGO > DUMP** page. At a Ratwork base this works even when Sorting is off, and AutoMine uses it too.

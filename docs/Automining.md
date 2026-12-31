@@ -9,6 +9,8 @@ nav_order: 6
 
 **Short version:** dock a ship with drills (or a Ratwork Mining Laser) and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING > AUTOMINE FLEET** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
 
+**On this page:** [Getting started](#getting-started) · [AUTOMINE OPTIONS](#automine-options) · [AUTOMINE FLEET](#automine-fleet) · [Enrollment and home pads](#enrolling-miners-and-home-pads) · [Launching and docking](#launching-and-docking-traffic) · [Hostiles](#hostiles) · [Focus Lenses](#focus-lenses) · [Sharing deposits](#miners-sharing-deposits) · [Laser mining](#mining-with-a-mining-laser)
+
 ![OPS > AUTO-MINING, AUTOMINE FLEET page on the base Hub](images/hub-ops-automine-fleet.png)
 
 *Simulated preview made from the mod's screen layout code. Not an in-game screenshot, so fonts and spacing are close but not exact.*
@@ -18,7 +20,7 @@ nav_order: 6
 1. Build a miner: a ship with drills, or with a Ratwork [Mining Laser](Mining-Laser.md), plus a Ship Core and a Ratwork **Nav** block.
 2. Dock it at your base.
 3. On the base Hub, go to **OPS > AUTO-MINING > AUTOMINE FLEET**. Your docked miner is listed there.
-4. Tap **AUTOMINE** on that miner.
+4. Tap **AUTOMINE** on that miner, or use [**ENROLL**](#enrolling-miners-and-home-pads) to add a nearby ship first.
 
 The base scans for ore around itself, with no ore detector needed. Any ore can be the target, Ice included. The miner flies out, digs, comes back to the same pad, unloads everything, refills, charges up and goes again.
 
@@ -43,6 +45,9 @@ These replace the earlier **MINERS** and **BASE** tabs. DEPOSITS and MINING SURV
 - **SCAN RANGE:** how far the base scans for ore, measured from the base Core.
 - **ON-DEMAND (all miners mine what the base is short of):** turns on-demand mining on or off for all of the base's miners. See [AUTO DEMAND](#auto-demand).
 - **SPLIT DEMAND:** on by default. Shares the ores the base is short of among your on-demand miners. See [SPLIT DEMAND](#split-demand).
+- **DOCKING LIMIT** and **LAUNCH LIMIT:** how many miners can dock or launch at the same time. Both default to 1. See [Launching and docking traffic](#launching-and-docking-traffic).
+- **HOSTILE HOLD:** on by default. Keeps miners at the base while hostiles are near. See [Hostiles](#hostiles).
+- **SPARE LENSES** (under **BASE (all miners)**): spare [Focus Lenses](#focus-lenses) each laser carries, 3 by default.
 - **DEPOSITS** and **MINING SURVEY:** open the deposit list or the survey map. Use `< BACK TO AUTOMINE OPTIONS` to return.
 - **BASE (all miners)**, **NO-MINE ZONES:** the safe radius and areas where miners shouldn't dig. See [Zones](#zones).
 - **DEFAULTS FOR NEW MINERS:** **DEFAULT ORE**, **COME HOME AT CARGO**, and the battery and hydrogen levels before leaving the pad.
@@ -53,29 +58,77 @@ Scroll down to see the rest of the page on smaller screens.
 
 ## AUTOMINE FLEET
 
-Lists each miner of the base once, docked or out mining. A ship with two Cores still appears only once. Each miner is a card with its name, drill count, status, cargo, battery, current ore list and on-demand setting, plus a badge: **RUNNING**, **STOPPED**, **RECALLING** or **HOME**. Tap a card outside its buttons to open that miner's settings.
+Lists each miner of the base once, docked or out mining. A base can run up to **24 miners**. A ship with two Cores still appears only once. Each miner is a card with its name, drill count, home pad, status, cargo, battery, current ore list and on-demand setting, plus a badge: **RUNNING**, **STOPPED**, **RECALLING**, **HOME** or **INACTIVE**. Tap a card outside its buttons to open that miner's settings.
 
-Commands on this page work while miners are away from the base.
+Commands on this page work while miners are away from the base. Fleet-wide commands include every miner assigned to that base, except inactive miners (see **ACTIVE / INACTIVE** below). A base doesn't control miners that belong to another base.
 
 | Top bar | What it does |
 |---|---|
-| **SEND ALL** | Starts automining on every eligible miner docked at the base that you may control. |
+| **SEND ALL** | Starts automining on every eligible miner docked at the base that you may control. Reports how many miners couldn't start and why. |
 | **SET ORE ALL** | Opens ore choices under the top bar to change the ore list for all miners. |
-| **RECALL ALL** | Calls the base's miners home. |
+| **RECALL ALL** | Calls the base's miners home, including inactive ones. |
 | **ON-DEMAND ALL** | Turns on-demand mining on for all miners, or off if every miner already has it on. |
+| **HOSTILE HOLD** | Turns waiting at the base because of hostiles on or off. See [Hostiles](#hostiles). |
+| **MUTE MINERS** | Silences the Ratwork voice lines and alert sounds of automining miners. Off by default, so sounds play. It's saved on your own PC and only affects you. |
+| **ENROLL** | Lists nearby ships that aren't enrolled. The number in brackets is how many are available. See [Enrolling miners and home pads](#enrolling-miners-and-home-pads). |
 
 | Miner button | What it does |
 |---|---|
 | **AUTOMINE** | Shown on a docked miner that isn't automining yet. Starts it. |
 | **START** | Starts or resumes an autominer. |
-| **ABORT** | Drills off, climb out, and hold right there. |
+| **ABORT** | Ends the mining job and sends the miner home. If it's already docked, it just clears the job. |
 | **RECALL** | Climb out, fly home, dock, unload and stay. |
 | **ORE** | Opens ore choices right under that miner. |
 | **ON-DEMAND** | Turns [AUTO DEMAND](#auto-demand) on or off for that miner. When it's on and the base has assigned an ore, the card shows it, for example `DEMAND: Iron`. |
 
+Below those buttons, each miner has three more:
+
+| Miner button | What it does |
+|---|---|
+| **ACTIVE · SET INACTIVE** / **INACTIVE · SET ACTIVE** | Switches the miner between active and inactive. An inactive miner stays on the list but fleet-wide commands skip it, except **RECALL ALL**. Making a docked miner inactive keeps it docked; making an out-mining miner inactive sends it home. Set it back to **ACTIVE** before starting it again. |
+| **REMOVE** | Removes the miner from the base and ends its mining job, even if it's away. Tap **REMOVE**, then tap **CONFIRM REMOVE** within 6 seconds. |
+| **LOCATE** | Adds a GPS marker at the miner's current position, only for the player who tapped the button. |
+
+If a miner refuses a Fleet action, its row shows the reason. The row also explains when the miner's Core is in standby, off or has an error. Miners whose Core no longer exists are removed from the list after 2 minutes. Miners that are only unloaded or out of range stay on the list.
+
 In the ore choices, tap an ore to add or remove it. The numbers show the priority order. Tap **ANY** to clear the list so the miner can mine anything, and **CLOSE** when you're done. Narrow screens shorten some ON-DEMAND labels to **DEMAND**.
 
 Use **SORT: NAME** / **SORT: HAULED** to change the order of the list. The combined **MINE LOG** for all miners is at the bottom.
+
+## Enrolling miners and home pads
+
+1. Dock the miner at the base pad you want it to use. Give each miner its own pad.
+2. On the base Hub, open **OPS > AUTO-MINING > AUTOMINE FLEET** and tap **ENROLL**.
+3. Find the ship in the list and tap **ENROLL** beside it. The list shows ships available to you that are docked at the base, connected to it, or within 300 m of the base Core.
+4. Tap **START** on the miner, or use **SEND ALL**, when you want it to go mining.
+
+Enrolling a docked miner saves the pad it's on as its operating pad. The miner launches from that pad, unloads there, and returns there when recalled. **DELIVER TO** is set to the same pad, and the miner's Fleet row shows it. If another miner already uses that pad as its home, dock the new ship on a different pad. If the fleet is already full, the miner isn't added and the base tells you why.
+
+At its home base, each miner docks only at its own enrolled pad. If its pad is occupied, the miner waits and its card shows which ship is using the pad.
+
+**To change a miner's home pad:** recall the miner, **REMOVE** it from the fleet, dock it on the new pad and enroll it again.
+
+## Launching and docking traffic
+
+Set these on **AUTOMINE OPTIONS**. Tap a button to cycle through **1, 2, 3, 4, 6, 8** and **OFF** (no limit). Both default to **1**, and both are saved for that base.
+
+| Setting | What it does |
+|---|---|
+| **LAUNCH LIMIT** | How many miners can climb out at once. At 1, each miner climbs to its own departure height and the next one launches after the previous one clears. |
+| **DOCKING LIMIT** | How many returning miners can fly in to dock at once. Other miners wait at separate holding points near the base. Miners whose landing paths conflict still take turns. With **OFF**, each miner flies straight to its own pad. |
+
+- A miner climbing out of the base doesn't treat the base itself as an obstacle to detour around.
+- **Low fuel:** a waiting miner that's low on fuel gets priority to land. If too many are low, every waiting miner is cleared to fly straight to its own pad.
+- **Antenna status:** while a miner waits, its antenna shows its place in line, for example `WAITING TO DOCK · #3 in line`. The number changes as the line moves. The antenna can also show `PRIORITY LANDING` or `CLEARED TO LAND`, and it goes back to its normal name once the miner docks.
+- Waiting or making way for another miner doesn't count as stalled and doesn't send a MAYDAY.
+
+## Hostiles
+
+**HOSTILE HOLD** is on both **AUTOMINE OPTIONS** and **AUTOMINE FLEET**. It's on by default and saved with the base.
+
+- **On:** miners that are waiting because of hostiles stay at the base. They use the base's threat board, so their cards agree with the base threat status. A waiting miner's card shows the hostile's name and distance under **HOSTILES NEAR**.
+- After the threat is gone, the miner waits another 90 seconds. During that time the card says **HOSTILE HOLD** and names the last hostile.
+- **Off:** miners waiting at the base because of hostiles launch right away. This only changes waiting at the base; miners out in the field still retreat if their own **RETREAT ON HOSTILES** setting is on.
 
 ## The DEPOSITS view
 
@@ -112,6 +165,14 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 - **Depth check:** on planets, the survey checks ore and ice at the same level of detail the miner uses when digging. A deposit that appeared too deep is moved to its real depth, or dropped if the ore isn't there.
 - **A miner's ore list is exclusive.** If you set a miner to Gold > Magnesium, it only goes after Gold or Magnesium. Ore that isn't on its list is never picked, even if nothing on the list is close. Leave the list empty and the miner mines anything. Miner screens spell out the order, for example "Gold > Magnesium only".
 
+### Miners sharing deposits
+
+- Miners of the same base keep apart when picking deposits. A miner won't take a spot too close to another miner's target or ship, so fleet-mates don't set off the laser safety pause (which happens when another ship is within 30 m of the beam).
+- Miners spread out across separate deposits. They share a deposit only when both ships and both laser paths can stay clear of each other.
+- If nearby deposits are taken, a miner goes to another available deposit farther away. An airborne miner that finds no available deposit returns home.
+- A miner blocked by another miner for 20–35 seconds resumes, or returns home if it's still blocked.
+- A miner whose laser stays paused because of another miner moves to a different deposit.
+
 ### AUTO DEMAND
 
 **AUTO DEMAND** is a per-miner switch, off by default. Turn it on in that miner's own settings: on the miner, open **OPS > AUTO-MINING > AUTOMINER SETTINGS** (the page is titled **THIS MINER**), or tap the miner on the base **AUTOMINE FLEET** page. You can also use the **ON-DEMAND** button on the miner's card there, or **ON-DEMAND ALL** to switch all miners together. In the miner's settings, the button reads **AUTO DEMAND (mine what the base is short of): ON/OFF**.
@@ -141,7 +202,7 @@ To show everything again, tap **SHOW ALL ORES**. Tap **SCAN NOW** to include a p
 - The centre of the ship lines up on each shaft. Each shaft reads its own ground height and ore depth, so uneven ground is fine, and it digs down through all of its ore, stone above it included.
 - A shaft only counts as done when its ore is gone, and a half-dug shaft is always finished first.
 - Every time it leaves a shaft it climbs straight out first, then moves across.
-- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads. An unfinished stop is only resumed for the same ore.
+- When cargo is full, or it's too heavy to climb out with a good margin, it climbs out right away, flies home, unloads and comes back to the same shaft. It never throws ore away out in the field. Progress is saved across trips and reloads. An unfinished stop is only resumed for the same ore.
 - If a miner sits still or digs without getting deeper, it writes a "no progress" line in its automining log with what it's doing. After a while it gives up on that shaft, climbs out and tries again later.
 - When some shafts have the ore at or near the surface, miners start on those instead of shafts where the ore is buried under stone.
 - Miners keep enough battery for the climb straight out of the shaft plus what they're using right now, so they shouldn't run flat down in a hole. Short trips close to base get a sensible battery estimate.
@@ -166,7 +227,10 @@ A miner with a Ratwork **Mining Laser** can automine too, and it skips the diggi
 **Getting there and hovering**
 
 - It flies to a spot straight above the mining position, then comes straight down. On asteroids it works over the open face.
-- It hovers about 20 m above the original ground level, and keeps that height even when the lasers cut a deep hole.
+- It hovers about 20 m above the original ground level.
+- The miner uses the range of its own lasers. If the ore below is out of reach from the hover height, the ship moves down toward it as far as is safe. If it's still out of reach, the miner logs **OUT OF LASER RANGE** and moves to the next cell.
+- If a laser miner gets no ore after 8 positions, it skips that spot and tries another deposit.
+- The **MINE** plan line shows how deep the miner's laser can reach below the surface.
 - The laser only turns on once the ship is in position and holding still. It stays off for takeoff, travel, docking and everything else, and goes back to how you had it set afterward.
 
 **Aiming and cutting**
@@ -184,12 +248,30 @@ A miner with a Ratwork **Mining Laser** can automine too, and it skips the diggi
 **Leaving and coming home**
 
 - Every exit, recall included, switches the laser off and climbs straight up while leveling out. It checks clearance under the whole hull and only flies off once it's level at travel height. If it gets stuck low it keeps trying, and after 2 minutes it holds so you can take over.
-- When it's full, it shuts the laser off first and heads home to unload.
+- When its cargo is full, it shuts the laser off and returns home right away, including when the Mining Laser pauses because the cargo is full. A laser miner that gets no ore for 60 seconds also returns home, and its AP log shows the real reason.
 - If a Mining Laser fills up because it can't empty into your ship's cargo, the automining log says so and tells you to check its conveyor connection.
 - A laser miner no longer reports "drills lost". If it really loses its lasers, it says "lasers lost".
 - Ships with regular drills mine exactly like before.
 
 Asteroid mining is still a work in progress; see below.
+
+## Focus Lenses
+
+These checks only apply when the [Mining Laser](Mining-Laser.md) mod's optional [Focus Lens](Focus-Lens.md) world setting is on. When it's off, miners don't load or check for lenses.
+
+- **Before launch:** the miner tops up spare lenses from the base. **SPARE LENSES** on **AUTOMINE OPTIONS** sets the amount from 0 to 10 per laser. The default is 3 for a Standard laser. Other tiers get a matching amount, rounded up, so every laser carries about the same mining time.
+
+| Laser | Spares at the default setting of 3 |
+|---|---|
+| Basic | 3 |
+| Standard or original | 3 |
+| Advanced | 5 |
+| Giant Mining Laser | 12 |
+
+- The amount taken is shown on the miner row and in the AP log, for example `lenses +10 (Advanced x2)`.
+- Miners only take enough to reach that amount. They don't keep taking more lenses from the base during a run, and any extra lenses go back to the base when they unload.
+- If the base has no spares, a miner that still has a lens launches with a warning. A miner with no lenses at all stays docked and shows **NEEDS FOCUS LENS**.
+- If a laser runs out during a run, it takes a spare from its own ship's cargo. If there are no spares left, the miner logs **NEEDS FOCUS LENS** and returns home.
 
 ## Asteroids and space (work in progress)
 
@@ -220,7 +302,7 @@ Ships with most of their drills on the side, top or back, plus a few on the fron
 
 ## On the miner itself
 
-Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** hands it back when the climb-out is done.
+Any ship with drills or a Mining Laser has **OPS > AUTO-MINING** on its wristpad, holo and Hub. While it's automining, the regular autopilot is locked so the two don't fight. **ABORT** ends the mining job and sends the miner home.
 
 ## Miner settings
 
@@ -243,6 +325,8 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 
 - Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
 - If a dig scan finds none of the target ore, the log says which ore the miner looked for and what it found instead. Check the miner's ore list if it was looking for the wrong ore.
+- Routine automining messages stay in the AP log and on the Fleet row instead of being posted to chat. Only rare, serious events are posted to chat. If a miner stops, its AP log says why.
+- To silence miner voice lines and alert sounds for yourself, turn on **MUTE MINERS** on **AUTOMINE FLEET**.
 - **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
 - **Blocked deposits after a reload:** blocked deposits keep their mining progress after a world reload.
 - **After a reload:** a miner no longer calls a false "drills lost" MAYDAY while its blocks are still loading. The drill check waits until the block list is ready, and "drills lost" only goes out after the miner has really had no drills for 5 seconds.
@@ -253,7 +337,7 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 
 - When you enrol a miner or set its home, the log gives you a tip if its home connector doesn't face down. Down-facing connectors dock most reliably on floor pads.
 - Miners coming home finish turning to line up their connector, move back to their spot, and then dock. On planets this applies to regular autopilot docking too. See [Docking on planets](Autopilot.md#docking-on-planets).
-- If a home pad stays busy for 3 minutes, an autominer tries another saved port.
+- At home, a miner only docks at its own enrolled pad. If that pad is occupied, it waits and its card names the ship using it. See [Enrolling miners and home pads](#enrolling-miners-and-home-pads).
 - A connector on another ship can be a home and follows the carrier. **RETURN HOME** waits beside the carrier while it moves, then docks once it stops. **ADD PORT** accepts carrier connectors too. See [Routes, ports, home and LOOP](Routes-and-Ports.md).
 
 ## Unloading and refilling at home
@@ -270,6 +354,7 @@ Any GPS stop on a normal route can be a **MINE** stop too, with its own pattern,
 
 - [What's new](Whats-New.md)
 - [Mining Laser](Mining-Laser.md)
+- [Focus Lens](Focus-Lens.md)
 - [Autopilot basics](Autopilot.md)
 - [Routes, ports, home and LOOP](Routes-and-Ports.md)
 - [Control Hub tabs](Control-Hub.md)
