@@ -18,6 +18,8 @@ nav_order: 2
 - **Roles**: Normal, Landing Pad, Collision (or name tags `[Pad]` / `[Collision]`). Pad lights go green when a ship is close and red if the pad is reserved.
 - **Schedule**: day/night by the sun at your grid, or a preset per weather. One or the other.
 
+**Mining fleet:** use **FLEET LIGHTS** on a base's **AUTOMINE FLEET** page to apply one preset to its miners. Choose **OWN** to restore each miner's previous lighting. See [Fleet lights](Automining.md#fleet-lights).
+
 ![ROCK N ROLL lighting look](images/lighting-rock-n-roll.png)
 
 *Simulated preview of one ROCK N ROLL loop across 12 lights. Not an in-game screenshot.*

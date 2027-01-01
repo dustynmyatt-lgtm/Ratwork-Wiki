@@ -6,7 +6,7 @@ The player and server-admin guide for **Ratwork Logistics**, the Ratwork laser t
 
 **New here?** Start with [Quick start](docs/Quick-Start.md). Five minutes, promise.
 
-**Just updated?** [Ratwork Logistics 3.1.0](docs/Whats-New.md#ratwork-logistics-310-december-31-2026-455-am) was updated on the Workshop on December 31, 2026, at 4:55 AM CT, with mining fleet enrollment and home pads, launch and docking limits, and automatic Focus Lens restocking. The [Mining Laser](docs/Mining-Laser.md), [Welding Laser](docs/Welding-Laser.md) and [Salvage Laser](docs/Salvage-Laser.md) were last updated on December 29, 2026, between 5:23 and 5:24 PM CT, with [connected-only storage lists and other changes](docs/Whats-New.md#laser-updates-december-29-2026-523-to-524-pm). See [What's new](docs/Whats-New.md) for all changes.
+**Just updated?** [Ratwork Logistics 3.1.2](docs/Whats-New.md#ratwork-logistics-312-january-1-2027-425-pm) was updated on the Workshop on January 1, 2027, at 4:25 PM CT, with fleet-wide miner lighting, improved miner traffic and docking, and a fix that keeps the wristpad open while saving. The [Mining Laser](docs/Mining-Laser.md), [Welding Laser](docs/Welding-Laser.md) and [Salvage Laser](docs/Salvage-Laser.md) were last updated on December 29, 2026, between 5:23 and 5:24 PM CT, with [connected-only storage lists and other changes](docs/Whats-New.md#laser-updates-december-29-2026-523-to-524-pm). See [What's new](docs/Whats-New.md) for all changes.
 
 ## Common questions
 

@@ -7,6 +7,28 @@ nav_order: 0
 
 # What's new
 
+## Ratwork Logistics 3.1.2: January 1, 2027 (4:25 PM)
+
+**Ratwork Logistics 3.1.2** was updated on the Workshop on January 1, 2027, at 4:25 PM CST (America/Chicago). It adds fleet-wide lighting and improves traffic between miners, especially when returning to the base.
+
+### Automine fleet
+- New **FLEET LIGHTS** button on **AUTOMINE FLEET** applies one lighting preset, such as **HAZARD** or **POLICE**, to the base's active miners. **OWN** restores each light's previous preset. See [Fleet lights](Automining.md#fleet-lights).
+- Miners no longer treat parts of the base attached by rotors, pistons or hinges as obstacles while flying to and from the base.
+- Miners that keep running into each other now take separate lanes instead of yielding back and forth.
+- Fixed miners getting stuck over the base and blocking each other when **DOCKING LIMIT** is **OFF**. A miner that keeps waiting or yielding near its pad moves to its own holding slot above the base, at a separate height and position from the others.
+- A miner leaves its holding slot and docks at its own pad once the pad and the way down are clear. Miners lower in their descent go first.
+- A miner in its docking approach that hasn't moved for about a minute because another miner is in the way now goes to its holding slot instead of stopping in **HOLD**.
+- Waiting in a holding slot doesn't count as stalled and never sends a MAYDAY. The miner's antenna shows **WAITING TO DOCK** and its place in line.
+- The automining log no longer repeats the "arrival queue" message while miners wait.
+
+See [Launching and docking traffic](Automining.md#launching-and-docking-traffic) and [Holding slots above the base](Automining.md#holding-slots-above-the-base).
+
+### Fixes
+- Saving the world, including autosaves, no longer closes your [wristpad](Wristpad-and-Holo-HUD.md#wristpad).
+
+### Version
+- Wristpad and LCD headers now show **OS Version: 3.1.2**.
+
 ## Ratwork Logistics 3.1.0: December 31, 2026 (4:55 AM)
 
 **Ratwork Logistics 3.1.0** was updated on the Workshop on December 31, 2026, at 4:55 AM CST (America/Chicago). It adds fleet enrollment and management for up to 24 miners per base, adjustable launch and docking limits, and automatic Focus Lens restocking.

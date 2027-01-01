@@ -43,7 +43,7 @@ If it still won't open:
 - **NEEDS FOCUS LENS:** the miner has no [Focus Lenses](Automining.md#focus-lenses). Put lenses in the base storage or the miner, or check whether Focus Lenses are meant to be on in your world.
 - **HOSTILES NEAR** or **HOSTILE HOLD:** the card names the hostile. See [Hostiles](Automining.md#hostiles).
 - **INACTIVE:** switch the miner back to active on **AUTOMINE FLEET**.
-- **Waiting to dock:** the miner is waiting for its turn or for its [home pad](Automining.md#enrolling-miners-and-home-pads) to free up. Check its antenna status and its card on **AUTOMINE FLEET**. See [Launching and docking traffic](Automining.md#launching-and-docking-traffic).
+- **Waiting to dock:** the miner is waiting for its turn or for its [home pad](Automining.md#enrolling-miners-and-home-pads) to free up. Check its antenna status and its card on **AUTOMINE FLEET**. If it keeps waiting near the pad with **DOCKING LIMIT** set to **OFF**, it moves to its own holding slot above the base and docks once its pad and path are clear. See [Launching and docking traffic](Automining.md#launching-and-docking-traffic) and [Holding slots above the base](Automining.md#holding-slots-above-the-base).
 - **ENROLL refuses a ship:** check that the ship isn't already enrolled at another base, that the chosen pad isn't another miner's home, and that the base has fewer than 24 miners.
 
 ## A ship or AutoMine miner won't unload
@@ -51,6 +51,11 @@ If it still won't open:
 - Use **DUMP ALL CARGO** on the ship's **CARGO > DUMP** page. At a Ratwork base this works even when Sorting is off, and AutoMine uses it too.
 - The dump result says why any cargo was left aboard. Check the conveyor connection between the ship and the base, and make sure the base has unlocked containers that accept those items. See [Dumping cargo](Docking-and-Loadouts.md#dumping-cargo).
 - An AutoMine miner showing **loadout refilling** waits at most 2 minutes for its loadout. On versions before 3.0.9, ice moving through O2/H2 generators could keep it waiting longer.
+
+## Miners keep waiting above the base
+
+- Make sure each miner has its own [home pad](Automining.md#enrolling-miners-and-home-pads) and that the pad is unoccupied.
+- A miner showing **WAITING TO DOCK** on its antenna is waiting for its turn or for a clear path down. This is normal waiting and doesn't send a MAYDAY.
 
 ## Clicks close another mod's menu
 

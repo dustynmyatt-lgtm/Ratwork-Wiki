@@ -9,7 +9,7 @@ nav_order: 6
 
 **Short version:** dock a ship with drills (or a Ratwork Mining Laser) and a Ratwork Nav block at your base. On the base Hub, open **OPS > AUTO-MINING > AUTOMINE FLEET** and tap **AUTOMINE** on that miner. The base scans for ore, the miner flies out, digs, comes home to unload, and goes again.
 
-**On this page:** [Getting started](#getting-started) · [AUTOMINE OPTIONS](#automine-options) · [AUTOMINE FLEET](#automine-fleet) · [Enrollment and home pads](#enrolling-miners-and-home-pads) · [Launching and docking](#launching-and-docking-traffic) · [Hostiles](#hostiles) · [Focus Lenses](#focus-lenses) · [Sharing deposits](#miners-sharing-deposits) · [Laser mining](#mining-with-a-mining-laser)
+**On this page:** [Getting started](#getting-started) · [AUTOMINE OPTIONS](#automine-options) · [AUTOMINE FLEET](#automine-fleet) · [Enrollment and home pads](#enrolling-miners-and-home-pads) · [Launching and docking](#launching-and-docking-traffic) · [Fleet lights](#fleet-lights) · [Hostiles](#hostiles) · [Focus Lenses](#focus-lenses) · [Sharing deposits](#miners-sharing-deposits) · [Laser mining](#mining-with-a-mining-laser)
 
 ![OPS > AUTO-MINING, AUTOMINE FLEET page on the base Hub](images/hub-ops-automine-fleet.png)
 
@@ -70,6 +70,7 @@ Commands on this page work while miners are away from the base. Fleet-wide comma
 | **ON-DEMAND ALL** | Turns on-demand mining on for all miners, or off if every miner already has it on. |
 | **HOSTILE HOLD** | Turns waiting at the base because of hostiles on or off. See [Hostiles](#hostiles). |
 | **MUTE MINERS** | Silences the Ratwork voice lines and alert sounds of automining miners. Off by default, so sounds play. It's saved on your own PC and only affects you. |
+| **FLEET LIGHTS** | Sets the same [lighting preset](Lighting.md) on the base's miners. Default **OWN**. See [Fleet lights](#fleet-lights). |
 | **ENROLL** | Lists nearby ships that aren't enrolled. The number in brackets is how many are available. See [Enrolling miners and home pads](#enrolling-miners-and-home-pads). |
 
 | Miner button | What it does |
@@ -95,6 +96,15 @@ In the ore choices, tap an ore to add or remove it. The numbers show the priorit
 
 Use **SORT: NAME** / **SORT: HAULED** to change the order of the list. The combined **MINE LOG** for all miners is at the bottom.
 
+### Fleet lights
+
+On **AUTOMINE FLEET**, tap **FLEET LIGHTS** to cycle through the [lighting presets](Lighting.md). The first tap after **OWN** selects **HAZARD**. Every tap applies the displayed preset to the base's active miners that you have permission to control. Miners you don't have access to are skipped, and a message tells you how many were skipped.
+
+- The choice is saved with the base. Miners that load later or are newly enrolled also get the fleet preset.
+- Inactive miners are skipped. Setting a miner to inactive or removing it from the base restores its previous lighting.
+- A fleet preset turns the miner's lights on and suspends its lighting schedule, weather lighting and shuffle.
+- To undo it, keep tapping until the button shows **FLEET LIGHTS: OWN** again. Each light returns to its previous preset, and the miner's previous lighting settings are restored. Miners that are unloaded get their previous lighting back when they load.
+
 ## Enrolling miners and home pads
 
 1. Dock the miner at the base pad you want it to use. Give each miner its own pad.
@@ -115,12 +125,22 @@ Set these on **AUTOMINE OPTIONS**. Tap a button to cycle through **1, 2, 3, 4, 6
 | Setting | What it does |
 |---|---|
 | **LAUNCH LIMIT** | How many miners can climb out at once. At 1, each miner climbs to its own departure height and the next one launches after the previous one clears. |
-| **DOCKING LIMIT** | How many returning miners can fly in to dock at once. Other miners wait at separate holding points near the base. Miners whose landing paths conflict still take turns. With **OFF**, each miner flies straight to its own pad. |
+| **DOCKING LIMIT** | How many returning miners can fly in to dock at once. Other miners wait at separate holding points near the base. Miners whose landing paths conflict still take turns. With **OFF**, each miner flies directly to its own pad, but moves to a [holding slot above the base](#holding-slots-above-the-base) if it keeps waiting for or yielding to other miners. |
 
-- A miner climbing out of the base doesn't treat the base itself as an obstacle to detour around.
+- When flying to and from the base, a miner doesn't treat the base as an obstacle, including parts attached to it by rotors, pistons or hinges. Other docked ships still count as obstacles.
+- Miners that keep running into each other take separate lanes instead of yielding back and forth.
 - **Low fuel:** a waiting miner that's low on fuel gets priority to land. If too many are low, every waiting miner is cleared to fly straight to its own pad.
 - **Antenna status:** while a miner waits, its antenna shows its place in line, for example `WAITING TO DOCK · #3 in line`. The number changes as the line moves. The antenna can also show `PRIORITY LANDING` or `CLEARED TO LAND`, and it goes back to its normal name once the miner docks.
 - Waiting or making way for another miner doesn't count as stalled and doesn't send a MAYDAY.
+
+### Holding slots above the base
+
+With **DOCKING LIMIT** set to **OFF**, or when several low-fuel miners are all cleared to land, a miner that keeps waiting or yielding near its pad moves to its own holding slot above the base. This happens after about 20 seconds of waiting or yielding, or after it yields repeatedly within a minute.
+
+- The slots are arranged around and above the base, at different heights and well apart from each other.
+- If a miner in its docking approach hasn't moved for about a minute because another miner is in the way, it also goes to its holding slot instead of stopping in **HOLD**.
+- The miner leaves its slot and docks at its own pad once that pad and the way down are clear. The lowest miner in its slot leaves first, and the miner lowest in its descent has priority when paths conflict.
+- Waiting in a holding slot doesn't count as stalled and never sends a MAYDAY. The antenna shows **WAITING TO DOCK** and the miner's place in line.
 
 ## Hostiles
 
@@ -325,6 +345,7 @@ The flight out to a mine keeps its terrain clearance, in proportion to the trip.
 
 - Each miner keeps its own automining log: **OPS > LOG** on the miner, or **AUTOMINING LOG** on **SYS > LOG**.
 - If a dig scan finds none of the target ore, the log says which ore the miner looked for and what it found instead. Check the miner's ore list if it was looking for the wrong ore.
+- While a miner waits, the automining log doesn't repeat the "arrival queue" message over and over.
 - Routine automining messages stay in the AP log and on the Fleet row instead of being posted to chat. Only rare, serious events are posted to chat. If a miner stops, its AP log says why.
 - To silence miner voice lines and alert sounds for yourself, turn on **MUTE MINERS** on **AUTOMINE FLEET**.
 - **DISTRESS**: a really stuck miner broadcasts a MAYDAY and puts a red GPS marker on itself. The marker clears once it's moving, docked or recalled.
